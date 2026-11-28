@@ -1,11 +1,10 @@
 # Changelog
 
-## WORK IN PROGRESS — 24 November 2026
+## WORK IN PROGRESS — 28 November 2026
 
-Public installation is temporarily suspended. Legacy installers have been withdrawn from main; existing printers are unchanged. We are rebuilding and hardware-testing in dependency order, starting with Moonraker Extensions & Update Manager (option 1). Goals: automatic prerequisite and health checks, beginner-friendly guidance, verified installation/update/repair, backups and rollback, and preservation of Creality stock firmware, CFS and camera functionality.
+Public installation remains suspended; legacy installers are withdrawn. Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md).
 
-The revised development menu has opened successfully on a real K2 Plus. Fluidd/Mainsail safeguards passed offline tests but require hardware validation. Moonraker migration and other blocked installers remain unresolved. Three Benchy failures with nozzle clogs are under investigation; Timelapse causation is unconfirmed. Follow [development PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7). Our target is to complete fixes and hardware validation by Sunday, 29 November 2026 (end of this week). This is a development goal, not a guaranteed release date; public installation will resume only after acceptance checks pass.
-
+The development implementation adds shared locking, ownership-aware removal, registry reconciliation, durable transaction journals and guarded recovery. Existing adopted corrections are preserved. No printer files were changed during this development assignment. The Timelapse/nozzle-clog investigation remains inconclusive. The earlier 29 November target is not a confirmed release date.
 
 ## November 23, 2026 — K2 Plus stock-compatibility and Moonraker safety audit (development only)
 
