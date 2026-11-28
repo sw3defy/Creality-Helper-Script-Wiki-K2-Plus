@@ -1,7 +1,7 @@
 # Creality K2 Plus — Helper Script Wiki
 
-!!! danger "WORK IN PROGRESS — 24 November 2026"
-    Public Helper Script installation is temporarily suspended. Do not follow legacy installation or modification instructions anywhere in this wiki. Existing printers are unchanged. We are rebuilding and testing each installer, starting with Moonraker Extensions & Update Manager. Our target is to complete fixes and hardware validation by Sunday, 29 November 2026 (end of this week). This is a development goal, not a guaranteed release date; public installation will resume only after acceptance checks pass. Follow [development PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7) and the [Changelog](changelog.md).
+!!! danger "WORK IN PROGRESS — 28 November 2026"
+    Public Helper Script installation remains suspended. Do not follow legacy installation or modification instructions. Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md). The earlier 29 November target is not a confirmed release date. Follow [development PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7) and the [Changelog](changelog.md).
 
 
 <div style="display:flex;gap:20px;margin-bottom:20px;">
