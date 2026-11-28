@@ -1,9 +1,9 @@
 # Install Helper Script — K2 Plus
 
-!!! danger "WORK IN PROGRESS — 24 November 2026"
+!!! danger "WORK IN PROGRESS — 28 November 2026"
     The legacy Helper Script has been withdrawn pending stock firmware and CFS compatibility testing. Do not download or run older installers, including cached copies. Existing printer installations are not automatically changed.
 
-The replacement is being tested in [maintenance PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7). It is not a production release. Our target is to complete fixes and hardware validation by Sunday, 29 November 2026 (end of this week). This is a development goal, not a guaranteed release date; public installation will resume only after acceptance checks pass. Moonraker Extensions is the first acceptance target. The replacement must check actual dependencies, explain missing prerequisites, preserve stock functionality, and verify installation outcomes.
+The replacement is being tested in [maintenance PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7). It is not a production release. The earlier 29 November target is not a confirmed release date. Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md). The replacement must check actual dependencies, explain missing prerequisites, preserve stock functionality, and verify installation outcomes.
 
 See [Safe Update Audit](safe-update-audit.md) and [Timelapse investigation](timelapse-clogging-investigation-2026-11.md).
 
