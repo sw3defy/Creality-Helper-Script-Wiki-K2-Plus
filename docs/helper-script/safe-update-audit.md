@@ -4,12 +4,8 @@ The K2 Plus Helper Script supports multiple independent add-ons. An entry in
 `/mnt/UDISK/helper-script/.installed` records that an installer ran; it is **not**
 evidence of the installed application version or of compatibility.
 
-!!! warning "Current release gate — 23 November 2026"
-    The camera-preserving Fluidd/Mainsail updater and its offline regression tests are in [development PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7). GitHub Actions tests have passed, including ZIP validation, preservation of injected camera scripts and rollback scenarios. **No printer-side compatibility test has been completed for these changes.** The production Helper Script has not been updated with PR #7. Begin with read-only SSH checks and verified backups; update one web UI at a time only during controlled testing.
-
-    The existing camera installer remains available. Do not disable it or replace its go2rtc, watchdog, nginx or Moonraker integrations. The injected camera scripts use private Vue internals and require a live check after any Fluidd/Mainsail update.
-
-    [Hardware acceptance checklist](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/maintenance/2026-11-safe-update-audit/docs/web-ui-camera-compatibility.md)
+!!! warning "Current release gate — 28 November 2026"
+    Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md). Public installation remains suspended. Preserve the existing camera integration exactly.
 
 ## Read-only audit
 
@@ -69,16 +65,12 @@ The maintenance branch has additional fail-safe changes:
 - The HelixScreen update path now requires a second explicit confirmation,
   checks the updater's exit status, and offers a controlled reboot. **This does
   not establish compatibility of the newest HelixScreen with K2 Plus.**
-- The older Moonraker Extensions installer is temporarily blocked. Its
-  stock-config wrapper and include topology require firmware-specific testing
-  before the installer can safely be re-enabled.
+- The legacy Moonraker installer is withdrawn. Its replacement lifecycle passes isolated regression tests; final review and live deployment remain pending.
 - KAMP and Timelapse installers no longer automatically invoke that blocked
   Moonraker Extensions path when the dependency is missing. Their own upgrade
   paths still require review.
 
-**Do not install this draft on a production printer yet.** These safeguards
-are staged in GitHub only; existing printer installations and pre-existing
-`rc.local` hooks are unchanged.
+**Do not install this draft on a production printer yet.** These safeguards are development changes; no general production release has been made. Controlled hardware observations are described above.
 
 ## Fluidd and Mainsail — staged web-asset updates
 
@@ -95,10 +87,7 @@ restart nginx, Moonraker, or Klipper**. A pre-existing rollback directory
 blocks another update until a recovery plan is reviewed. It is deliberately
 not an unattended update mechanism.
 
-This is a **code-stage implementation**, not yet validated on the K2 Plus
-against its installed Moonraker API. In particular, the reported Fluidd
-configuration-editing issue still needs reproduction and compatibility
-testing before recommending a version.
+Mainsail v2.19.0 passed a controlled live update and browser camera check. Fluidd remains blocked because renaming the ROM-backed merged directory failed with EXDEV. Do not retry the directory-swap method on Fluidd.
 
 ## Moonraker configuration audit (menu option 27)
 
@@ -108,8 +97,7 @@ the include directives in the stock and UDISK files, relevant sections, and
 a direct two-file recursive-include pattern. It does not modify the
 printer. This is a diagnostic, not a comprehensive Moonraker parser.
 
-The existing Moonraker Extensions **install and remove** paths are both
-blocked pending an ownership-aware migration. KAMP and Timelapse **install,
+The replacement Moonraker Extensions install and remove paths have passed isolated ownership-aware lifecycle tests, but remain unreleased pending final review and hardware acceptance. KAMP and Timelapse **install,
 upgrade and removal** are likewise blocked because the legacy scripts can
 overwrite custom settings, duplicate sections or delete components whose
 ownership is unknown. Their old implementations are retained for review
