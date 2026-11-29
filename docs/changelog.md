@@ -2,7 +2,7 @@
 
 ## WORK IN PROGRESS — 28 November 2026
 
-Public installation remains suspended; legacy installers are withdrawn. Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md).
+Public Helper Script installation remains suspended. The legacy distribution was withdrawn. No replacement release is approved. See the [maintenance reference](helper-script/maintenance-candidate.md) for candidate behavior and outstanding validation.
 
 The development implementation adds shared locking, ownership-aware removal, registry reconciliation, durable transaction journals and guarded recovery. Existing adopted corrections are preserved. No printer files were changed during this development assignment. The Timelapse/nozzle-clog investigation remains inconclusive. The earlier 29 November target is not a confirmed release date.
 
@@ -46,7 +46,7 @@ The development implementation adds shared locking, ownership-aware removal, reg
   compensating for the broken video by force-reloading the page when
   no real bytes ever arrived — have also been simplified, since real
   video data now flows immediately on connect.
-- The [Configure Camera](../configurations/configure-camera.md) page
+- The [Configure Camera](configurations/configure-camera.md) page
   has been rewritten to match: it no longer describes the k2rtc.py
   bridge or the iframe/reload workarounds, and the outdated "single
   stream" limitation note has been removed since Fluidd and Mainsail

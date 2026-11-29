@@ -1,5 +1,7 @@
 # Fans Control Macros — K2 Plus
 
+> Maintenance Option 5 installation and removal are blocked. Preserve stock Creality fan commands. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review — installer blocked"
     The development branch has disabled fan-macro installation and removal pending a stock-compatible migration. The inspected K2 Plus already defines `M106` and `M107` in Creality's `gcode_macro.cfg`; an older installed `fans_control.cfg` defined them again, losing stock P selection, minimum-speed and Q-mode handling. Do not install replacement `M106`/`M107` macros or directly drive pins as a workaround. Mainsail/Fluidd **macro buttons** can invoke stock commands, but their **native fan sliders** must be separately verified: some Klipper UI sliders can control fan objects directly. Stock-equivalent sliders are a design requirement, **not yet an implemented feature**. The examples below describe historical or existing configurations, not a currently approved installation path.
 

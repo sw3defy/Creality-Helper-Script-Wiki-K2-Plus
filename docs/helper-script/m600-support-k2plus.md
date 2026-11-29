@@ -1,5 +1,7 @@
 # M600 Support — K2 Plus
 
+> Maintenance Option 8 installation and removal are blocked pending stock PAUSE and CFS validation. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review"
     M600 and PAUSE/RESUME can interact with Creality CFS load/unload/cut sequences. The maintenance installer is blocked until single-filament and CFS behavior are verified on the target firmware.
 

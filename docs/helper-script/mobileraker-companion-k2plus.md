@@ -1,5 +1,7 @@
 # Mobileraker Companion — K2 Plus
 
+> Maintenance Option 15 is unavailable. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review"
     Moonraker restart paths are firmware-dependent. The inspected K2 Plus has `/etc/rc.d/S56moonraker`; do not assume the documented `/etc/init.d/S56moonraker` command works.
 

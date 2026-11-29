@@ -1,5 +1,7 @@
 # Useful Macros — K2 Plus
 
+> Maintenance Option 6 installation and removal are blocked pending stock and CFS validation. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 compatibility review"
     Preserve Creality's stock `START_PRINT`, `END_PRINT`, `PAUSE`, `RESUME`, and CFS flows. Older Helper Script documentation may describe replacement macros or automatic stock-file patching; those approaches require firmware-specific validation and are not approved by the current safety review.
 
@@ -127,4 +129,4 @@ RELOAD_CAMERA
 This calls `/etc/init.d/S97webrtc restart` via a gcode shell command. Useful when the camera feed drops without a hardware fault.
 
 !!! note "Requires Klipper Gcode Shell Command"
-    `RELOAD_CAMERA` requires the [Klipper Gcode Shell Command](klipper-gcode-shell-command.md) feature to be installed.
+    `RELOAD_CAMERA` requires the historical Klipper Gcode Shell Command extension, which is outside the maintenance menu, to be installed.

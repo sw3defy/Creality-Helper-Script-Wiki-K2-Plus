@@ -1,5 +1,7 @@
 # Fluidd — K2 Plus
 
+> Maintenance Option 2 refuses install, update, repair, removal and restore. Existing stock Fluidd may still be used. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 compatibility review"
     Fluidd updates and nginx repair must be verified against the active K2 firmware and existing camera routing before changing stock web assets. Native fan sliders have **not** been confirmed to invoke Creality's stock `M106`/`M107`; do not assume stock-equivalent behavior.
 

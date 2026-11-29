@@ -1,5 +1,7 @@
 # Reset Factory Settings — K2 Plus
 
+> Historical recovery reference. Factory reset is destructive and outside the maintenance Helper Script workflow. See the [maintenance reference](../helper-script/maintenance-candidate.md).
+
 A factory reset wipes all user data and returns the printer to its out-of-box state. A factory reset is a destructive recovery measure, **not** a routine prerequisite for firmware installation or general troubleshooting. Use it only when the firmware-specific recovery procedure explicitly requires it and after verifying off-printer backups.
 
 !!! danger "This is irreversible"

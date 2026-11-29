@@ -1,5 +1,7 @@
 # CFS — Color Filament System (K2 Plus Combo)
 
+> Existing stock CFS behavior, cutter calibration and macros must be preserved. Offline tests do not validate physical handling. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 compatibility review"
     Preserve Creality's stock CFS hardware configuration and load/unload macros. Previous Helper Script stock-macro patching is under safety review; do not automatically rename or rewrite CFS-related macros as part of an installer.
 

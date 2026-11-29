@@ -26,7 +26,7 @@ Before installing or updating firmware, note the following:
 
 Download firmware from the Creality Cloud K2 Plus firmware page:
 
-[Creality Cloud — K2 Series Firmware :material-open-in-new:](https://www.crealitycloud.com/software-firmware/firmware/k2-series){ .md-button }
+[Creality — K2 Plus downloads :material-open-in-new:](https://www.creality.com/download/creality-k2-plus-cfs-combo){ .md-button }
 
 ---
 
@@ -154,7 +154,7 @@ If a firmware update causes issues, you can restore a previous version using the
 
 Previous K2 Plus firmware versions are available on the Creality Cloud firmware page:
 
-[Creality Cloud — K2 Series Firmware :material-open-in-new:](https://www.crealitycloud.com/software-firmware/firmware/k2-series){ .md-button }
+[Creality — K2 Plus downloads :material-open-in-new:](https://www.creality.com/download/creality-k2-plus-cfs-combo){ .md-button }
 
 Download the `.img` file for the version you want to restore.
 

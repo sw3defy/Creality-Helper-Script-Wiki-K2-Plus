@@ -1,5 +1,7 @@
 # Mainsail — K2 Plus
 
+> Maintenance Option 3 updates an existing Mainsail installation only. Fresh installation, nginx repair and removal are blocked. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 compatibility review"
     Mainsail is an alternative UI over the existing Moonraker/Klipper services. Its native fan sliders have **not** been verified to call Creality's stock `M106`/`M107` macros. The requested stock-equivalent slider behavior is a pending implementation requirement; adding a custom macro button is not the same as fixing the native slider.
 
@@ -55,4 +57,4 @@ Or add it via the Fluidd/Mainsail editor.
 
 ## Camera Setup
 
-Camera support is installed separately via option **11) Camera Support for Fluidd and Mainsail**. Once installed, the camera feed appears automatically in the Mainsail dashboard after boot — no manual configuration required. See the [Camera Support page](../../configurations/configure-camera.md) for details.
+Camera support is installed separately via option **11) Camera Support for Fluidd and Mainsail**. Once installed, the camera feed appears automatically in the Mainsail dashboard after boot — no manual configuration required. See the [Camera Support page](../configurations/configure-camera.md) for details.

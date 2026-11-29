@@ -1,12 +1,18 @@
 # Backup & Restore Menu
 
+Options 18 and 19 both refuse in the maintenance candidate. Keep existing archives and independent off-device copies. Bulk restore and automatic retention are blocked. For covered Option 1 files, use the reviewed backup manifest and rollback procedure. See the [maintenance reference](../maintenance-candidate.md).
+
+## Historical backup guidance
+
+> The following applies to retired workflows and is retained for reference only.
+
 !!! warning "November 2026 compatibility review"
     Backups should be checked for completeness and restore capability **before** any migration. The current review has not validated that every Helper Script restore routine is safe on all K2 Plus firmware revisions. Do not restore live configuration automatically based solely on this guide.
 
 
 ---
 
-# Backup & Restore Klipper Configuration Files — K2 Plus
+## Backup & Restore Klipper Configuration Files — K2 Plus
 
 Regular backups protect your Klipper configuration from accidental deletion, factory resets, and firmware updates.
 
@@ -43,11 +49,11 @@ The backup is saved as `backup_config.tar.gz` in your config folder, accessible 
 ## Backup via SSH
 
 ```bash
-# Create a timestamped backup
+## Create a timestamped backup
 tar -czf /mnt/UDISK/printer_data/config_backup_$(date +%Y%m%d_%H%M%S).tar.gz \
     -C /mnt/UDISK/printer_data config/
 
-# List backups
+## List backups
 ls -lh /mnt/UDISK/printer_data/config_backup_*.tar.gz
 ```
 
@@ -86,4 +92,3 @@ The `SAVE_CONFIG` block at the bottom of `printer.cfg` is especially important �
 
 
 ---
-

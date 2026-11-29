@@ -26,10 +26,10 @@
 
 | Resource | Link |
 |---|---|
-| K2 Series Firmware | [crealitycloud.com/software-firmware/firmware/k2-series](https://www.crealitycloud.com/software-firmware/firmware/k2-series) |
+| K2 Series Firmware | [crealitycloud.com/software-firmware/firmware/k2-series](https://www.creality.com/download/creality-k2-plus-cfs-combo) |
 | Creality Open Source | [github.com/CrealityOfficial/K2_Series_Klipper](https://github.com/CrealityOfficial/K2_Series_Klipper) |
 | Creality Cloud | [crealitycloud.com](https://www.crealitycloud.com/) |
-| Creality Support | [crealitycloud.com/support](https://www.crealitycloud.com/support) |
+| Creality Support | [crealitycloud.com/support](https://www.creality.com/support) |
 
 ---
 

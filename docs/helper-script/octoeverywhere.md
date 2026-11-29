@@ -1,5 +1,7 @@
 # OctoEverywhere — K2 Plus
 
+> Maintenance Option 14 is unavailable. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review"
     Moonraker startup and restart commands differ between firmware builds. Do not assume `/etc/init.d/S56moonraker` exists on the inspected K2 Plus; verify the actual service path before installing or restarting.
 

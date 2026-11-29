@@ -1,5 +1,7 @@
 # SimplyPrint — K2 Plus
 
+> SimplyPrint is external reference material and has no maintenance Helper Script menu entry. See the [maintenance reference](maintenance-candidate.md).
+
 SimplyPrint has a dedicated K2 Series setup guide separate from the K1 guide.
 
 !!! warning "Use the K2-specific guide"

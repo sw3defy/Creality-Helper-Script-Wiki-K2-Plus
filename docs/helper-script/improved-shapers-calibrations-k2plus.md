@@ -1,5 +1,7 @@
 # Improved Shapers Calibrations — K2 Plus
 
+> Maintenance Option 10 installation and removal are blocked. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026: shaper installer temporarily blocked"
     The inspected stock `gcode_macro.cfg` already defines `AUTOTUNE_SHAPERS`. An older installed `shapers_calibration.cfg` also defined it, with `SAVE_CONFIG` (which writes configuration and restarts Klipper). The unmerged development template renames the helper command to `HELPER_SAVE_SHAPERS`, but the installer remains blocked pending hardware-specific verification. Do not assume the sample calibration values below are suitable for your machine.
 

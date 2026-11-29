@@ -1,5 +1,7 @@
 # Creality K2 Plus Helper Script
 
+> The historical topics below describe features and older installations. Use the [maintenance reference](maintenance-candidate.md) for the current candidate menu.
+
 The Helper Script extends the Creality K2 Plus and K2 Plus Combo with optional Klipper and web-interface features. **Preserving Creality's original printer functionality is the primary compatibility requirement.**
 
 !!! warning "November 2026 development audit"
@@ -9,7 +11,7 @@ The Helper Script extends the Creality K2 Plus and K2 Plus Combo with optional K
 
 - [Installation and current limitations](helper-script-installation.md)
 - [Safe update audit and verified findings](safe-update-audit.md)
-- [Moonraker configuration and Update Manager](moonraker-k2plus.md)
+- [Moonraker configuration and updater policy](moonraker-k2plus.md)
 - [Fan controls](fans-control-macros-k2plus.md)
 - [HelixScreen](helixscreen-k2plus.md)
 - [Backup and restore](backup-and-restore-klipper-configuration-files.md)

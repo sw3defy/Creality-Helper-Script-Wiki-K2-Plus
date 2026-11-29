@@ -23,11 +23,11 @@ The K2 Plus has a fundamentally different architecture from the K1 Series:
 - CFS (Color Filament System) multi-material support
 - LIS2DW accelerometer (not ADXL345)
 
-All content has been **verified on live K2 Plus hardware via SSH**.
+Public installation is suspended. Pages include historical material and separately labelled maintenance-candidate evidence. See the [maintenance reference](docs/helper-script/maintenance-candidate.md) for exact option numbers and release gates.
 
 ## Features
 
-- Moonraker Extensions & Update Manager
+- Moonraker Extensions and separate blocked Safe Update Manager
 - Fluidd & Mainsail web interfaces
 - Fans Control, Useful Macros, Z-Offset, M600 support
 - KAMP (Klipper Adaptive Meshing & Purging)

@@ -5,7 +5,7 @@ The K2 Plus Helper Script supports multiple independent add-ons. An entry in
 evidence of the installed application version or of compatibility.
 
 !!! warning "Current release gate — 28 November 2026"
-    Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md). Public installation remains suspended. Preserve the existing camera integration exactly.
+    Public Helper Script installation remains suspended. The legacy distribution was withdrawn. No replacement release is approved. See the [maintenance reference](maintenance-candidate.md) for candidate behavior and outstanding validation.
 
 ## Read-only audit
 
@@ -62,9 +62,7 @@ The maintenance branch has additional fail-safe changes:
 
 - Entware removal no longer deletes all of `/opt`, which is shared with
   HelixScreen. An Entware-specific removal procedure remains to be designed.
-- The HelixScreen update path now requires a second explicit confirmation,
-  checks the updater's exit status, and offers a controlled reboot. **This does
-  not establish compatibility of the newest HelixScreen with K2 Plus.**
+- HelixScreen installation, update and removal are blocked. Any future approved installation requires advance notice and a controlled reboot.
 - The legacy Moonraker installer is withdrawn. Its replacement lifecycle passes isolated regression tests; final review and live deployment remain pending.
 - KAMP and Timelapse installers no longer automatically invoke that blocked
   Moonraker Extensions path when the dependency is missing. Their own upgrade
@@ -74,13 +72,7 @@ The maintenance branch has additional fail-safe changes:
 
 ## Fluidd and Mainsail — staged web-asset updates
 
-The maintenance branch includes `scripts/web_ui_release.py`, which fetches
-the official latest published release metadata, requires the user to type
-`INSTALL`, downloads the selected release, validates archive paths and
-size limits, and stages the new static files before replacing the web UI
-directory. It preserves the previous directory as
-`/usr/share/fluidd.previous-helper` or
-`/usr/share/mainsail.previous-helper` for manual rollback.
+The maintenance branch updater supports existing Mainsail only. It checks the pinned official v2.19.0 archive SHA-256, validates paths and size, asks for `INSTALL` confirmation and retains the original directory at `/usr/share/mainsail.previous-helper`.
 
 The installer **does not edit nginx configuration, change camera routes, or
 restart nginx, Moonraker, or Klipper**. A pre-existing rollback directory
@@ -115,10 +107,7 @@ calibration commands, unverified M600/PAUSE_BASE behavior with CFS, and
 firmware-dependent shaper and Z-offset commands. These feature installers
 are now fail-closed while replacements are developed.
 
-Fresh HelixScreen installation is also paused because the legacy path
-downloads and executes an unverified HTTP script. The update path now
-requires a reboot after a successful update. HelixScreen removal remains
-blocked until the uninstall/recovery sequence is verified.
+HelixScreen installation, updates and removal are paused. A future installation requires a verified recovery procedure and separately approved controlled reboot.
 
 The Helper Script repository now includes offline shell-syntax and safety
 invariant checks in `tests/test_safety.py`, triggered by a GitHub Actions
@@ -136,8 +125,7 @@ feature at a time, never an unattended install-all sequence.
 ## K2 Plus Firmware Inspector — menu option 28
 
 The development branch includes a read-only firmware inspector. Select
-**28) K2 Plus Firmware Inspector (read-only)** to generate
-`/tmp/k2-inspection.txt`. Retrieve the report through WinSCP and
+**28) K2 Plus Firmware Inspector (read-only)** to display its report in the terminal. Review it and
 **review it before sharing**. The inspector lists configuration file
 paths, short SHA-256 digests, selected macro/extension section names,
 and include references, and compares matching relative paths across

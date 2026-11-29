@@ -1,5 +1,7 @@
 # Camera Support for Fluidd and Mainsail — K2 Plus
 
+> The existing go2rtc integration, injected scripts and nginx routing are protected. Maintenance camera removal is blocked. See the [maintenance reference](../helper-script/maintenance-candidate.md).
+
 The K2 Plus has a built-in camera that uses a proprietary WebRTC protocol on port 8000 (`webrtc_local`). go2rtc connects to it directly and re-serves the stream to both Fluidd and Mainsail.
 
 !!! success "Camera fix — tested and working!"

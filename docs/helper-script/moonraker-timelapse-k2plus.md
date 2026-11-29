@@ -1,5 +1,7 @@
 # Moonraker Timelapse — K2 Plus
 
+> Maintenance Option 11 installation and removal are blocked. Existing sessions and camera integration must be preserved. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026: installation and removal blocked"
     The legacy Timelapse installer can overwrite Moonraker component files and Klipper macros. Existing K2 Plus configurations may already contain `[timelapse]`; do not blindly reinstall, delete, or replace it. The unmerged development branch blocks both operations until component ownership, camera compatibility, and a reversible migration are verified. The instructions below document historical usage, not a currently approved installation procedure.
 
@@ -59,4 +61,4 @@ Moonraker Timelapse uses the snapshot URL from the camera configuration to captu
 http://<printer-ip>:4409/go2rtc/api/frame.jpeg?src=k2plus
 ```
 
-Ensure [Camera Support](../../configurations/configure-camera.md) is installed before enabling timelapse.
+Ensure [Camera Support](../configurations/configure-camera.md) is installed before enabling timelapse.

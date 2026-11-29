@@ -1,5 +1,7 @@
 # Entware Package Manager — K2 Plus
 
+> Maintenance Option 13 installation and removal are blocked. Do not erase the shared /opt tree. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review"
     The `/opt` directory can be shared with HelixScreen. Never remove all of `/opt` when uninstalling Entware; the maintenance branch blocks unsafe blanket removal.
 
@@ -41,7 +43,7 @@ The installer will:
 
 ## Installing Packages
 
-After installation, select option 15 again to install useful packages:
+After installation, select legacy Entware option again to install useful packages:
 
 | Package | Description |
 |---|---|

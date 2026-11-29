@@ -1,5 +1,7 @@
 # Klipper Adaptive Meshing & Purging — K2 Plus
 
+> Maintenance Option 9 installation and removal are blocked. Existing adaptive macros require ownership review. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 compatibility review"
     A diagnostic found `KAMP/KAMP_Settings.cfg` present but not included in the inspected active `printer.cfg` include graph. Installed files alone do not prove KAMP is active. Moonraker configuration must not be patched with a reverse stock include, and adaptive mesh/CFS compatibility needs verification before installation.
 

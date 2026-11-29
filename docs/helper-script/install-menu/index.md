@@ -1,9 +1,11 @@
 # Install Menu — K2 Plus
 
+> The [maintenance reference](../maintenance-candidate.md) lists every candidate menu option and its current gate.
+
 The install menu provides optional features for the Creality K2 Plus and Combo.
 
 !!! danger "Safety review in progress"
-    The unmerged maintenance branch deliberately blocks several installers, including Moonraker Extensions, fan controls, KAMP, Timelapse, and improved shapers. **Do not use the historical installation order as a recommendation to install everything.** The published Helper Script may differ from the branch under review.
+    The unmerged maintenance branch deliberately blocks several installers, including Fluidd, fan controls, KAMP, Timelapse, and improved shapers. **Do not use the historical installation order as a recommendation to install everything.** The published Helper Script may differ from the branch under review.
 
 ## Feature documentation
 

@@ -1,5 +1,7 @@
 # Install & Update Firmware — K2 Plus
 
+> Vendor firmware reference. The maintenance Helper Script does not authorize flashing, reboot or recovery operations. See the [maintenance reference](../helper-script/maintenance-candidate.md).
+
 This guide explains how to install firmware on the Creality K2 Plus and K2 Plus Combo, and how to enable root SSH access.
 
 !!! warning "This is the K2 Plus guide"
@@ -22,7 +24,7 @@ Before installing or updating firmware, note the following:
 
 Download firmware from the Creality Cloud K2 Plus firmware page:
 
-[Creality Cloud — K2 Series Firmware :material-open-in-new:](https://www.crealitycloud.com/software-firmware/firmware/k2-series){ .md-button }
+[Creality — K2 Plus downloads :material-open-in-new:](https://www.creality.com/download/creality-k2-plus-cfs-combo){ .md-button }
 
 ---
 

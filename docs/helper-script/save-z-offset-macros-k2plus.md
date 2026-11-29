@@ -1,5 +1,7 @@
 # Save Z-Offset Macros — K2 Plus
 
+> Maintenance Option 7 installation and removal are blocked. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review"
     Z-offset operations may home the printer and write `SAVE_CONFIG`, restarting Klipper. The maintenance installer remains blocked pending firmware-specific validation. Back up the current `printer.cfg` and calibrated values first.
 

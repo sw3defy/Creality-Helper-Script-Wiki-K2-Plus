@@ -1,5 +1,7 @@
 # Git Backup — K2 Plus
 
+> Maintenance Option 16 is unavailable. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review"
     Automatic backups are not a substitute for an off-printer, tested restore. Never publish printer credentials, tokens, or private configuration to a public repository.
 
@@ -7,7 +9,7 @@
 Git Backup watches the Klipper configuration folder and automatically backs it up to a GitHub repository whenever a change is made.
 
 !!! note "Entware required"
-    Git Backup requires git to be installed. Install **Entware** (option 15) first, then install git via `opkg install git git-http`.
+    Git Backup requires git to be installed. Install **Entware** (legacy Entware option) first, then install git via `opkg install git git-http`.
 
 ---
 

@@ -1,5 +1,7 @@
 # Restore a Previous Firmware — K2 Plus
 
+> This is a legacy reference. There is no firmware restore entry in the maintenance Helper Script. See the [maintenance reference](maintenance-candidate.md).
+
 !!! warning "November 2026 safety review"
     Firmware rollback and factory reset are destructive recovery operations, not routine troubleshooting steps. Confirm the exact firmware package and recovery procedure and keep an off-printer backup before proceeding.
 
@@ -12,7 +14,7 @@ If a firmware update causes issues, you can restore a previous version using the
 
 Previous K2 Plus firmware versions are available on Creality Cloud:
 
-[Creality Cloud — K2 Series Firmware :material-open-in-new:](https://www.crealitycloud.com/software-firmware/firmware/k2-series){ .md-button }
+[Creality — K2 Plus downloads :material-open-in-new:](https://www.creality.com/download/creality-k2-plus-cfs-combo){ .md-button }
 
 Download the `.img` file for the version you want to restore.
 
