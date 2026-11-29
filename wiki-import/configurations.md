@@ -26,7 +26,7 @@ Replace `<printer-ip>` with your printer's IP address (found in **Settings → N
 
 ## Mainsail Web Interface
 
-If Mainsail is already installed and its nginx route works, access it on port `4409`. Maintenance Option 3 updates existing assets only:
+If Mainsail is already installed and its nginx route works, access it on port `4409`. Maintenance Option 3 is blocked pending rollback review:
 
 ```
 http://<printer-ip>:4409

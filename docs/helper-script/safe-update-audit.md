@@ -72,7 +72,7 @@ The maintenance branch has additional fail-safe changes:
 
 ## Fluidd and Mainsail — staged web-asset updates
 
-The maintenance branch updater supports existing Mainsail only. It checks the pinned official v2.19.0 archive SHA-256, validates paths and size, asks for `INSTALL` confirmation and retains the original directory at `/usr/share/mainsail.previous-helper`.
+The previous development updater supported existing Mainsail only. Option 3 now refuses all mutations pending health-check rollback review. It checks the pinned official v2.19.0 archive SHA-256, validates paths and size, asks for `INSTALL` confirmation and retains the original directory at `/usr/share/mainsail.previous-helper`.
 
 The installer **does not edit nginx configuration, change camera routes, or
 restart nginx, Moonraker, or Klipper**. A pre-existing rollback directory
