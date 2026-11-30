@@ -1,8 +1,32 @@
 # Creality K2 Plus — Helper Script Wiki
 
-!!! danger "WORK IN PROGRESS — 28 November 2026"
-    Public Helper Script installation remains suspended. Do not follow legacy installation or modification instructions. Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md). The earlier 29 November target is not a confirmed release date. Follow [development PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7) and the [Changelog](changelog.md).
+!!! danger "ACTIVE DEVELOPMENT — 30 November 2026"
+    Public Helper Script installation remains suspended. Do not follow legacy installation or modification instructions. Existing installations are not automatically modified. No new release date is confirmed. Follow [development PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7) and the [Changelog](changelog.md).
 
+## Latest development progress
+
+### 30 November 2026
+
+- Improved automated development, regression testing, independent review and assignment recovery. The development supervisor passed 90 controller tests and seven additional safety checks; these are not printer validation tests.
+- Continued offline work on Option 1, Fluidd, Mainsail and Safe Update Manager (Option 29). Candidate validation remains in progress.
+
+### 29 November 2026
+
+- Continued installation archive integrity and reproducibility work, including exact archive bytes and dependency closure.
+- Advanced disposable Mainsail rollback and recovery validation and Fluidd filesystem compatibility investigation.
+- Prepared additional Safe Update Manager tests and an audit of temporarily disabled functionality.
+- Continued documentation maintenance and Wiki synchronization work.
+
+### 28 November 2026
+
+- Option 1 passed 25/25 isolated lifecycle tests and four repository test suites at that stage. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md).
+- Historical live observations included object and metadata processing, Mainsail v2.19.0 and its browser camera check.
+
+### Current priorities and release status
+
+Reliable installation, update, removal and rollback; preservation of stock firmware, CFS and camera functionality; and comprehensive offline regression testing before physical printer validation. Fluidd replacement remains blocked pending overlay filesystem validation. Fresh activation, reboot persistence, physical CFS and printing remain unverified. Native Moonraker Update Manager remains disabled and the separate Safe Update Manager is not released.
+
+Thank you for your patience and continued support. Development is ongoing.
 
 <div style="display:flex;gap:20px;margin-bottom:20px;">
 <div style="flex:1;text-align:center;"><img src="https://drive.google.com/thumbnail?id=1CIxSAh3cxYCOOIXIYoKQgjuqBXqa_m67&sz=w600" alt="Creality K2 Plus"><br><strong>Creality K2 Plus</strong></div>
