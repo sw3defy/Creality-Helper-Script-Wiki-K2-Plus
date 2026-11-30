@@ -1,5 +1,12 @@
 # Changelog
 
+## 30 November 2026 — Stock First development reset
+
+Public installation remains suspended. PR #7 is superseded, not the active development route. See the [current architecture and validation status](index.md). Official firmware 1.1.8.0, verified local backups, 94 stock macro references and the V3.1 integrity checker (860 protected entries) establish the new development baseline. Production bootstrap integration and sequential option validation remain pending.
+
+!!! warning "Historical entries below are not current instructions"
+    Earlier automatic stock patches, macro overrides and restoration approaches are superseded. Do not apply them. Earlier test results apply only to their tested configurations.
+
 ## WORK IN PROGRESS — 28 November 2026
 
 Public installation remains suspended; legacy installers are withdrawn. Option 1 (Moonraker Extensions) has passed 25/25 isolated lifecycle tests and all four repository test suites. Final transaction safety review and live deployment remain pending. On the inspected K2 Plus, existing object-processing corrections and metadata processing were verified; Mainsail v2.19.0 was updated and its camera checked in a browser. Fluidd replacement remains blocked by an overlay filesystem rename failure. Fresh activation, reboot persistence, physical CFS and printing are not yet validated. Native Moonraker Update Manager remains disabled; the separate Safe Update Manager is not released. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md).
