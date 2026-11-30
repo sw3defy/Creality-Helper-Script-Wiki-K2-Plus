@@ -8,7 +8,9 @@
 ### 30 November 2026
 
 - Improved automated development, regression testing, independent review and assignment recovery. The development supervisor passed 90 controller tests and seven additional safety checks; these are not printer validation tests.
-- Continued offline work on Option 1, Fluidd, Mainsail and Safe Update Manager (Option 29). Candidate validation remains in progress.
+- Physical printer validation: Option 1 existing Moonraker Extensions installation verified; Option 2 Fluidd v1.38.1 passed live installation/repair and browser acceptance. Fluidd now uses persistent UDISK storage, retains original firmware-backed assets and verified rollback data, and uses atomic update transactions.
+- Live camera playback confirmed by the owner in both Fluidd and Mainsail. Reboot persistence and automatic recovery remain unverified.
+- [Exact hardware-tested source snapshot](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/2f04320590aab62d4311a11d468bff71c7df720d) published on a separate validation branch; not a stable release. Next physical test: Option 3 Mainsail.
 
 ### 29 November 2026
 
@@ -24,7 +26,7 @@
 
 ### Current priorities and release status
 
-Reliable installation, update, removal and rollback; preservation of stock firmware, CFS and camera functionality; and comprehensive offline regression testing before physical printer validation. Fluidd replacement remains blocked pending overlay filesystem validation. Fresh activation, reboot persistence, physical CFS and printing remain unverified. Native Moonraker Update Manager remains disabled and the separate Safe Update Manager is not released.
+Reliable installation, update, removal and rollback; preservation of stock firmware, CFS and camera functionality; and comprehensive offline regression testing before physical printer validation. Fluidd UDISK replacement passed on the test printer; persistent first-time migration interruption recovery and automated stock restoration remain release blockers. Other firmware layouts are not yet validated. Fresh activation, reboot persistence, physical CFS and printing remain unverified. Native Moonraker Update Manager remains disabled and the separate Safe Update Manager is not released.
 
 Thank you for your patience and continued support. Development is ongoing.
 
