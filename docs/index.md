@@ -1,34 +1,32 @@
 # Creality K2 Plus — Helper Script Wiki
 
 !!! danger "ACTIVE DEVELOPMENT — 30 November 2026"
-    Public Helper Script installation remains suspended. Do not follow legacy installation or modification instructions. Existing installations are not automatically modified. No new release date is confirmed. Follow [development PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7) and the [Changelog](changelog.md).
+    Public installation and updates remain suspended. Do not follow legacy installation or modification instructions. No new release date is confirmed. PR #7 is superseded and is retained only as historical development evidence.
 
-## Latest development progress
+## Stock First — new development architecture
 
-### 30 November 2026
+Following investigation of CFS cutting, movement and native connectivity problems, development has moved away from the integration approach in PR #7. The test K2 Plus was factory-reset and upgraded using official Creality firmware 1.1.8.0. Native self-checks and cutter calibration were completed by the owner; homing, XYZ movement and Creality Print connectivity passed. Separate post-reset CFS switching and completed print results are not yet recorded.
 
-- Improved automated development, regression testing, independent review and assignment recovery. The development supervisor passed 90 controller tests and seven additional safety checks; these are not printer validation tests.
-- Physical printer validation: Option 1 existing Moonraker Extensions installation verified; Option 2 Fluidd v1.38.1 passed live installation/repair and browser acceptance. Fluidd now uses persistent UDISK storage, retains original firmware-backed assets and verified rollback data, and uses atomic update transactions.
-- Live camera playback confirmed by the owner in both Fluidd and Mainsail. Reboot persistence and automatic recovery remain unverified.
-- [Exact hardware-tested source snapshot](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/2f04320590aab62d4311a11d468bff71c7df720d) published on a separate validation branch; not a stable release. Next physical test: Option 3 Mainsail.
+- Preserve original Creality firmware, scripts, movement macros, motor protection, CFS and calibration. Prefer native macros and APIs over replacements.
+- Install a mandatory Stock Integrity Checker before optional features. Block modifications on unexplained differences; never automatically overwrite or restore stock files.
+- Keep add-ons separate wherever possible. Any unavoidable stock modification requires explicit review and approval.
+- Verify integrity before and after installation, update and removal. Retain read-only diagnostics on failure.
+- Validate options 1–29 individually in numerical order, including native connectivity and relevant hardware regression checks.
 
-### 29 November 2026
+### Verified development milestones
 
-- Continued installation archive integrity and reproducibility work, including exact archive bytes and dependency closure.
-- Advanced disposable Mainsail rollback and recovery validation and Fluidd filesystem compatibility investigation.
-- Prepared additional Safe Update Manager tests and an audit of temporarily disabled functionality.
-- Continued documentation maintenance and Wiki synchronization work.
+- Four verified local stock backup archives and a separate verified reference library (113 files plus checksum manifest).
+- V3.1 integrity checker: 860 unique protected entries verified on the test printer, zero unexplained differences. V2 and V3 passed 32 isolated regression tests combined.
+- 94 original macros, 73 potential macro dependency links, 206 literal native command names and 156 macro-to-native-command links catalogued. Static analysis is not proof of runtime availability or safe invocation.
+- Previous Fluidd, Mainsail, camera and managed Moonraker work will be reused where compatible with Stock First. Earlier hardware results are historical, not approval of the new architecture.
 
-### 28 November 2026
+### Next steps
 
-- Option 1 passed 25/25 isolated lifecycle tests and four repository test suites at that stage. See the [development regression report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/61ba25f1d5b8747503a2689d51ea32808bf4d117/docs/moonraker-option-1-regression-2026-11-28.md).
-- Historical live observations included object and metadata processing, Mainsail v2.19.0 and its browser camera check.
+Complete generic baseline generation, controlled calibration approval, explicit add-on registration and mandatory bootstrap guards. Then validate Option 1 (Moonraker Extensions), followed by options 2–29. Other firmware versions and printer variants remain unvalidated. No replacement installer is released.
 
-### Current priorities and release status
+Original firmware and macro bodies are retained privately; no proprietary firmware archive is distributed. PR #7 will not be merged as the active solution. See the [Changelog](changelog.md) for historical development records.
 
-Reliable installation, update, removal and rollback; preservation of stock firmware, CFS and camera functionality; and comprehensive offline regression testing before physical printer validation. Fluidd UDISK replacement passed on the test printer; persistent first-time migration interruption recovery and automated stock restoration remain release blockers. Other firmware layouts are not yet validated. Fresh activation, reboot persistence, physical CFS and printing remain unverified. Native Moonraker Update Manager remains disabled and the separate Safe Update Manager is not released.
-
-Thank you for your patience and continued support. Development is ongoing.
+Thank you for your patience and continued support.
 
 <div style="display:flex;gap:20px;margin-bottom:20px;">
 <div style="flex:1;text-align:center;"><img src="https://drive.google.com/thumbnail?id=1CIxSAh3cxYCOOIXIYoKQgjuqBXqa_m67&sz=w600" alt="Creality K2 Plus"><br><strong>Creality K2 Plus</strong></div>
