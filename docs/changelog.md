@@ -1,5 +1,11 @@
 # Changelog
 
+## 1 December 2026 — Native hardware detection milestone
+
+Development commit [`ad6afd3`](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/ad6afd348cfde93d1d1443fbb68454e0d3fcdecd) reports 148/148 passing offline regression tests. The core uses per-printer stock references, supports compatibility assessment independently of firmware version display, and provides a technical menu with simple Yes/No confirmations. Native firmware detection uses `fw_printenv version` with validated `sys_version` JSON as a secondary source. Native read-only Moonraker `box` status detects CFS units and slot capacity without inferring loaded filament. One connected CFS was observed on the test printer; multiple-unit and no-CFS regression cases are synthetic. No new core deployment or Moonraker changes have been performed. Public installation remains suspended.
+
+Next: complete native single- and multicolor baseline prints, assess OrcaSlicer native connectivity and CFS synchronization, then validate the controlled core update before Option 1. No public release date is confirmed. STOCK FIRST. NATIVE FIRST. ADD-ONS SECOND.
+
 ## 30 November 2026 — Stock First development reset
 
 Public installation remains suspended. PR #7 is superseded, not the active development route. See the [current architecture and validation status](index.md). Official firmware 1.1.8.0, verified local backups, 94 stock macro references and the V3.1 integrity checker (860 protected entries) establish the new development baseline. Production bootstrap integration and sequential option validation remain pending.
