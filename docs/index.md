@@ -1,6 +1,6 @@
 # Creality K2 Plus — Helper Script Wiki
 
-!!! danger "ACTIVE DEVELOPMENT — 30 November 2026"
+!!! danger "ACTIVE DEVELOPMENT — 1 December 2026"
     Public installation and updates remain suspended. Do not follow legacy installation or modification instructions. No new release date is confirmed. PR #7 is superseded and is retained only as historical development evidence.
 
 ## Stock First — new development architecture
@@ -9,7 +9,7 @@ Following investigation of CFS cutting, movement and native connectivity problem
 
 - Preserve original Creality firmware, scripts, movement macros, motor protection, CFS and calibration. Prefer native macros and APIs over replacements.
 - Install a mandatory Stock Integrity Checker before optional features. Block modifications on unexplained differences; never automatically overwrite or restore stock files.
-- Keep add-ons separate wherever possible. Any unavoidable stock modification requires explicit review and approval.
+- Keep add-ons separate wherever possible. Native firmware, scripts and configuration must not be modified by add-ons.
 - Verify integrity before and after installation, update and removal. Retain read-only diagnostics on failure.
 - Validate options 1–29 individually in numerical order, including native connectivity and relevant hardware regression checks.
 
@@ -20,9 +20,11 @@ Following investigation of CFS cutting, movement and native connectivity problem
 - 94 original macros, 73 potential macro dependency links, 206 literal native command names and 156 macro-to-native-command links catalogued. Static analysis is not proof of runtime availability or safe invocation.
 - Previous Fluidd, Mainsail, camera and managed Moonraker work will be reused where compatible with Stock First. Earlier hardware results are historical, not approval of the new architecture.
 
-### Next steps
+### 1 December 2026 — Native hardware detection milestone
 
-Complete generic baseline generation, controlled calibration approval, explicit add-on registration and mandatory bootstrap guards. Then validate Option 1 (Moonraker Extensions), followed by options 2–29. Other firmware versions and printer variants remain unvalidated. No replacement installer is released.
+Development commit [`ad6afd3`](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/ad6afd348cfde93d1d1443fbb68454e0d3fcdecd) reports 148/148 passing offline regression tests. The core uses per-printer stock references, supports compatibility assessment independently of firmware version display, and provides a technical menu with simple Yes/No confirmations. Native firmware detection uses `fw_printenv version` with validated `sys_version` JSON as a secondary source. Native read-only Moonraker `box` status detects CFS units and slot capacity without inferring loaded filament. One connected CFS was observed on the test printer; multiple-unit and no-CFS regression cases are synthetic. No new core deployment or Moonraker changes have been performed. Public installation remains suspended.
+
+Next: complete native single- and multicolor baseline prints, assess OrcaSlicer native connectivity and CFS synchronization, then validate the controlled core update before Option 1. No public release date is confirmed. STOCK FIRST. NATIVE FIRST. ADD-ONS SECOND.
 
 Original firmware and macro bodies are retained privately; no proprietary firmware archive is distributed. PR #7 will not be merged as the active solution. See the [Changelog](changelog.md) for historical development records.
 
