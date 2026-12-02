@@ -1,5 +1,19 @@
 # Changelog
 
+## 2 December 2026 — Physical recovery independence acceptance (SR.04A)
+
+[Development acceptance commit 5246476](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/5246476314c3c9a432823de4d9850d0d3129f85f).
+
+- SR.04 stopped before removal because approved baseline retention and independent journal resume were incomplete. Both defects were corrected in SR.04A.
+- Physical core update, Complete Uninstall and reinstall passed on the test printer. Installed version: 0.3.1-dev; all optional features remain locked.
+- Original approved schema-3 bundle retained byte for byte; reference manifest unchanged; independent stock verification passed with the installation absent.
+- Owner verified native touchscreen, Creality Print connectivity and camera preview while the core was absent.
+- Reinstall reused the existing reference without recapture: 165.12 seconds bootstrap, 168.21 seconds end-to-end SSH. All 11 installed components and native integrity verified.
+- 208/208 offline tests passed on each development Python runtime. Interrupted journal resume was tested offline, not by physical power loss.
+- External export and physical power-loss recovery remain unverified. Hardware-affecting Revert to Stock remains blocked pending a verified native CFS idle interlock.
+
+Next: option 02 Moonraker compatibility and safe activation, reusing historical evidence. Public installation remains suspended.
+
 ## 2 December 2026 — Physical Stock Reference Library acceptance (SR.03)
 
 [Development commit e2cade2](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/e2cade2eea00ed51bcaf739b6bd784cebe715d00) records the first successful physical reference capture and core update on the test K2 Plus. SR.02 passed 199/199 offline tests on both development Python runtimes; SR.03 passed 205/205 on both.
