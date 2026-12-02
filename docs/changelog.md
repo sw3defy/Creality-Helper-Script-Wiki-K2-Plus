@@ -1,5 +1,19 @@
 # Changelog
 
+## 2 December 2026 — Stock First foundation progress
+
+- Historical native hardware baseline: single-colour print 12/12, multicolour print 13/13, power-cycle checks 8/8; installed core integrity and startup passed on the test printer.
+- Native Fluidd v1.30.0-f3e4ac3 matches the official upstream release 153/153 files. Native nginx and camera routing are separate from the bundle. Native Python is 3.9.12.
+- The 94 native macro definitions include five underscore-prefixed macros, explaining the reported 89 visible entries; individual full frontend behavior remains to be verified.
+- [Recovery framework](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/1aba78bdeaae36d9220b3ca15226778178aec662): 176/176 offline tests on Python 3.9.25 and 3.15.2.
+- [Stock Reference Library](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/ccb39b19c4a8c1aef6380e8be465e9338d95cab8): 191/191 offline tests on Linux Python 3.14.4. Separate ROM and working snapshots, guarded export and recovery preservation are implemented offline. Target capture, full history integration, current ARMv7 execution and target runtime validation remain outstanding.
+- Development menu: 01 Stock Reference Library, 02–30 existing features and diagnostics, 31 Revert to Stock, 32 Complete Uninstall. Historical test IDs are unchanged.
+- Physical recovery remains blocked where CFS mechanical idle cannot be verified. Creality Print compatibility with the independent upstream Moonraker candidate is unresolved. No new candidate or reference-library deployment has been authorized.
+
+Next: finish SR.02 readiness checks, then controlled physical reference and recovery acceptance followed by individual feature validation. Reuse historical evidence and perform only change-relevant regression tests. Public installation remains suspended; no release date is confirmed.
+
+STOCK FIRST. NATIVE FIRST. ADD-ONS SECOND. ALWAYS REVERSIBLE.
+
 ## 1 December 2026 — Native hardware detection milestone
 
 Development commit [`ad6afd3`](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/ad6afd348cfde93d1d1443fbb68454e0d3fcdecd) reports 148/148 passing offline regression tests. The core uses per-printer stock references, supports compatibility assessment independently of firmware version display, and provides a technical menu with simple Yes/No confirmations. Native firmware detection uses `fw_printenv version` with validated `sys_version` JSON as a secondary source. Native read-only Moonraker `box` status detects CFS units and slot capacity without inferring loaded filament. One connected CFS was observed on the test printer; multiple-unit and no-CFS regression cases are synthetic. No new core deployment or Moonraker changes have been performed. Public installation remains suspended.
