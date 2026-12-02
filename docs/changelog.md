@@ -1,5 +1,18 @@
 # Changelog
 
+## 2 December 2026 — Physical Stock Reference Library acceptance (SR.03)
+
+[Development commit e2cade2](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/e2cade2eea00ed51bcaf739b6bd784cebe715d00) records the first successful physical reference capture and core update on the test K2 Plus. SR.02 passed 199/199 offline tests on both development Python runtimes; SR.03 passed 205/205 on both.
+
+- Reference: 11,885 ROM entries, 11,728 working entries, one LMDB archive; 386 scoped ROM/active differences recorded, not automatically classified as corruption.
+- Storage: approximately 820 MiB; capture approximately 17 minutes (estimated).
+- Native Moonraker, Klipper readiness and Fluidd availability were maintained during observed checks.
+- Core updated from 0.2.0-dev to 0.3.0-dev; 18 owned paths verified, 11/11 installed source components matched, approved baseline preserved and reference reuse passed.
+- Native Python 3.9.12 parsed all 18 packaged Python files; target shell syntax passed. No optional feature was activated.
+- CFS snapshot files are not guaranteed to represent atomic state. Physical uninstall/reinstall, external export and power-loss behavior remain unverified. Hardware-affecting Revert to Stock remains blocked pending a reliable CFS idle interlock.
+
+Next: SR.04 controlled Complete Uninstall and reinstall with reference preservation, then sequential feature acceptance. Public installation remains suspended; this is one-printer evidence, not fleet-wide approval.
+
 ## 2 December 2026 — Stock First foundation progress
 
 - Historical native hardware baseline: single-colour print 12/12, multicolour print 13/13, power-cycle checks 8/8; installed core integrity and startup passed on the test printer.
