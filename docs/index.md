@@ -16,7 +16,7 @@ These are architectural requirements. They are not a claim that the current pres
 
 ## Verified development status
 
-As of 3 December 2026, the Fluidd 4408 presentation lifecycle has been implemented and exercised offline with synthetic references, ownership registries, private Linux bind mounts, service fixtures and recovery tests. A focused route/lifecycle suite passed 154/154; the complete suite ran 289 tests with 287 passed and 2 Node-dependent skips on both Linux Python 3.9.25 and 3.15.2. These checks do not prove K2 nginx, OpenWrt overlay, procd, target filesystem, frontend/native behavioral parity, or physical startup compatibility.
+As of 3 December 2026, the Fluidd 4408 presentation lifecycle has been implemented and exercised offline with synthetic references, ownership registries, private Linux bind mounts, service fixtures and recovery tests. A focused route/lifecycle suite passed 154/154. Local WSL runs on Python 3.9.25 and 3.15.2 each ran 291 tests: 289 passed and 2 Node-dependent cases skipped because Node is absent in that WSL image. GitHub Actions run 47176621643 then ran all 291 tests successfully on both Python versions with Node.js 26.13.1. Two new synthetic coexistence/port regressions passed 2/2. These checks do not prove K2 nginx, OpenWrt overlay, procd, target filesystem, frontend/native behavioral parity, or physical startup compatibility.
 
 A previous physical Home-Z operation caused unexpected rearward motion, motor grinding and a Creality resistance fault. The cause remains unresolved. Physical motion testing is suspended. Historical physical tests do not accept the current frontend implementation.
 
