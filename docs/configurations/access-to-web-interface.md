@@ -1,57 +1,12 @@
-# Access to Web Interface — K2 Plus
+# Access to Web Interface — current status
 
-The K2 Plus ships with **Fluidd pre-installed** at port `4408`. No installation is required to access it.
+The port requirements below describe the current Stock First architecture, not a released installation. The public installer remains disabled; do not change native networking or nginx manually.
 
----
+| Service | Required address | Current evidence |
+|---|---|---|
+| Full Fluidd | `http://<printer-ip>:4408` | Reversible route implementation is offline tested; target installation and acceptance are pending. |
+| Full Mainsail | `http://<printer-ip>:4409` | Required port; current physical service acceptance is pending. |
+| Native Creality Moonraker | `http://<printer-ip>:7125` | Remains authoritative. |
+| Native Fluidd | Original native route on 4408 when Full Fluidd is disabled/removed | No separate native Fluidd port is required. |
 
-## Fluidd Web Interface
-
-Fluidd is the primary web interface on the K2 Plus.
-
-Open your browser and navigate to:
-
-```
-http://<printer-ip>:4408
-```
-
-Replace `<printer-ip>` with your printer's IP address (found in **Settings → Network** on the touchscreen).
-
-<img src="../../assets/img/Access-to-Web-Interface/Fluidd_Web_Interface.png">
-
----
-
-## Mainsail Web Interface
-
-Mainsail is not pre-installed. Install it via the Helper Script (option 9) to access it on port `4409`:
-
-```
-http://<printer-ip>:4409
-```
-
-<img src="../../assets/img/Access-to-Web-Interface/Mainsail_Web_Interface.png">
-
----
-
-## Creality Web Interface
-
-The original Creality web interface is accessible on port 80:
-
-```
-http://<printer-ip>
-```
-
-This is used by **Creality Print** for WiFi printing.
-
-!!! warning
-    If you remove the Creality Web Interface using the Helper Script Customize Menu, WiFi printing with Creality Print will stop working. You can restore it at any time from the same menu.
-
----
-
-## Setting Fluidd or Mainsail as Default (Port 80)
-
-With the Helper Script you can replace the Creality Web Interface with Fluidd or Mainsail on port 80. Useful for hardware that does not support custom port numbers.
-
-Configure from Helper Script → Customize Menu → **Remove & Restore Creality Web Interface**.
-
-- **Fluidd** as default: accessible at both `http://<ip>/` and `http://<ip>:4408/`
-- **Mainsail** as default: accessible at both `http://<ip>/` and `http://<ip>:4409/`
+Creality Print must keep all original native communication paths. Camera integration is handled separately by Option 05. Do not alter native nginx, port 80 routing, Creality services, or printer configuration to match historical instructions below this project.

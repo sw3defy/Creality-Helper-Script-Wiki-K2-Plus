@@ -1,3 +1,6 @@
+!!! warning "Historical guidance — not current deployment instructions"
+    This page may describe retired menu numbers, ports, service changes, or stock-file edits. The public installer is disabled. Follow the [current Stock First status](index.md) and do not apply old changes to a printer.
+
 # Install Helper Script — K2 Plus
 
 !!! danger "WORK IN PROGRESS — 28 November 2026"

@@ -93,11 +93,14 @@ nav:
   - Helper Script for Creality K2 Plus:
       - Helper Script for Creality K2 Plus: helper-script/index.md
       - Install Helper Script: helper-script/helper-script-installation.md
+      - Stock Reference Library: helper-script/stock-reference-library.md
+      - Stock Integrity Checker: helper-script/stock-integrity-checker.md
+      - Revert to Stock & Complete Uninstall: helper-script/recovery.md
       - Safe Update Audit: helper-script/safe-update-audit.md
       - Timelapse & Benchy Clogging Investigation: helper-script/timelapse-clogging-investigation-2026-11.md
       - Install Menu:
           - Install Menu: helper-script/install-menu/index.md
-          - Moonraker Extensions: helper-script/moonraker-k2plus.md
+          - Moonraker Compatibility: helper-script/moonraker-k2plus.md
           - Fluidd (update / repair): helper-script/fluidd-k2plus.md
           - Mainsail: helper-script/mainsail-k2plus.md
           - Fans Control Macros: helper-script/fans-control-macros-k2plus.md

@@ -1,22 +1,8 @@
-# Install Menu — K2 Plus
+# Install Menu — current status
 
-The install menu provides optional features for the Creality K2 Plus and Combo.
+!!! danger "Historical menu instructions"
+    Menu numbers and install steps on legacy Wiki pages are not current production guidance. The public installer is disabled, and unaccepted mutations remain locked.
 
-!!! danger "Safety review in progress"
-    The unmerged maintenance branch deliberately blocks several installers, including Moonraker Extensions, fan controls, KAMP, Timelapse, and improved shapers. **Do not use the historical installation order as a recommendation to install everything.** The published Helper Script may differ from the branch under review.
+The development menu preserves existing numbering and separates core recovery from optional features. Current architectural port requirements are Full Fluidd 4408, Full Mainsail 4409, and native Moonraker 7125. Native Fluidd is restored to its original 4408 route when Full Fluidd is disabled or removed. Camera support is a separate Option 05.
 
-## Feature documentation
-
-- [Moonraker Extensions](../moonraker-k2plus.md)
-- [Fluidd](../fluidd-k2plus.md)
-- [Mainsail](../mainsail-k2plus.md)
-- [Fan Control Macros](../fans-control-macros-k2plus.md)
-- [Useful Macros](../useful-macros-k2plus.md)
-- [KAMP](../klipper-adaptive-meshing-and-purging-k2plus.md)
-- [Improved Shapers](../improved-shapers-calibrations-k2plus.md)
-- [Moonraker Timelapse](../moonraker-timelapse-k2plus.md)
-- [HelixScreen](../helixscreen-k2plus.md)
-
-## Required safeguards
-
-Review the [Safe Update Audit](../safe-update-audit.md), inspect the active configuration, back up files off-printer, and use only validated firmware-specific procedures. HelixScreen requires an immediate reboot following installation; do not hard-reset during a slow first boot.
+No menu option may bypass reference, ownership, native integrity, dependency, service readiness, safety, or recovery checks. A displayed status must reflect a live verified check. See [recovery requirements](../recovery.md) and [Stock First architecture](../index.md).
