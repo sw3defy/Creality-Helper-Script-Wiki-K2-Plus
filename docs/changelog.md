@@ -3,6 +3,7 @@
 
 - Current architecture requires Full Fluidd on 4408, Full Mainsail on 4409 and native Creality Moonraker on 7125. Native Fluidd must return to its original 4408 route when Full Fluidd is disabled or removed; native Fluidd has no separate port allocation.
 - The Fluidd 4408 reversible presentation and lifecycle integration is implemented and offline tested in development. Physical target acceptance remains pending; target nginx, OpenWrt mounts, procd startup, native behavior and reboot acceptance have not been established by these offline tests.
+- Final Linux regression: 154/154 focused route/lifecycle tests passed; the complete suite ran 289 tests with 287 passed and 2 Node-dependent skips on Python 3.9.25 and 3.15.2.
 - Public installation and executable release remain disabled. Full Mainsail physical acceptance and Camera Option 05 remain pending. A prior Home-Z movement incident keeps physical motion testing suspended.
 - Legacy instructions on this site that assign ports 8088/8090, alter native nginx or stock printer configuration, or replace Creality web routing are historical and superseded.
 
