@@ -4,6 +4,7 @@ on:
     branches:
       - main
 permissions:
+  actions: write
   contents: read
   pages: write
   id-token: write
@@ -17,10 +18,21 @@ jobs:
           python-version: 3.x
       - run: pip install mkdocs-material mkdocs-glightbox
       - run: mkdocs build
-      - uses: actions/upload-pages-artifact@v3
+      - name: Package Pages artifact
+        run: |
+          tar \
+            --dereference --hard-dereference \
+            --directory site/ \
+            -cvf "$RUNNER_TEMP/artifact.tar" \
+            --exclude=.git \
+            --exclude=.github \
+            --exclude=.[^/]* \
+            .
+      - uses: actions/upload-artifact@v4
         with:
-          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          path: site/
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+          overwrite: true
       - uses: actions/deploy-pages@v4
-        with:
-          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
