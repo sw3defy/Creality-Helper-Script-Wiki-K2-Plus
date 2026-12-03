@@ -3,10 +3,10 @@
 
 # Camera Support for Fluidd and Mainsail — K2 Plus
 
-The K2 Plus has a built-in camera that uses a proprietary WebRTC protocol on port 8000 (`webrtc_local`). go2rtc connects to it directly and re-serves the stream to both Fluidd and Mainsail.
+The printer camera integration is a separate Option 05 and is not included with Full Fluidd or Full Mainsail. Current camera installation and acceptance are pending; the public installer remains disabled. The implementation and setup details below are historical research and must not be used to change native services or start a deployment.
 
-!!! success "Camera fix — tested and working!"
-    The camera feed shows automatically in both the Fluidd and Mainsail dashboards after boot, with no manual steps and no dependency between the two interfaces.
+!!! warning "Historical camera results"
+    Earlier owner-observed camera viewing is historical evidence for the then-installed configuration, not acceptance of current frontend code or the independently owned Option 05 design.
 
 ---
 

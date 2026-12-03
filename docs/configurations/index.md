@@ -29,7 +29,10 @@ Replace `<printer-ip>` with your printer's IP address (found in **Settings → N
 
 ## Mainsail Web Interface
 
-Mainsail is not pre-installed. Install it via the Helper Script (option 9) to access it on port `4409`:
+!!! warning "Historical instructions — do not install from this page"
+    The old option 9 instruction and following port-80 replacement guidance are retired. Full Mainsail v2.19.0 is assigned port 4409, but target installation is pending owner approval and live preflight. The public installer remains disabled. See the [current Mainsail status](../helper-script/mainsail-k2plus.md).
+
+When a separately accepted Mainsail installation is available, its required address is:
 
 ```
 http://<printer-ip>:4409
@@ -54,23 +57,18 @@ This is used by **Creality Print** for WiFi printing.
 
 ---
 
-## Setting Fluidd or Mainsail as Default (Port 80)
+## Historical Port 80 replacement guidance — superseded
 
-With the Helper Script you can replace the Creality Web Interface with Fluidd or Mainsail on port 80. Useful for hardware that does not support custom port numbers.
-
-Configure from Helper Script → Customize Menu → **Remove & Restore Creality Web Interface**.
-
-- **Fluidd** as default: accessible at both `http://<ip>/` and `http://<ip>:4408/`
-- **Mainsail** as default: accessible at both `http://<ip>/` and `http://<ip>:4409/`
+Do not replace the Creality web interface, change port 80 routing, or use old Customize Menu procedures. Creality Print keeps its original native communication paths. This section is retained as historical context only.
 
 
 ---
 
 ---
 
-# Camera Support for Fluidd and Mainsail — K2 Plus
+# Camera Support — historical status
 
-The K2 Plus camera is now supported in both Fluidd and Mainsail via a custom WebRTC bridge. See the [Camera Support page](configure-camera.md) for full details.
+Earlier physical tests reported camera viewing in Fluidd, Mainsail, and Creality Print. Those results do not accept the current frontend implementation. Camera integration is a separate Option 05; current installation and acceptance remain pending. See the [current Camera Support status](configure-camera.md).
 
 # Change WiFi Location — K2 Plus
 

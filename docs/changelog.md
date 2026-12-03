@@ -1,6 +1,8 @@
 
 ## 3 December 2026 — Current development status
 
+- The next development core is 0.3.8-dev. Offline review found and fixed a production menu defect that displayed Option 04 but routed it to the generic locked-feature message; it now invokes the existing Mainsail lifecycle on 4409. No printer contact or installation has occurred. Target preflight and physical acceptance remain pending owner approval.
+- GitHub Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed all 293 regressions on Python 3.9.25 and 3.15.2 with Node.js and no skips. This is offline CI evidence only.
 - Current architecture requires Full Fluidd on 4408, Full Mainsail on 4409 and native Creality Moonraker on 7125. Native Fluidd must return to its original 4408 route when Full Fluidd is disabled or removed; native Fluidd has no separate port allocation.
 - The Fluidd 4408 reversible presentation and lifecycle integration is implemented and offline tested in development. Physical target acceptance remains pending; target nginx, OpenWrt mounts, procd startup, native behavior and reboot acceptance have not been established by these offline tests.
 - Final focused route/lifecycle regression: 154/154 passed. Local WSL full suites ran 291 tests on Python 3.9.25 and 3.15.2 (289 passed; 2 Node-dependent skips because Node is absent in WSL). GitHub Actions run [47177703347](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47177703347) ran all 291 tests successfully on both Python versions with Node.js 26.13.1. Two synthetic port/coexistence tests passed 2/2. This is offline evidence only.

@@ -16,7 +16,7 @@ These are architectural requirements. They are not a claim that the current pres
 
 ## Verified development status
 
-As of 3 December 2026, the Fluidd 4408 presentation lifecycle has been implemented and exercised offline with synthetic references, ownership registries, private Linux bind mounts, service fixtures and recovery tests. A focused route/lifecycle suite passed 154/154. Local WSL runs on Python 3.9.25 and 3.15.2 each ran 291 tests: 289 passed and 2 Node-dependent cases skipped because Node is absent in that WSL image. GitHub Actions run [47177703347](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47177703347) then ran all 291 tests successfully on both Python versions with Node.js 26.13.1. Two new synthetic coexistence/port regressions passed 2/2. These checks do not prove K2 nginx, OpenWrt overlay, procd, target filesystem, frontend/native behavioral parity, or physical startup compatibility.
+As of 3 December 2026, the Full Fluidd 4408 presentation lifecycle has been implemented and exercised offline with synthetic references, ownership registries, private Linux bind mounts, service fixtures and recovery tests. The next development core package is `0.3.8-dev`; it fixes the Option 04 Mainsail menu dispatch so it reaches the existing independently owned Mainsail lifecycle on port 4409. This wiring correction is not a printer installation or acceptance. GitHub Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed all 293 tests on Python 3.9.25 and 3.15.2 with Node.js and no skips. Earlier focused routing evidence is recorded below. These checks do not prove K2 nginx, OpenWrt overlay, procd, target filesystem, frontend/native behavioral parity, or physical startup compatibility.
 
 A previous physical Home-Z operation caused unexpected rearward motion, motor grinding and a Creality resistance fault. The cause remains unresolved. Physical motion testing is suspended. Historical physical tests do not accept the current frontend implementation.
 
@@ -24,7 +24,7 @@ A previous physical Home-Z operation caused unexpected rearward motion, motor gr
 
 - Public installer: **disabled**.
 - Full Fluidd: route lifecycle implemented and offline tested; physical route acceptance **pending/blocked**.
-- Full Mainsail: port 4409 remains required; current service physical acceptance **pending**.
+- Full Mainsail: port 4409 remains required; Option 04 dispatch is fixed in the next development core, while target installation and physical acceptance remain **pending owner approval and live preflight**.
 - Camera Option 05: separate validation and acceptance **pending**.
 - Native behavioral parity and safe physical acceptance: **blocked** pending incident investigation and separately authorized safe procedures.
 
