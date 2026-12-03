@@ -1,6 +1,7 @@
 
 ## 3 December 2026 — Current development status
 
+- The Pages deployment workflow now uses a unique artifact name for each run and rerun attempt. This addresses the 3 December deployment failure where a rerun encountered two artifacts both named `github-pages`; the page build and artifact upload had succeeded.
 - The next development core is 0.3.8-dev. Offline review found and fixed a production menu defect that displayed Option 04 but routed it to the generic locked-feature message; it now invokes the existing Mainsail lifecycle on 4409. No printer contact or installation has occurred. Target preflight and physical acceptance remain pending owner approval.
 - GitHub Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed all 293 regressions on Python 3.9.25 and 3.15.2 with Node.js and no skips. This is offline CI evidence only.
 - Current architecture requires Full Fluidd on 4408, Full Mainsail on 4409 and native Creality Moonraker on 7125. Native Fluidd must return to its original 4408 route when Full Fluidd is disabled or removed; native Fluidd has no separate port allocation.
