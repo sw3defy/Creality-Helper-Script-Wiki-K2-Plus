@@ -12,9 +12,11 @@
 - Creality Print keeps its original native communication paths. Native touchscreen, CFS, firmware, macros, configuration and services retain priority.
 - Camera integration is a separate feature under **Option 05**; it is not silently bundled with a frontend.
 
-These are architectural requirements. They are not a claim that the current presentation route or Mainsail service has been accepted on the printer.
+These are architectural requirements. Reported target milestones and remaining acceptance limitations are recorded below.
 
 ## Verified development status
+
+On 4 December 2026, the project test printer reportedly accepted core 0.3.8-dev, recovery v13, Full Fluidd on 4408 and official Mainsail v2.19.0 on 4409. Initial Mainsail connectivity failed because API/WebSocket requests returned the frontend page instead of reaching native Moonraker. The routing correction forwards requests to native Moonraker on 7125. Codex reported successful browser dashboard, temperatures, files, native macros and read-only WebSocket printer objects. [CI run 47309036951](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47309036951) passed for commit eea17c6. Uploads, settings persistence, reboot persistence, menu status and broader acceptance remain unverified. No physical motion or heating was performed; public installation remains disabled.
 
 As of 3 December 2026, the Full Fluidd 4408 presentation lifecycle has been implemented and exercised offline with synthetic references, ownership registries, private Linux bind mounts, service fixtures and recovery tests. The next development core package is `0.3.8-dev`; it fixes the Option 04 Mainsail menu dispatch so it reaches the existing independently owned Mainsail lifecycle on port 4409. This wiring correction is not a printer installation or acceptance. GitHub Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed all 293 tests on Python 3.9.25 and 3.15.2 with Node.js and no skips. Earlier focused routing evidence is recorded below. These checks do not prove K2 nginx, OpenWrt overlay, procd, target filesystem, frontend/native behavioral parity, or physical startup compatibility.
 
@@ -37,8 +39,8 @@ Native firmware, motor control and mechanical causes remain plausible. No causal
 ## Public status
 
 - Public installer: **disabled**.
-- Full Fluidd: route lifecycle implemented and offline tested; physical route acceptance **pending/blocked**.
-- Full Mainsail: port 4409 remains required; Option 04 dispatch is fixed in the next development core, while target installation and physical acceptance remain **pending owner approval and live preflight**.
+- Full Fluidd: installed and healthy on the test printer, as reported; broader acceptance pending.
+- Full Mainsail: installed on 4409; passive browser connectivity reported working after proxy correction; broader acceptance pending.
 - Camera Option 05: separate validation and acceptance **pending**.
 - Native behavioral parity and safe physical acceptance: **blocked** pending incident investigation and separately authorized safe procedures.
 
