@@ -1,3 +1,7 @@
+## 4 December 2026 — Mainsail passive browser milestone
+
+On 4 December 2026, the project test printer reportedly accepted core 0.3.8-dev, recovery v13, Full Fluidd on 4408 and official Mainsail v2.19.0 on 4409. Initial Mainsail connectivity failed because API/WebSocket requests returned the frontend page instead of reaching native Moonraker. The routing correction forwards requests to native Moonraker on 7125. Codex reported successful browser dashboard, temperatures, files, native macros and read-only WebSocket printer objects. [CI run 47309036951](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47309036951) passed for commit eea17c6. Uploads, settings persistence, reboot persistence, menu status and broader acceptance remain unverified. No physical motion or heating was performed; public installation remains disabled.
+
 ## 4 December 2026 — Home-Z incident investigation clarification
 
 - Expanded the [homepage investigation](index.md#home-z-incident-independent-reports-and-native-firmware-findings) with independent K2 Plus homing and grinding reports, including initial setup of a newly purchased printer, and findings from native G28 and CoreXY analysis.
