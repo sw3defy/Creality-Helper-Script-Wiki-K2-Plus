@@ -1,3 +1,8 @@
+## 4 December 2026 — Home-Z incident investigation clarification
+
+- Expanded the [homepage investigation](index.md#home-z-incident-independent-reports-and-native-firmware-findings) with independent K2 Plus homing and grinding reports, including initial setup of a newly purchased printer, and findings from native G28 and CoreXY analysis.
+- Comparable symptoms are not unique to the Helper Script project. No causal link to the Helper Script has been demonstrated; the incident root cause and individual community printers' modification status remain unverified. Physical motion testing remains suspended.
+
 
 ## 3 December 2026 — Current development status
 
