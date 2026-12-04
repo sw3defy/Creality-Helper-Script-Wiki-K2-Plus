@@ -20,6 +20,20 @@ As of 3 December 2026, the Full Fluidd 4408 presentation lifecycle has been impl
 
 A previous physical Home-Z operation caused unexpected rearward motion, motor grinding and a Creality resistance fault. The cause remains unresolved. Physical motion testing is suspended. Historical physical tests do not accept the current frontend implementation.
 
+## Home-Z incident — independent reports and native firmware findings
+
+**The Helper Script has not been established as the cause.** Comparable failures have been reported independently, including during initial setup of a newly purchased K2 Plus. The reports do not establish an identical root cause or certify every printer as unmodified.
+
+- [New K2 Plus, March 2025](https://forum.creality.com/t/just-got-new-k2-cfs-and-seems-to-be-completely-busted-any-help-would-be-appreciated/35113): severe homing noise during initial setup, with CY2577, CM2789 and CX2573.
+- [Wrong-direction homing, September 2025](https://forum.creality.com/t/creality-k2-plus-thrashing/45217): hard collisions and an owner's report of reduced frequency with beta firmware intended to address motor direction.
+- [Rear-corner collision, December 2024](https://forum.creality.com/t/extruder-collision-with-back-inset-corner/25926): calibration collision and CM2789.
+- [Grinding and axis errors, April 2025](https://forum.creality.com/t/x-and-y-axis-errors-need-help-and-advice/35830): grinding and multiple homing errors; a damaged pulley was also reported.
+- [Official Creality error-code guide](https://store.creality.com/au/blogs/all/creality-k2-plus-error-code-guide): manufacturer troubleshooting reference.
+
+Our earlier native firmware review found that stock G28 can invoke LEAVE_FLUSH_AREA before parsing requested axes. Its direct single-motor move is not equivalent to pure rearward Y travel on CoreXY. The expected LEAVE_FLUSH_AREA log marker was absent from the incident evidence, so this path is not a confirmed trigger. A Home-Z request does not necessarily imply Z-only motion.
+
+Native firmware, motor control and mechanical causes remain plausible. No causal link to the Helper Script has been demonstrated, and the root cause remains unresolved. Physical motion testing remains suspended. Do not repeatedly reproduce collisions or bypass resistance protections; preserve logs and contact Creality support.
+
 ## Public status
 
 - Public installer: **disabled**.
