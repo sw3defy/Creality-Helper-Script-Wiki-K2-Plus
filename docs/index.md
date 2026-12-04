@@ -1,6 +1,6 @@
 # Creality K2 Plus — Stock First development
 
-!!! danger "Status updated 3 December 2026 — no public installation"
+!!! danger "Status updated 4 December 2026 — no public installation"
     Public installation and executable releases are disabled. The current development branch is not a production installer. Historical instructions elsewhere in this site may describe retired menu layouts, ports, or stock modifications; do not use them to deploy the current development architecture.
 
 ## Current architecture requirements
