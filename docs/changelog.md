@@ -1,3 +1,10 @@
+## 4 December 2026 — Option 05 locked camera integration checkpoint
+
+- Development commit [5a09e1d](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/5a09e1d2801da2ea83ae15a37d5ba43c3561eef4) records the current locked, partial Option 05 camera integration and project evidence. [GitHub Actions run 47333932070](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47333932070) passed 333 tests on Python 3.9.25 and 333 on Python 3.15.2, with no skips.
+- Candidate: preserve native Creality H.264 WebRTC, using pinned go2rtc v1.9.15 as a fixed-source relay. Previous workstation evidence for v1.9.14 is reused, but v1.9.15 is **not** verified on the target K2 Plus.
+- **Option 05 remains locked and unaccepted.** Durable interrupted-operation recovery across Moonraker's webcam database and the Helper Script ownership registry is incomplete. Native ARMv7 execution/API write behavior, live browser streaming, snapshots, reconnection, resource consumption and Creality/native-service coexistence have not been accepted on the printer.
+- No physical installation, printer contact, hardware operation or public installer activation occurred as part of this checkpoint.
+
 ## 4 December 2026 — Mainsail passive browser milestone
 
 On 4 December 2026, the project test printer reportedly accepted core 0.3.8-dev, recovery v13, Full Fluidd on 4408 and official Mainsail v2.19.0 on 4409. Initial Mainsail connectivity failed because API/WebSocket requests returned the frontend page instead of reaching native Moonraker. The routing correction forwards requests to native Moonraker on 7125. Codex reported successful browser dashboard, temperatures, files, native macros and read-only WebSocket printer objects. [CI run 47309036951](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47309036951) passed for commit eea17c6. Uploads, settings persistence, reboot persistence, menu status and broader acceptance remain unverified. No physical motion or heating was performed; public installation remains disabled.
