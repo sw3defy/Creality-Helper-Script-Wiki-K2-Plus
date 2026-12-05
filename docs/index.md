@@ -3,6 +3,16 @@
 !!! danger "Status updated 5 December 2026 — no public installation"
     Public installation and executable releases are disabled. The current development branch is not a production installer. Historical instructions elsewhere in this site may describe retired menu layouts, ports, or stock modifications; do not use them to deploy the current development architecture.
 
+**Development update — 5 December 2026**
+
+Development remains active. Full Fluidd (4408) and Full Mainsail (4409) have reached passive connectivity milestones with native Moonraker (7125). A Fluidd update/recovery defect has been corrected and a disable/update/enable sequence verified on the test printer. Broader acceptance remains pending.
+
+Camera Option 05 remains blocked pending authenticated live video and snapshot verification. Read-only investigation of unexpected Home-Z motion continues; the cause remains unresolved and physical motion testing is suspended.
+
+Legacy support remains discontinued. Public installation and executable releases remain disabled. No release date is announced. Thank you for your patience while we work toward a reliable, reversible implementation that preserves native Creality functionality.
+
+[Helper Script](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus) · [Development branch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/tree/development/stock-first) · [Wiki repository](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus) · [Live Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
 ## Current architecture requirements
 
 - Full Fluidd: **4408**, presented through a reversible, independently owned route using the existing native listener.
@@ -18,7 +28,7 @@ These are architectural requirements. Reported target milestones and remaining a
 
 The 5 December development checkpoint recorded Full Fluidd v1.38.1 on 4408, Full Mainsail v2.19.0 on 4409, and native Moonraker on 7125. The owned Option 05 camera service and webcam entry were present on the test printer. **Camera acceptance remains blocked.** Live video and snapshots were unverified in both frontends. Mainsail's preview was waiting for native authorization, and Fluidd's camera profile was disabled. The project is investigating a supported identity handoff that preserves native authorization. [Development evidence](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/1058dddab188c3f436d4b125f5a5378429a81fb2)
 
-On 4 December 2026, the project test printer reportedly accepted core 0.3.8-dev, recovery v13, Full Fluidd on 4408 and official Mainsail v2.19.0 on 4409. Initial Mainsail connectivity failed because API/WebSocket requests returned the frontend page instead of reaching native Moonraker. The routing correction forwards requests to native Moonraker on 7125. Codex reported successful browser dashboard, temperatures, files, native macros and read-only WebSocket printer objects. [CI run 47309036951](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47309036951) passed for commit eea17c6. Uploads, settings persistence, reboot persistence, menu status and broader acceptance remain unverified. No physical motion or heating was performed; public installation remains disabled.
+On 4 December 2026, the project test printer reportedly accepted core 0.3.8-dev, recovery v13, Full Fluidd on 4408 and official Mainsail v2.19.0 on 4409. Initial Mainsail connectivity failed because API/WebSocket requests returned the frontend page instead of reaching native Moonraker. The routing correction forwards requests to native Moonraker on 7125. Development testing reported successful browser dashboard, temperatures, files, native macros and read-only WebSocket printer objects. [CI run 47309036951](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47309036951) passed for commit eea17c6. Uploads, settings persistence, reboot persistence, menu status and broader acceptance remain unverified. No physical motion or heating was performed; public installation remains disabled.
 
 As of 3 December 2026, the Full Fluidd 4408 presentation lifecycle has been implemented and exercised offline with synthetic references, ownership registries, private Linux bind mounts, service fixtures and recovery tests. The next development core package is `0.3.8-dev`; it fixes the Option 04 Mainsail menu dispatch so it reaches the existing independently owned Mainsail lifecycle on port 4409. This wiring correction is not a printer installation or acceptance. GitHub Actions run [47186300940](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47186300940) passed all 293 tests on Python 3.9.25 and 3.15.2 with Node.js and no skips. Earlier focused routing evidence is recorded below. These checks do not prove K2 nginx, OpenWrt overlay, procd, target filesystem, frontend/native behavioral parity, or physical startup compatibility.
 
