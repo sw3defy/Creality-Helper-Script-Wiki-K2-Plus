@@ -4,6 +4,16 @@ A complete wiki and helper script for the **Creality K2 Plus** and **K2 Plus Com
 
 Forked and adapted from the excellent [Guilouz Creality Helper Script Wiki](https://github.com/Guilouz/Creality-Helper-Script-Wiki) - rebuilt from the ground up for the K2 Plus architecture.
 
+**Development update — 5 December 2026**
+
+Development remains active. Full Fluidd (4408) and Full Mainsail (4409) have reached passive connectivity milestones with native Moonraker (7125). A Fluidd update/recovery defect has been corrected and a disable/update/enable sequence verified on the test printer. Broader acceptance remains pending.
+
+Camera Option 05 remains blocked pending authenticated live video and snapshot verification. Read-only investigation of unexpected Home-Z motion continues; the cause remains unresolved and physical motion testing is suspended.
+
+Legacy support remains discontinued. Public installation and executable releases remain disabled. No release date is announced. Thank you for your patience while we work toward a reliable, reversible implementation that preserves native Creality functionality.
+
+[Helper Script](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus) · [Development branch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/tree/development/stock-first) · [Wiki repository](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus) · [Live Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
 ## Wiki
 
 **[https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)**
@@ -23,7 +33,7 @@ The K2 Plus has a fundamentally different architecture from the K1 Series:
 - CFS (Color Filament System) multi-material support
 - LIS2DW accelerometer (not ADXL345)
 
-All content has been **verified on live K2 Plus hardware via SSH**.
+Historical hardware checks do not establish acceptance of the current redevelopment. The feature list describes historical scope, not current availability.
 
 ## Features
 
