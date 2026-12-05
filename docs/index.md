@@ -1,6 +1,6 @@
 # Creality K2 Plus — Stock First development
 
-!!! danger "Status updated 4 December 2026 — no public installation"
+!!! danger "Status updated 5 December 2026 — no public installation"
     Public installation and executable releases are disabled. The current development branch is not a production installer. Historical instructions elsewhere in this site may describe retired menu layouts, ports, or stock modifications; do not use them to deploy the current development architecture.
 
 ## Current architecture requirements
@@ -15,6 +15,8 @@
 These are architectural requirements. Reported target milestones and remaining acceptance limitations are recorded below.
 
 ## Verified development status
+
+The 5 December development checkpoint recorded Full Fluidd v1.38.1 on 4408, Full Mainsail v2.19.0 on 4409, and native Moonraker on 7125. The owned Option 05 camera service and webcam entry were present on the test printer. **Camera acceptance remains blocked.** Live video and snapshots were unverified in both frontends. Mainsail's preview was waiting for native authorization, and Fluidd's camera profile was disabled. The project is investigating a supported identity handoff that preserves native authorization. [Development evidence](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/1058dddab188c3f436d4b125f5a5378429a81fb2)
 
 On 4 December 2026, the project test printer reportedly accepted core 0.3.8-dev, recovery v13, Full Fluidd on 4408 and official Mainsail v2.19.0 on 4409. Initial Mainsail connectivity failed because API/WebSocket requests returned the frontend page instead of reaching native Moonraker. The routing correction forwards requests to native Moonraker on 7125. Codex reported successful browser dashboard, temperatures, files, native macros and read-only WebSocket printer objects. [CI run 47309036951](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47309036951) passed for commit eea17c6. Uploads, settings persistence, reboot persistence, menu status and broader acceptance remain unverified. No physical motion or heating was performed; public installation remains disabled.
 
@@ -41,7 +43,7 @@ Native firmware, motor control and mechanical causes remain plausible. No causal
 - Public installer: **disabled**.
 - Full Fluidd: installed and healthy on the test printer, as reported; broader acceptance pending.
 - Full Mainsail: installed on 4409; passive browser connectivity reported working after proxy correction; broader acceptance pending.
-- Camera Option 05: separate validation and acceptance **pending**.
+- Camera Option 05: **blocked** pending authenticated frontend video and snapshot verification.
 - Native behavioral parity and safe physical acceptance: **blocked** pending incident investigation and separately authorized safe procedures.
 
 See the [Helper Script status](helper-script/index.md), [changelog](changelog.md), and feature pages for evidence and limitations. Historical pages remain available as dated records; their old install and native-file editing commands are not current instructions.
