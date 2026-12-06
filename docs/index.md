@@ -1,13 +1,13 @@
 # Creality K2 Plus — Stock First development
 
-!!! danger "Status updated 5 December 2026 — no public installation"
+!!! danger "Status updated 6 December 2026 — no public installation"
     Public installation and executable releases are disabled. The current development branch is not a production installer. Historical instructions elsewhere in this site may describe retired menu layouts, ports, or stock modifications; do not use them to deploy the current development architecture.
 
-**Development update — 5 December 2026**
+**Development update — 6 December 2026**
 
-Development remains active. Full Fluidd (4408) and Full Mainsail (4409) have reached passive connectivity milestones with native Moonraker (7125). A Fluidd update/recovery defect has been corrected and a disable/update/enable sequence verified on the test printer. Broader acceptance remains pending.
+A major real-world milestone: the test K2 Plus is printing a Christmas star on a 16-hour print. At the time of this update, approximately 12 hours had completed with four hours remaining. The owner reports excellent print quality, no errors, missed steps or mechanical collisions. Full Fluidd (4408), Full Mainsail (4409) and Creality Print are open simultaneously without observed conflicts. This provides practical validation of Options 03 and 04 during extended native printing.
 
-Camera Option 05 remains blocked pending authenticated live video and snapshot verification. Read-only investigation of unexpected Home-Z motion continues; the cause remains unresolved and physical motion testing is suspended.
+Option 05 camera integration remains pending final installation and functional acceptance. No printer changes will be made during the active print. Development is planned to resume on 7 December, beginning with camera integration and continuing through the remaining Helper Script options in order. The earlier Home-Z incident has not recurred during this print; its original cause remains unresolved.
 
 Legacy support remains discontinued. Public installation and executable releases remain disabled. No release date is announced. Thank you for your patience while we work toward a reliable, reversible implementation that preserves native Creality functionality.
 
@@ -25,6 +25,8 @@ Legacy support remains discontinued. Public installation and executable releases
 These are architectural requirements. Reported target milestones and remaining acceptance limitations are recorded below.
 
 ## Verified development status
+
+On 6 December, the owner reported approximately 12 successful hours of a 16-hour print with both full frontends and Creality Print open concurrently. This is owner-reported practical evidence, not a completed print or full release acceptance. [Development update](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/issues/20#issuecomment-7464776602).
 
 The 5 December development checkpoint recorded Full Fluidd v1.38.1 on 4408, Full Mainsail v2.19.0 on 4409, and native Moonraker on 7125. The owned Option 05 camera service and webcam entry were present on the test printer. **Camera acceptance remains blocked.** Live video and snapshots were unverified in both frontends. Mainsail's preview was waiting for native authorization, and Fluidd's camera profile was disabled. The project is investigating a supported identity handoff that preserves native authorization. [Development evidence](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/1058dddab188c3f436d4b125f5a5378429a81fb2)
 
@@ -51,8 +53,8 @@ Native firmware, motor control and mechanical causes remain plausible. No causal
 ## Public status
 
 - Public installer: **disabled**.
-- Full Fluidd: installed and healthy on the test printer, as reported; broader acceptance pending.
-- Full Mainsail: installed on 4409; passive browser connectivity reported working after proxy correction; broader acceptance pending.
+- Full Fluidd: installed on 4408 and owner-reported working during extended printing; broader acceptance pending.
+- Full Mainsail: installed on 4409 and owner-reported working during extended printing; broader acceptance pending.
 - Camera Option 05: **blocked** pending authenticated frontend video and snapshot verification.
 - Native behavioral parity and safe physical acceptance: **blocked** pending incident investigation and separately authorized safe procedures.
 
