@@ -1,15 +1,17 @@
 # Creality K2 Plus — Stock First development
 
-!!! danger "Status updated 6 December 2026 — no public installation"
+!!! danger "Status updated 8 December 2026 — no public installation"
     Public installation and executable releases are disabled. The current development branch is not a production installer. Historical instructions elsewhere in this site may describe retired menu layouts, ports, or stock modifications; do not use them to deploy the current development architecture.
 
-**Development update — 6 December 2026**
+**Development update — 8 December 2026**
 
-A major real-world milestone: the test K2 Plus is printing a Christmas star on a 16-hour print. At the time of this update, approximately 12 hours had completed with four hours remaining. The owner reports excellent print quality, no errors, missed steps or mechanical collisions. Full Fluidd (4408), Full Mainsail (4409) and Creality Print are open simultaneously without observed conflicts. This provides practical validation of Options 03 and 04 during extended native printing.
+Full Fluidd (4408) and Full Mainsail (4409) have demonstrated concurrent operation with Creality Print during an extended native print, as reported on 6 December. Broader acceptance remains pending.
 
-Option 05 camera integration remains pending final installation and functional acceptance. No printer changes will be made during the active print. Development is planned to resume on 7 December, beginning with camera integration and continuing through the remaining Helper Script options in order. The earlier Home-Z incident has not recurred during this print; its original cause remains unresolved.
+Option 05 camera source integration is complete: the candidate core 0.3.22-dev / independent recovery v24 retains the proven Creality go2rtc source, restricts camera access, supports existing trusted clients without mandatory user accounts, and integrates reversible nginx routing on 4408 and 4409. Native Moonraker source, configuration and trust policy remain unchanged in the proposed correction. [CI run 48143001613](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/48143001613) passed 385 tests on each of Python 3.9.25 and 3.15.2; the [published checkpoint](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/008b9e87fe9710b172c4f31a966dc15e4d6afd33) also passed CI.
 
-Legacy support remains discontinued. Public installation and executable releases remain disabled. No release date is announced. Thank you for your patience while we work toward a reliable, reversible implementation that preserves native Creality functionality.
+Physical acceptance is still pending. The next step is read-only target nginx inspection and exact route-diff review before deployment approval. Live video, snapshots, reconnect, simultaneous viewing, resource use and Fluidd camera profile persistence remain unverified. The OrcaSlicer upload HTTP 404 on Mainsail 4409 is queued for correction after camera acceptance; Fluidd upload remains unverified. Option 06 has not started. The Home-Z incident cause remains unresolved; physical motion testing remains suspended.
+
+Legacy support is discontinued. Public installation and executable releases remain disabled; no release date is announced. Thank you for your patience and contributions.
 
 [Helper Script](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus) · [Development branch](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/tree/development/stock-first) · [Wiki repository](https://github.com/sw3defy/Creality-Helper-Script-Wiki-K2-Plus) · [Live Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
 
@@ -28,7 +30,7 @@ These are architectural requirements. Reported target milestones and remaining a
 
 On 6 December, the owner reported approximately 12 successful hours of a 16-hour print with both full frontends and Creality Print open concurrently. This is owner-reported practical evidence, not a completed print or full release acceptance. [Development update](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/issues/20#issuecomment-7464776602).
 
-The 5 December development checkpoint recorded Full Fluidd v1.38.1 on 4408, Full Mainsail v2.19.0 on 4409, and native Moonraker on 7125. The owned Option 05 camera service and webcam entry were present on the test printer. **Camera acceptance remains blocked.** Live video and snapshots were unverified in both frontends. Mainsail's preview was waiting for native authorization, and Fluidd's camera profile was disabled. The project is investigating a supported identity handoff that preserves native authorization. [Development evidence](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/1058dddab188c3f436d4b125f5a5378429a81fb2)
+The 5 December development checkpoint recorded Full Fluidd v1.38.1 on 4408, Full Mainsail v2.19.0 on 4409, and native Moonraker on 7125. The owned Option 05 camera service and webcam entry were present on the test printer. **Camera acceptance remains blocked.** Live video and snapshots were unverified in both frontends. Mainsail's preview was waiting for native authorization, and Fluidd's camera profile was disabled. The 8 December source correction supersedes this historical blocker; physical acceptance remains pending. [Development evidence](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/1058dddab188c3f436d4b125f5a5378429a81fb2)
 
 On 4 December 2026, the project test printer reportedly accepted core 0.3.8-dev, recovery v13, Full Fluidd on 4408 and official Mainsail v2.19.0 on 4409. Initial Mainsail connectivity failed because API/WebSocket requests returned the frontend page instead of reaching native Moonraker. The routing correction forwards requests to native Moonraker on 7125. Development testing reported successful browser dashboard, temperatures, files, native macros and read-only WebSocket printer objects. [CI run 47309036951](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47309036951) passed for commit eea17c6. Uploads, settings persistence, reboot persistence, menu status and broader acceptance remain unverified. No physical motion or heating was performed; public installation remains disabled.
 
@@ -55,7 +57,7 @@ Native firmware, motor control and mechanical causes remain plausible. No causal
 - Public installer: **disabled**.
 - Full Fluidd: installed on 4408 and owner-reported working during extended printing; broader acceptance pending.
 - Full Mainsail: installed on 4409 and owner-reported working during extended printing; broader acceptance pending.
-- Camera Option 05: **blocked** pending authenticated frontend video and snapshot verification.
+- Camera Option 05: **source complete; physical acceptance pending** (read-only target preflight next).
 - Native behavioral parity and safe physical acceptance: **blocked** pending incident investigation and separately authorized safe procedures.
 
 See the [Helper Script status](helper-script/index.md), [changelog](changelog.md), and feature pages for evidence and limitations. Historical pages remain available as dated records; their old install and native-file editing commands are not current instructions.
