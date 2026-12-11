@@ -5,12 +5,16 @@
 
 **Stock First** means native Creality firmware, Moonraker, Klipper, macros, configuration, calibration, CFS, motor protection, services, touchscreen and Creality Print retain priority. Add-ons must be independently owned, reversible, integrity checked, and must not replace stock behavior.
 
+## 11 December 2026 — Architecture redesign and installation freeze
+
+Owner-reported core update took approximately 22 minutes; camera repair approximately 45 minutes after confirmation. Mainsail live preview and native camera access work according to the owner; Fluidd camera and dashboard integration remain pending. Physical installations and updates are suspended. Complete core redesign is the priority: scoped transactions, independent recovery, real progress and targeted tests. Feature installation target 15 seconds preferred, 60 maximum; core update 30/120 seconds, excluding external download and user input. Targets are not verified performance.
+
 ## Port architecture
 
 | Component | Required port | Status |
 |---|---:|---|
-| Full Fluidd | 4408 | Reversible presentation through native listener implemented and offline tested; target acceptance pending. |
-| Full Mainsail | 4409 | Option 04 dispatch fix is in core 0.3.8-dev; physical install/acceptance pending owner approval and live preflight. |
+| Full Fluidd | 4408 | Owner-reported working on target; broader acceptance pending. |
+| Full Mainsail | 4409 | Owner-reported working on target; broader acceptance pending. |
 | Native Creality Moonraker | 7125 | Remains authoritative; do not replace for frontend compatibility without evidence. |
 | Native Creality Fluidd | Restored on original 4408 route | No separate port. A disable/remove operation must restore it. |
 | Camera integration | Option 05, separate | Not implied by either frontend feature. |
