@@ -1,3 +1,7 @@
+## 11 December 2026 — Architecture redesign and installation freeze
+
+Owner-reported core update took approximately 22 minutes; camera repair approximately 45 minutes after confirmation. Mainsail live preview and native camera access work according to the owner; Fluidd camera and dashboard integration remain pending. Physical installations and updates are suspended. Complete core redesign is the priority: scoped transactions, independent recovery, real progress and targeted tests. Feature installation target 15 seconds preferred, 60 maximum; core update 30/120 seconds, excluding external download and user input. Targets are not verified performance.
+
 ## 4 December 2026 — Option 05 locked camera integration checkpoint
 
 - Development commit [5a09e1d](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/5a09e1d2801da2ea83ae15a37d5ba43c3561eef4) records the current locked, partial Option 05 camera integration and project evidence. [GitHub Actions run 47333932070](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/47333932070) passed 333 tests on Python 3.9.25 and 333 on Python 3.15.2, with no skips.
