@@ -1,96 +1,24 @@
-!!! warning "Historical guidance — not current deployment instructions"
-    This page may describe retired menu numbers, ports, service changes, or stock-file edits. The public installer is disabled. Follow the [current Stock First status](index.md) and do not apply old changes to a printer.
-
 # Camera Support for Fluidd and Mainsail — K2 Plus
 
-The printer camera integration is a separate Option 05 and is not included with Full Fluidd or Full Mainsail. Current camera installation and acceptance are pending; the public installer remains disabled. The implementation and setup details below are historical research and must not be used to change native services or start a deployment.
+## Development update — 12 December 2026
 
-!!! warning "Historical camera results"
-    Earlier owner-observed camera viewing is historical evidence for the then-installed configuration, not acceptance of current frontend code or the independently owned Option 05 design.
+**Major milestone: both full dashboards and native Creality Print now have working camera feeds.**
 
----
+On the project K2 Plus (firmware 1.1.8.0), the owner has opened the installed 0.3.49-dev menu. Options 03 Full Fluidd (4408), 04 Full Mainsail (4409), and 05 Camera Support are installed. Native Moonraker remains authoritative on 7125. Headless browser checks demonstrated advancing live video in both dashboards simultaneously and working snapshot endpoints. The owner separately confirmed native Creality Print and its camera feed still work. Mainsail's default mobile layout hides the camera widget; desktop dashboard video was verified.
 
-!!! warning "Web UI upgrades"
-    The current camera installation is documented as working on the tested K2 Plus configuration. A newer Fluidd or Mainsail release may change the private Vue API used by the injected dashboard script. The [maintenance updater in PR #7](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/pull/7) preserves the script and maintains a rollback directory, but it has not yet been validated on printer hardware. Do not assume that preservation of the script alone proves the camera will render after a UI upgrade. See the [Safe Update Audit](../helper-script/safe-update-audit.md).
+[Camera evidence commit](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/790a218adc4cef3d8aaffab64389b3a55f774ec4) and [CI run](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/48925363942) (reported passing both Python jobs).
 
-## How It Works
+**Work in progress:** menu opening took approximately seven seconds by owner observation (internal metadata 1.243 s, rendering 0.018 s). The reported core update of 166.432 s exceeded the 120 s limit; Mainsail update of 101.537 s exceeded the 60 s limit. Existing preferred targets remain unchanged. Restore missing printer state, CFS presence/capacity, firmware build validation and stock integrity metadata without weakening checks or slowing startup unnecessarily. Remaining optional features and OrcaSlicer compatibility require separate validation.
 
-The K2 Plus's `webrtc_local` service sends RTP using a payload type that it never lists in its own SDP answer. Without accounting for this, a generic WebRTC client (including a default go2rtc connection) ends up with the actual video data routed to an internal receiver that nothing is consuming, so the connection reports "connected" while no video frame ever renders.
+Camera functionality is accepted for the tested configuration, not fleet-wide release acceptance. Public installation and executable releases remain disabled; legacy support is discontinued. Home-Z safety hold remains in place. No release date is announced.
 
-go2rtc has an official handler for exactly this quirk, added in v1.9.10, via the `#format=creality` source modifier:
+**STOCK FIRST. NATIVE FIRST. ADD-ONS SECOND. ALWAYS REVERSIBLE.**
 
-```yaml
-streams:
-  k2plus:
-    - "webrtc:http://127.0.0.1:8000/call/webrtc_local#format=creality"
-```
+## Current camera architecture
 
-This connects go2rtc directly to `webrtc_local` and correctly matches the camera's actual payload type to the receiver that Fluidd/Mainsail consume from.
-
-The solution consists of:
-
-1. **go2rtc v1.9.14+** — ARM binary, connects directly to `webrtc_local` on port 8000 using `#format=creality`
-2. **Nginx proxy** — Routes WebSocket/HTTP connections on ports 4408 (Fluidd) and 4409 (Mainsail) to go2rtc's API on port 1984
-3. **camera_watchdog.py** — Monitors the stream and reconnects if the producer drops
-4. **Startup service** — Auto-starts go2rtc on boot via rc.local
-
-An earlier version of this fix used a hand-rolled Python relay (`k2rtc.py`) plus a hidden keepalive iframe and auto-reload JavaScript in Fluidd to work around the payload-type issue indirectly. Those workarounds are no longer needed now that go2rtc's `#format=creality` handler addresses the root cause directly, and have been removed.
-
-Full credit for the original WebRTC discovery goes to [DnG-Crafts](https://github.com/DnG-Crafts/K2-Camera), and to [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) for the official Creality format handler (see [go2rtc#2024](https://github.com/AlexxIT/go2rtc/issues/2024) for background on the underlying firmware quirk this works around).
-
----
-
-## Installation
-
-Install from the helper script:
-
-```sh
-sh /mnt/UDISK/helper-script/helper.sh
-```
-
-Select **11) Camera Support for Fluidd and Mainsail**.
-
----
-
-## After Installation
-
-The camera appears automatically in both Fluidd and Mainsail after boot:
-
-1. Printer boots up
-2. After ~60-90 seconds go2rtc connects to the K2 camera
-3. The camera feed shows in both Fluidd and Mainsail independently — opening one does not affect the other
-
-No manual steps required.
-
-!!! note "First open after boot"
-    The camera takes 60-90 seconds after boot to become available, since the startup service waits for the rest of the printer's services to come up first.
-
----
-
-## Direct Camera Access
-
-The camera can also be accessed directly:
-
-```
-http://YOUR_PRINTER_IP:4408/camera.html
-```
-
-Or via go2rtc's own web interface:
-
-```
-http://YOUR_PRINTER_IP:1984/stream.html?src=k2plus&mode=webrtc
-```
-
----
-
-## Known Limitations
-
-- **Startup delay** — Camera takes 60-90 seconds after boot to appear
-- **Firmware updates** — A firmware update may remove the nginx and rc.local changes. Re-run the camera install after any firmware update.
-
----
+Camera support is independently owned Option 05. Native Creality camera paths retain priority. Public installation remains disabled. Earlier manual nginx, rc.local, legacy installer and camera injection instructions are superseded; consult repository history for research only.
 
 ## Credits
 
-- [DnG-Crafts](https://github.com/DnG-Crafts/K2-Camera) — Original K2 camera WebRTC discovery
-- [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) — Stream conversion software and the official Creality format handler
+- [DnG-Crafts](https://github.com/DnG-Crafts/K2-Camera) — original K2 camera WebRTC discovery.
+- [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) — stream conversion and Creality format handler.
