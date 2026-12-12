@@ -1,24 +1,23 @@
 # Full Fluidd — K2 Plus
 
-!!! danger "Current status — 3 December 2026"
-    Public installation and executable release are disabled. The Full Fluidd route is implemented and offline tested, but current target installation and physical acceptance are pending. Do not follow historical replacement, nginx-edit, stock-file, or camera-injection steps.
+## Development update — 12 December 2026
 
-## Architecture requirements
+**Major milestone: both full dashboards and native Creality Print now have working camera feeds.**
 
-- Official Fluidd v1.38.1 is assigned port **4408** through a reversible, independently owned presentation route.
-- Original Creality Moonraker remains authoritative on **7125**. Full Fluidd must delegate printer operations to it and preserve its authentication and safety behavior.
-- Disabling or removing Full Fluidd must restore native Creality Fluidd on its original **4408** route. Native Fluidd has no separate current port assignment.
-- Native macros and controls retain priority. No replacement movement, homing, CFS, calibration, fan, or filament macros may be introduced.
-- Camera integration is separate under **Option 05**; do not assume camera support is part of Full Fluidd.
+On the project K2 Plus (firmware 1.1.8.0), the owner has opened the installed 0.3.49-dev menu. Options 03 Full Fluidd (4408), 04 Full Mainsail (4409), and 05 Camera Support are installed. Native Moonraker remains authoritative on 7125. Headless browser checks demonstrated advancing live video in both dashboards simultaneously and working snapshot endpoints. The owner separately confirmed native Creality Print and its camera feed still work. Mainsail's default mobile layout hides the camera widget; desktop dashboard video was verified.
 
-## Development evidence
+[Camera evidence commit](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/790a218adc4cef3d8aaffab64389b3a55f774ec4) and [CI run](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/48925363942) (reported passing both Python jobs).
 
-The route lifecycle, ownership/integrity integration, service supervision, and native-route recovery have passed offline tests with synthetic references and private Linux fixtures. Synthetic 4408/4409/7125 coexistence checks are not target nginx, OpenWrt mount, procd, official browser, or physical acceptance.
+**Work in progress:** menu opening took approximately seven seconds by owner observation (internal metadata 1.243 s, rendering 0.018 s). The reported core update of 166.432 s exceeded the 120 s limit; Mainsail update of 101.537 s exceeded the 60 s limit. Existing preferred targets remain unchanged. Restore missing printer state, CFS presence/capacity, firmware build validation and stock integrity metadata without weakening checks or slowing startup unnecessarily. Remaining optional features and OrcaSlicer compatibility require separate validation.
 
-The current implementation has not been installed or physically accepted. An unresolved Home-Z motion incident suspends movement, homing, heating, calibration, CFS, and printing tests. Passive browser or service acceptance requires an owner-approved bounded procedure and passing live preflight. The public installer remains disabled.
+Camera functionality is accepted for the tested configuration, not fleet-wide release acceptance. Public installation and executable releases remain disabled; legacy support is discontinued. Home-Z safety hold remains in place. No release date is announced.
+
+**STOCK FIRST. NATIVE FIRST. ADD-ONS SECOND. ALWAYS REVERSIBLE.**
+
+## Architecture
+
+Full Fluidd is installed on port 4408 on the test printer. Native Moonraker remains authoritative on 7125. Native Fluidd must be restored on its original 4408 route when Full Fluidd is removed. Camera support is separate Option 05. Native configuration, macros, services and safety protections retain priority.
 
 ## Historical guidance
 
-Earlier versions of this page described replacing `/usr/share/fluidd`, editing `/etc/nginx/nginx.conf`, manually restarting nginx, restoring a private nginx backup, using an older camera injection, and treating port 4408 as an unconditional stock asset route. Those procedures are superseded. Preserve the native files and services; use only the independently owned reversible route after its individual acceptance. Historical project evidence remains in the dated changelog and repository history.
-
-See [current project status](index.md), [port requirements](../configurations/access-to-web-interface.md), [install menu](install-menu/index.md), and [camera status](../configurations/configure-camera.md).
+Earlier manual native-file edits and legacy installation commands are superseded. See [current project status](../index.md) and [camera support](../configurations/configure-camera.md). Broader lifecycle and release acceptance remain pending.
