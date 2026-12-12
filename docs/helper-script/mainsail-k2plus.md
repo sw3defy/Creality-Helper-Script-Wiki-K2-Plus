@@ -1,27 +1,23 @@
-!!! warning "Historical guidance — not current deployment instructions"
-    This page may describe retired menu numbers, ports, service changes, or stock-file edits. The public installer is disabled. Follow the [current Stock First status](index.md) and do not apply old changes to a printer.
-
 # Full Mainsail — K2 Plus
 
-!!! danger "Current status — 3 December 2026"
-    Public installation and executable release are disabled. The next development core (`0.3.8-dev`) corrects the Option 04 menu dispatch, and its offline regression suite passed 293/293 on Python 3.9.25 and 3.15.2. This does not mean Mainsail is installed or physically accepted on the printer. Target preflight and installation are pending explicit owner approval.
+## Development update — 12 December 2026
 
-## Architecture requirements
+**Major milestone: both full dashboards and native Creality Print now have working camera feeds.**
 
-- Official Mainsail v2.19.0 is assigned port **4409**.
-- It must use original Creality Moonraker on **7125**; it must not replace Moonraker or Klipper.
-- Full Fluidd uses **4408** through a separately owned reversible presentation; native Fluidd must return on 4408 when Full Fluidd is disabled or removed.
-- Creality Print, the native touchscreen, CFS, native macros, configuration, calibration, services, camera paths, and motor protection retain priority.
-- Camera integration is a separate **Option 05**; do not assume camera support is part of Option 04.
+On the project K2 Plus (firmware 1.1.8.0), the owner has opened the installed 0.3.49-dev menu. Options 03 Full Fluidd (4408), 04 Full Mainsail (4409), and 05 Camera Support are installed. Native Moonraker remains authoritative on 7125. Headless browser checks demonstrated advancing live video in both dashboards simultaneously and working snapshot endpoints. The owner separately confirmed native Creality Print and its camera feed still work. Mainsail's default mobile layout hides the camera widget; desktop dashboard video was verified.
 
-These are architectural requirements. They are not evidence of live service, browser, reboot, camera, or native-behavior acceptance.
+[Camera evidence commit](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/790a218adc4cef3d8aaffab64389b3a55f774ec4) and [CI run](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/48925363942) (reported passing both Python jobs).
 
-## Development status
+**Work in progress:** menu opening took approximately seven seconds by owner observation (internal metadata 1.243 s, rendering 0.018 s). The reported core update of 166.432 s exceeded the 120 s limit; Mainsail update of 101.537 s exceeded the 60 s limit. Existing preferred targets remain unchanged. Restore missing printer state, CFS presence/capacity, firmware build validation and stock integrity metadata without weakening checks or slowing startup unnecessarily. Remaining optional features and OrcaSlicer compatibility require separate validation.
 
-Mainsail's independently owned static server, authentication bridge, service identity, procd resources, ownership registry integration, transaction lifecycle, and recovery path are implemented and covered by offline tests. The menu dispatch correction is in the next development core. No printer contact or install was performed for this update. Any needed core/recovery migration must be checked first and separately approved.
+Camera functionality is accepted for the tested configuration, not fleet-wide release acceptance. Public installation and executable releases remain disabled; legacy support is discontinued. Home-Z safety hold remains in place. No release date is announced.
 
-The unresolved Home-Z motion incident suspends homing, movement, heating, calibration, CFS commands, and printing tests. Passive frontend checks may proceed only after the owner approves the bounded procedure and live preflight passes. Reboot, removal, reinstall, Fluidd routing changes, or any native service operation are separate approval gates.
+**STOCK FIRST. NATIVE FIRST. ADD-ONS SECOND. ALWAYS REVERSIBLE.**
+
+## Architecture
+
+Full Mainsail is installed on port 4409 on the test printer. Native Moonraker remains authoritative on 7125. Native Fluidd must be restored on its original 4408 route when Full Fluidd is removed. Camera support is separate Option 05. Native configuration, macros, services and safety protections retain priority.
 
 ## Historical guidance
 
-Older content on this page described modifying `printer.cfg`, adding Mainsail includes, changing nginx/UI files, a prior camera injection, and retired menu numbers. Those instructions are historical and superseded. Do not edit native files, macros, configuration, firmware, services, or camera startup to enable Mainsail. See the current [project status](../index.md), [web-interface port requirements](../configurations/access-to-web-interface.md), and [camera feature](../configurations/configure-camera.md).
+Earlier manual native-file edits and legacy installation commands are superseded. See [current project status](../index.md) and [camera support](../configurations/configure-camera.md). Broader lifecycle and release acceptance remain pending.
