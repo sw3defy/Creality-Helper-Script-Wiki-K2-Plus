@@ -4,19 +4,30 @@ A complete wiki and helper script for the **Creality K2 Plus** and **K2 Plus Com
 
 Forked and adapted from the excellent [Guilouz Creality Helper Script Wiki](https://github.com/Guilouz/Creality-Helper-Script-Wiki) - rebuilt from the ground up for the K2 Plus architecture.
 
-## Development update — 13 December 2026
+## Development update — 17 December 2026
 
-**Core performance acceptance and OrcaSlicer compatibility investigation.** On the project K2 Plus the installed development baseline is **core 0.3.54-dev / recovery v57**, with Full Fluidd 1.38.1 (4408), Full Mainsail 2.19.0 (4409), camera/go2rtc 1.9.15 and authoritative native Moonraker (7125). The accepted physical core update reached its ready interactive menu in **112.989 seconds** (PASS against 120-second maximum; 30-second preferred goal not yet met). Mandatory operation-scoped pre/post native stock checks consumed **53.906 seconds** combined and remain protected.
+**Core 0.3.60-dev / Recovery v63 is installed on our K2 Plus test printer.** Full Fluidd (1.38.1, port 4408), Full Mainsail (2.19.0, port 4409) and Camera Support (Option 05, go2rtc 1.9.15) are all active. Native Moonraker remains authoritative on port 7125. The latest controlled acceptance verified the approved installed component digest, preserved recovery v61–v63 and the stock reference, native readiness, dashboard connectivity, working JPEG snapshots on both frontend ports and no pending transaction. Earlier browser testing demonstrated simultaneous live video in both dashboards; the owner also confirmed the native Creality Print camera. Live playback was not re-tested during v63 acceptance.
 
-**Menu startup:** two standalone launches took **3.415 s** (above the 3-second maximum) and **2.603 s** (PASS); this variance is not yet explained by controlled cold/warm measurements. The installed menu correctly showed firmware build `PHYSICALLY VERIFIED` against the approved reference, printer `STANDBY`, CFS `1 CONNECTED` with capacity `4`, and stock integrity `NOT AUDITED`. The latter refers to the current **comprehensive** audit; successful operation-scoped checks are not equivalent.
+### Faster installation and maintenance
 
-**Source-only improvement (not yet installed):** a validated historical integrity-record line now includes past result, recorded scope, and UTC timestamp, without treating historical records as live safety guards. Older records with unknown scope remain labeled `UNKNOWN`. Source commit [56b6724](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/56b672464299a45a3b97e4a63231d2402ed8f1f8) passed 498 tests under both supported CI Python jobs; final [handover commit 50aaea9](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/50aaea9011e8ebd22bc7796848a7dc9e05e31f1d) passed [Actions run 49037477856](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/49037477856).
+The development priority is now **reducing the duration of every installation, update and feature lifecycle operation**, not merely passing the previous generous limits. The former preferred times are becoming mandatory maximums.
 
-**OrcaSlicer upload 4409:** installed Orca build metadata `02.00.00.31` has a saved connection with `printer_agent_id=crealityprint`. Retained logs show Creality-specific requests returning HTTP 404 through the Moonraker-backed Mainsail route. Standard Moonraker file uploads through both 4408 and 4409 passed prior tests. The likely correction is to select Orca's built-in **Moonraker** agent for the Mainsail connection; this remains an **unverified client-side UI change and upload-only retest**. No Orca profile, printer or native service was changed. Do not start a print solely for this check.
+| Operation | Latest measured time | New maximum |
+|---|---:|---:|
+| Main menu startup | 3.061 s | 1 s |
+| Core update through ready menu | 121.530 s | 30 s |
+| Camera disable | 44.641 s | 15 s |
+| Camera activation | 58.415 s | 15 s |
+| Fluidd disable / activate (v61) | 19.060 / 50.518 s | 15 s each |
+| Mainsail disable / activate (v61) | 10.604 / 33.577 s | 15 s each |
 
-**Camera:** simultaneous advancing video in both dashboards and working snapshots were previously verified; native Creality Print camera was separately confirmed by the owner. After the latest core-only update, both snapshot routes returned valid JPEGs but live video was not freshly watched.
+Core timing excludes initial package transfer (0.782 s) and the earlier pre-transfer gate; the internal updater took 108.363 s. Camera activation improved from 96.479 s on v62 to 58.415 s on v63. The new requirements also cover first core installation (60 s), submenu opening and return to menu (0.2 s each), and all ordinary feature install, activate, deactivate, update, repair and removal actions (15 s each). These are **development acceptance requirements, not achieved performance claims**. External downloads/transfers and user confirmation delays should be reported separately; local preparation, verification, installation and returning to a usable prompt must be measured. Integrity, ownership, native behavior, rollback and health checks must not be bypassed for speed.
 
-**Boundaries:** Public installers/executable releases remain disabled; old installer support is discontinued. Home-Z safety hold and model-specific validation requirements remain. Broader release acceptance, startup consistency and Orca client upload acceptance are pending. No release date is announced.
+The latest source candidate passed **529 automated tests on each of Python 3.9.25 and 3.15.2** ([CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/49917695290)); [physical acceptance record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/2313428c36a48f2a2e4b79d3aa40084ea8bef16f). Performance acceptance remains open. Next: optimize the shared installation and verification paths before moving on to Option 06.
+
+**OrcaSlicer:** the owner confirmed the working configuration on the project printer uses the **Creality Print host type** with the printer address and **Mainsail as the Device UI on port 4409**. This supersedes the earlier unverified suggestion to switch the native upload host to Moonraker. Broader compatibility testing is still pending.
+
+**Public installation and executable releases remain disabled.** Legacy script support is discontinued; there is no release date. The existing Home-Z safety hold and model-specific validation requirements remain in place.
 
 **STOCK FIRST. NATIVE FIRST. ADD-ONS SECOND. ALWAYS REVERSIBLE.**
 
@@ -28,7 +39,7 @@ On the project K2 Plus (firmware 1.1.8.0), the owner has opened the installed 0.
 
 [Camera evidence commit](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/790a218adc4cef3d8aaffab64389b3a55f774ec4) and [CI run](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/48925363942) (reported passing both Python jobs).
 
-**Work in progress:** menu opening took approximately seven seconds by owner observation (internal metadata 1.243 s, rendering 0.018 s). The reported core update of 166.432 s exceeded the 120 s limit; Mainsail update of 101.537 s exceeded the 60 s limit. Existing preferred targets remain unchanged. Restore missing printer state, CFS presence/capacity, firmware build validation and stock integrity metadata without weakening checks or slowing startup unnecessarily. Remaining optional features and OrcaSlicer compatibility require separate validation.
+**Work in progress:** menu opening took approximately seven seconds by owner observation (internal metadata 1.243 s, rendering 0.018 s). The reported core update of 166.432 s exceeded the 120 s limit; Mainsail update of 101.537 s exceeded the 60 s limit. The targets at this historical checkpoint have since been tightened; see the latest update. Restore missing printer state, CFS presence/capacity, firmware build validation and stock integrity metadata without weakening checks or slowing startup unnecessarily. Remaining optional features and broader OrcaSlicer compatibility require separate validation.
 
 Camera functionality is accepted for the tested configuration, not fleet-wide release acceptance. Public installation and executable releases remain disabled; legacy support is discontinued. Home-Z safety hold remains in place. No release date is announced.
 
