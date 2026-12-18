@@ -1,3 +1,9 @@
+## Current scope — v79 offline
+
+Option 16 has a pinned source and isolated launch plan. Service activation remains blocked pending a verified ARMv7 dependency set and authentication evidence. No notifications were sent.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 16 remains locked. The upstream companion uses Moonraker events for notifications. K2 dependencies, credentials, outbound access and resource use remain unverified.

@@ -1,5 +1,11 @@
 # HelixScreen — K2 Plus
 
+## Current scope — v79 offline
+
+Option 13 offers separate desktop planning. On-printer activation remains blocked because upstream changes native screen and AI behavior.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 13 remains planned and locked. The upstream K2 guide reports native screen, camera and AI tradeoffs. Desktop planning remains available; no printer installation was performed.

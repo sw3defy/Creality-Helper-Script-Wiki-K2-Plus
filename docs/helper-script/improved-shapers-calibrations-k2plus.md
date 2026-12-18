@@ -1,5 +1,11 @@
 # Improved Shapers Calibrations — K2 Plus
 
+## Current scope — v79 offline
+
+Option 11 analyzes existing single-dataset PSD CSV exports, compares spectra and models ZV/ZVD residual power. It saves private reports without motion or settings changes. Multi-dataset exports and physical acceptance remain unverified.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 11 remains locked. Native SHAPER_CALIBRATE exists; extra belt and graph workflows lack verified hardware prerequisites. No retirement was approved.

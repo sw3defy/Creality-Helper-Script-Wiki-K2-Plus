@@ -1,5 +1,11 @@
 # Stock Reference Library
 
+## Current scope — v79 offline
+
+The v79 offline candidate preserves approved references and retained recovery bundles. No new physical audit occurred.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 The v78 offline candidate preserves the approved reference and retained recovery bundles. Scoped checks do not replace a comprehensive audit.

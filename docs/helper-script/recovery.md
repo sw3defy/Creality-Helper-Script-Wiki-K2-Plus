@@ -1,5 +1,11 @@
 # Revert to Stock and Complete Uninstall
 
+## Current scope — v79 offline
+
+Options 31 and 32 retain guarded recovery. Option 20 imports sanitized snapshots for private review; native application remains separately gated.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Options 31 and 32 retain guarded recovery and separately confirmed uninstall. Option 20 has an offline journaled restore path; native application remains locked without exact approval and verified live state.
