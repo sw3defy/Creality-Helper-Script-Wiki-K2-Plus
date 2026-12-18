@@ -1,3 +1,9 @@
+## Current scope — 18 December 2026
+
+Option 15 remains locked. K2 dependency, security, outbound account authorization, resource use and recovery need verification. No account or remote access was created.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "Historical guidance — not current deployment instructions"
     This page may describe retired menu numbers, ports, service changes, or stock-file edits. The public installer is disabled. Follow the [current Stock First status](index.md) and do not apply old changes to a printer.
 

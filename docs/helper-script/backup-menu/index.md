@@ -1,5 +1,11 @@
 # Backup & Restore Menu
 
+## Current scope — 18 December 2026
+
+Option 19 preserves private backups. Offline v78 Option 20 provides private comparisons and guarded transactional restore. Native application remains locked.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current backup and restore status
 
 Option 19 creates a private backup. The offline v77 candidate prepares a

@@ -1,5 +1,11 @@
 # Backup & Restore Klipper Configuration Files — K2 Plus
 
+## Current scope — 18 December 2026
+
+Option 19 preserves private backups. The offline v78 Option 20 adds private comparisons and a journaled restore path. Native application remains locked pending exact target approval and verified live safety state. Protected motion, CFS and calibration files cannot be restored by this path.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current configuration backup and restore status
 
 Option 19 creates a private configuration backup. The offline v77 candidate

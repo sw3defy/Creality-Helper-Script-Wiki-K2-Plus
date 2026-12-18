@@ -1,3 +1,9 @@
+## Current scope — 18 December 2026
+
+Option 05 remains installed at the v76 baseline. Both frontend snapshot routes passed the v76 scoped check. No new streaming test was performed.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current camera status
 
 Option 05 remains installed. Both frontend snapshot routes returned JPEG data

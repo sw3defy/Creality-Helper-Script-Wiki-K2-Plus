@@ -1,5 +1,11 @@
 # HelixScreen — K2 Plus
 
+## Current scope — 18 December 2026
+
+Option 13 remains planned and locked. The upstream K2 guide reports native screen, camera and AI tradeoffs. Desktop planning remains available; no printer installation was performed.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! danger "Mandatory reboot after installation"
     On the K2 Plus, HelixScreen installation must be followed by an immediate, explicit printer reboot, regardless of when HelixScreen is installed in the feature sequence. The planned Helper Script flow will ask for confirmation **before** installation and reboot. Allow extra time for the first boot after installation; do not hard-reset merely because startup is slower. This is a required design change, not a claim that the current published installer already enforces it. Verify backups and a recovery plan before proceeding.
 

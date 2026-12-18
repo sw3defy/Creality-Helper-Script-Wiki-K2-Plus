@@ -1,5 +1,11 @@
 # Stock Reference Library
 
+## Current scope — 18 December 2026
+
+The v78 offline candidate preserves the approved reference and retained recovery bundles. Scoped checks do not replace a comprehensive audit.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current reference policy
 
 The v76 update preserved the approved reference and retained recovery bundles.

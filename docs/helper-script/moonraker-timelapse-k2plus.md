@@ -1,5 +1,11 @@
 # Moonraker Timelapse — K2 Plus
 
+## Current scope — 18 December 2026
+
+Option 12 defaults automatic capture and rendering on for new settings. Existing settings are preserved. Both panels passed v76 scoped checks. Real capture, export and playback await a normal authorized print.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current Timelapse integration
 
 Option 12 uses a standalone, independently managed component. Both frontend

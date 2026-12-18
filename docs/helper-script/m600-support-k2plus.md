@@ -1,5 +1,11 @@
 # M600 Support — K2 Plus
 
+## Current scope — 18 December 2026
+
+Option 09 remains locked. Native pause and CFS workflows exist; a distinct safe manual M600 workflow has not been verified. No retirement was approved.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 safety review"
     M600 and PAUSE/RESUME can interact with Creality CFS load/unload/cut sequences. The maintenance installer is blocked until single-filament and CFS behavior are verified on the target firmware.
 
