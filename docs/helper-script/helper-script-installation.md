@@ -1,3 +1,9 @@
+## Current scope — 18 December 2026
+
+Public installation remains disabled. The v78 candidate is offline only; v76 remains the installed baseline.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current installation status
 
 Public installation remains disabled. The development branch is not a public

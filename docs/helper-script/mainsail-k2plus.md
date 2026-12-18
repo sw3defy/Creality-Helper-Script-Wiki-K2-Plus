@@ -1,3 +1,9 @@
+## Current scope — 18 December 2026
+
+Full Mainsail uses 4409. Its v76 scoped checks passed. No v78 frontend test was performed.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current frontend status
 
 Full Mainsail is installed on 4409 and passed scoped readiness and JPEG checks

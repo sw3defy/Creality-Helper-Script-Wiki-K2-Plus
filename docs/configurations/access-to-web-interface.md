@@ -1,5 +1,11 @@
 # Access to Web Interface — current status
 
+## Current scope — 18 December 2026
+
+Full Fluidd uses 4408, Full Mainsail 4409 and native Moonraker 7125. Native Fluidd returns to 4408 when Full Fluidd is disabled or removed.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current port allocation
 
 Full Fluidd uses 4408, Full Mainsail 4409 and native Moonraker 7125. Native

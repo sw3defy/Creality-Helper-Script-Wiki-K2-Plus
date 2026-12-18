@@ -1,5 +1,11 @@
 # Safe update audit — November 2026
 
+## Current scope — 18 December 2026
+
+Option 27 checks public release information for supported installed add-ons without installing. Updates require separate authorization.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 The K2 Plus Helper Script supports multiple independent add-ons. An entry in
 `/mnt/UDISK/helper-script/.installed` records that an installer ran; it is **not**
 evidence of the installed application version or of compatibility.

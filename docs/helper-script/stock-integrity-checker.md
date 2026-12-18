@@ -1,5 +1,11 @@
 # Stock Integrity Checker
 
+## Current scope — 18 December 2026
+
+The v78 candidate preserves scoped and comprehensive checks. No new physical audit or v78 deployment was performed.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current integrity status
 
 The v76 update passed its scoped reference and ownership checks. These results

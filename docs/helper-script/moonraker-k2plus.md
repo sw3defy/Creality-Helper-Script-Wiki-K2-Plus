@@ -1,3 +1,9 @@
+## Current scope — 18 December 2026
+
+Native Moonraker remains authoritative on 7125. The v78 candidate does not change native Moonraker or authentication.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current native service
 
 Native Moonraker remains authoritative on port 7125. Full Fluidd and Mainsail

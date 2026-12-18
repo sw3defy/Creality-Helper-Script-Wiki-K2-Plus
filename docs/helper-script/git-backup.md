@@ -1,5 +1,11 @@
 # Git Backup — K2 Plus
 
+## Current scope — 18 December 2026
+
+Option 17 retains private local Git bundles. A trusted target Git dependency remains unverified. No remote or upload is configured.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 safety review"
     Automatic backups are not a substitute for an off-printer, tested restore. Never publish printer credentials, tokens, or private configuration to a public repository.
 

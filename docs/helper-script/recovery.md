@@ -1,5 +1,11 @@
 # Revert to Stock and Complete Uninstall
 
+## Current scope — 18 December 2026
+
+Options 31 and 32 retain guarded recovery and separately confirmed uninstall. Option 20 has an offline journaled restore path; native application remains locked without exact approval and verified live state.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current recovery scope
 
 Revert to Stock and Complete Uninstall preserve user configuration backups

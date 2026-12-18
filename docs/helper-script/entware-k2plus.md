@@ -1,5 +1,11 @@
 # Entware Package Manager — K2 Plus
 
+## Current scope — 18 December 2026
+
+Option 14 remains locked. No retained feature currently justifies a system package manager. Upstream generic installation creates /opt and startup integration; architecture and isolation need a specific case.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 safety review"
     The `/opt` directory can be shared with HelixScreen. Never remove all of `/opt` when uninstalling Entware; the maintenance branch blocks unsafe blanket removal.
 

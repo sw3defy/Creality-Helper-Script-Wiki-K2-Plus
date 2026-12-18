@@ -1,5 +1,11 @@
 # Improved Shapers Calibrations — K2 Plus
 
+## Current scope — 18 December 2026
+
+Option 11 remains locked. Native SHAPER_CALIBRATE exists; extra belt and graph workflows lack verified hardware prerequisites. No retirement was approved.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026: shaper installer temporarily blocked"
     The inspected stock `gcode_macro.cfg` already defines `AUTOTUNE_SHAPERS`. An older installed `shapers_calibration.cfg` also defined it, with `SAVE_CONFIG` (which writes configuration and restarts Klipper). The unmerged development template renames the helper command to `HELPER_SAVE_SHAPERS`, but the installer remains blocked pending hardware-specific verification. Do not assume the sample calibration values below are suitable for your machine.
 

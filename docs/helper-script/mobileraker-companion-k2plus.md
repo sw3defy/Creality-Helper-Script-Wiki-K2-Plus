@@ -1,3 +1,9 @@
+## Current scope — 18 December 2026
+
+Option 16 remains locked. The upstream companion uses Moonraker events for notifications. K2 dependencies, credentials, outbound access and resource use remain unverified.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "Historical guidance — not current deployment instructions"
     This page may describe retired menu numbers, ports, service changes, or stock-file edits. The public installer is disabled. Follow the [current Stock First status](index.md) and do not apply old changes to a printer.
 

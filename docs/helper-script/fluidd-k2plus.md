@@ -1,3 +1,9 @@
+## Current scope — 18 December 2026
+
+Full Fluidd uses 4408. Its v76 scoped checks passed. Native Fluidd returns on 4408 when the add-on is disabled or removed. No v78 frontend test was performed.
+
+Earlier instructions below are historical. See the [current development status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Current frontend status
 
 Full Fluidd is installed on 4408 and passed scoped readiness and JPEG checks
