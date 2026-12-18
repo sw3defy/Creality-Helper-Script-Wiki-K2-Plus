@@ -1,5 +1,11 @@
 # Access to Web Interface — current status
 
+## Current scope — v80 offline
+
+Full Fluidd uses 4408, Full Mainsail 4409 and native Moonraker 7125. Native Fluidd returns to 4408 when disabled.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Full Fluidd uses 4408, Full Mainsail 4409, and native Moonraker 7125. Native Fluidd returns to 4408 when disabled.

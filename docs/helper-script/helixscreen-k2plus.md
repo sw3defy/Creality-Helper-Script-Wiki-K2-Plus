@@ -1,5 +1,11 @@
 # HelixScreen — K2 Plus
 
+## Current scope — v80 offline
+
+Option 13 provides a separate Linux x86_64 desktop installer, checker, launcher and reversible detachment. The native screen and AI remain unchanged. On-printer integration stays locked. See the functional review for desktop prerequisites.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 13 offers separate desktop planning. On-printer activation remains blocked because upstream changes native screen and AI behavior.

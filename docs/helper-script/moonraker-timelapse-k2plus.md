@@ -1,5 +1,11 @@
 # Moonraker Timelapse — K2 Plus
 
+## Current scope — v80 offline
+
+Option 12 retains automatic capture and rendering defaults while preserving saved preferences. Recording, playback and export await a normal authorized print.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 12 retains both panels. Recording and export await a normal authorized print.

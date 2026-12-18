@@ -1,3 +1,9 @@
+## Current scope — v80 offline
+
+Full Fluidd uses 4408. Native Fluidd returns on 4408 when disabled. Physical v80 acceptance is pending.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Full Fluidd uses 4408. Native Fluidd returns on 4408 when disabled. No v79 physical frontend test was performed.

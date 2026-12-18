@@ -1,5 +1,11 @@
 # Git Backup — K2 Plus
 
+## Current scope — v80 offline
+
+Option 17 provides two separately selected modes. Readable history stores screened configuration files individually. Encrypted recovery creates a verified local archive and encrypts it with age before upload. Create your own private repository initialized with a README and use a fine-grained token limited to that repository with Contents read/write. Install Option 14 with Git, or Git and age for encryption. Verify access in Setup, select files, then confirm the backup. Automatic backups require separate consent. Keep independent copies of the age private identity outside GitHub; losing it can make recovery impossible. Option 20 reviews recovered files without automatically applying them. [Complete setup and limitations](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-functional-review.md).
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 17 uses Option 14 Git. Create your own private GitHub repository initialized with a README and a fine-grained token restricted to that repository with Contents read/write. Enter the URL and token in Setup, verify access, then confirm Backup. Automatic backup is separately opt-in. Only reconstructed allowlisted numeric settings enter new local and remote history. Credentials stay outside backup history. No force push occurs. Disconnect preserves history. Use Option 19 for independent full archives and Option 20 for selective review. Live target acceptance remains pending.

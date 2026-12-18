@@ -1,5 +1,11 @@
 # Stock Integrity Checker
 
+## Current scope — v80 offline
+
+Scoped verification is not a comprehensive stock audit. No v80 physical audit was performed.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Scoped checks do not establish a comprehensive stock audit. No v79 physical verification occurred.

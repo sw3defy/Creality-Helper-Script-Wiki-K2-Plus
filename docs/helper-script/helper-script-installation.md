@@ -1,3 +1,9 @@
+## Current scope — v80 offline
+
+Public installation remains disabled. v80 is an offline review candidate; v76 remains installed.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Public installation remains disabled. v79 is an offline review candidate; v76 remains installed.

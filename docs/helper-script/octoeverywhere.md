@@ -1,3 +1,9 @@
+## Current scope — v80 offline
+
+Option 15 has pinned source, isolated companion configuration and offline bundle materialization. Activation remains blocked until a complete target-compatible wheel set, target execution, native authentication and recovery are verified. No account is created.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 15 has a pinned source and isolated launch plan. Service activation remains blocked pending a verified ARMv7 dependency set and authentication evidence. No account was created.

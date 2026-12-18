@@ -1,3 +1,9 @@
+## Current scope — v80 offline
+
+Option 16 has pinned source, isolated configuration and offline bundle materialization. Activation remains blocked pending a complete target-compatible wheel set and target authentication and recovery checks. No notifications are sent.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 16 has a pinned source and isolated launch plan. Service activation remains blocked pending a verified ARMv7 dependency set and authentication evidence. No notifications were sent.

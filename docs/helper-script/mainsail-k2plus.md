@@ -1,3 +1,9 @@
+## Current scope — v80 offline
+
+Full Mainsail uses 4409. Physical v80 acceptance is pending.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Full Mainsail uses 4409. No v79 physical frontend test was performed.

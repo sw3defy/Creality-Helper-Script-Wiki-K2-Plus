@@ -1,5 +1,11 @@
 # Revert to Stock and Complete Uninstall
 
+## Current scope — v80 offline
+
+Options 31 and 32 retain guarded recovery. Option 20 imports verified backup files for review. Native application remains separately gated.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Options 31 and 32 retain guarded recovery. Option 20 imports sanitized snapshots for private review; native application remains separately gated.
