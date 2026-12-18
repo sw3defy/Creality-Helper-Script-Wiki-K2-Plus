@@ -1,5 +1,13 @@
 # Backup & Restore Menu
 
+## Current backup and restore status
+
+Option 19 creates a private backup. The offline v77 candidate prepares a
+selective review in Option 20 and does not apply changes to native files.
+Older menu numbers and restore procedures below are historical.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 compatibility review"
     Backups should be checked for completeness and restore capability **before** any migration. The current review has not validated that every Helper Script restore routine is safe on all K2 Plus firmware revisions. Do not restore live configuration automatically based solely on this guide.
 

@@ -1,5 +1,14 @@
 # Backup & Restore Klipper Configuration Files — K2 Plus
 
+## Current configuration backup and restore status
+
+Option 19 creates a private configuration backup. The offline v77 candidate
+adds Option 20 to prepare a private selective review with requested and current
+bytes. Native application remains locked. Do not follow older menu numbers
+or restore commands below.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 Regular backups protect your Klipper configuration from accidental deletion, factory resets, and firmware updates.
 
 ---

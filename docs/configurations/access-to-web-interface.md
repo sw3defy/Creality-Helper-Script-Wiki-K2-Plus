@@ -1,5 +1,13 @@
 # Access to Web Interface — current status
 
+## Current port allocation
+
+Full Fluidd uses 4408, Full Mainsail 4409 and native Moonraker 7125. Native
+Fluidd returns to 4408 when Full Fluidd is disabled or removed. The v76
+core update passed scoped frontend readiness and snapshot checks.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Development update — 18 December 2026
 
 **Core 0.3.67-dev / Recovery v70 is installed on our K2 Plus test printer.** The controlled update preserved the approved stock reference and retained recovery bundles. Native Klipper/Moonraker readiness, Full Fluidd (1.38.1, port 4408), Full Mainsail (2.19.0, port 4409) and Camera Support (Option 05, go2rtc 1.9.15) passed scoped functional checks, including JPEG snapshots on both dashboard ports. Native Moonraker remains authoritative on port 7125. Earlier browser testing demonstrated simultaneous live video in both dashboards, and the owner confirmed native Creality Print camera access. Live playback was not repeated for the v70 update.

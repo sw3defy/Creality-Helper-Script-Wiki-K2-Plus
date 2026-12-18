@@ -1,3 +1,10 @@
+## Current installation status
+
+Public installation remains disabled. The development branch is not a public
+installer. The older instructions below are historical.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "Historical guidance — not current deployment instructions"
     This page may describe retired menu numbers, ports, service changes, or stock-file edits. The public installer is disabled. Follow the [current Stock First status](index.md) and do not apply old changes to a printer.
 

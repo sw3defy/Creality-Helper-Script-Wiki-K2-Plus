@@ -1,5 +1,14 @@
 # Moonraker Timelapse — K2 Plus
 
+## Current Timelapse integration
+
+Option 12 uses a standalone, independently managed component. Both frontend
+panels and saved automatic capture/render settings passed scoped checks after
+v76. Recording, rendering, playback and download await the next owner-authorized
+normal print. The legacy native installer below is historical and must not be used.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026: installation and removal blocked"
     The legacy Timelapse installer can overwrite Moonraker component files and Klipper macros. Existing K2 Plus configurations may already contain `[timelapse]`; do not blindly reinstall, delete, or replace it. The unmerged development branch blocks both operations until component ownership, camera compatibility, and a reversible migration are verified. The instructions below document historical usage, not a currently approved installation procedure.
 

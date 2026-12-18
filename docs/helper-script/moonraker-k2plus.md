@@ -1,3 +1,11 @@
+## Current native service
+
+Native Moonraker remains authoritative on port 7125. Full Fluidd and Mainsail
+use 4408 and 4409. No native Moonraker configuration or authentication changes
+were part of the v76 core update.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "Historical guidance — not current deployment instructions"
     This page may describe retired menu numbers, ports, service changes, or stock-file edits. The public installer is disabled. Follow the [current Stock First status](index.md) and do not apply old changes to a printer.
 

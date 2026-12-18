@@ -1,5 +1,13 @@
 # Stock Reference Library
 
+## Current reference policy
+
+The v76 update preserved the approved reference and retained recovery bundles.
+Operation-scoped checks do not replace a comprehensive audit. References remain
+private and must never be regenerated to hide changes.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 The device-specific library is a private, printer-local evidence store based on that printer's verified read-only ROM and selected native files. It preserves current calibration and runtime data; it is not a restoration image and must never be used to overwrite newer settings merely to match old hashes.
 
 Historical SR.03 capture and SR.04A acceptance were reported for the development printer. Those records do not authorize a new capture, restoration, or access to a printer. Keep private device contents and identifiers out of public GitHub.
