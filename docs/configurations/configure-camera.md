@@ -1,3 +1,9 @@
+## Current scope — v80 offline
+
+Camera Support remains at the previously scoped v76 physical baseline. No v80 streaming acceptance was performed.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 05 remains at the accepted v76 baseline. No v79 streaming test was performed.

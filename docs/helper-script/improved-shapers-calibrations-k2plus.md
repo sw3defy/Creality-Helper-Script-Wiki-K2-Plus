@@ -1,5 +1,11 @@
 # Improved Shapers Calibrations — K2 Plus
 
+## Current scope — v80 offline
+
+Option 11 compares existing single-dataset PSD exports and reports peak, integrated power and power-weighted frequency shifts. ZV/ZVD results are modeled estimates, not native recommendations. No motion or configuration changes occur.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 11 analyzes existing single-dataset PSD CSV exports, compares spectra and models ZV/ZVD residual power. It saves private reports without motion or settings changes. Multi-dataset exports and physical acceptance remain unverified.

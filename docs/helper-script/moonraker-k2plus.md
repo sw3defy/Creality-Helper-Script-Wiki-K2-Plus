@@ -1,3 +1,9 @@
+## Current scope — v80 offline
+
+Native Moonraker remains authoritative on port 7125. The candidate does not replace it or change authentication.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Native Moonraker remains authoritative on 7125. v79 does not replace it or change authentication.

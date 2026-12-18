@@ -1,5 +1,11 @@
 # Backup & Restore Menu
 
+## Current scope — v80 offline
+
+Options 17, 19 and 20 provide private GitHub history and encrypted recovery, independent local archives, and guarded selective review respectively. Option 19 requires neither GitHub nor Entware.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Options 17, 19 and 20 have distinct roles. Option 17 provides opt-in sanitized GitHub history; 19 creates independent private full archives; 20 reviews selected files.

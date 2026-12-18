@@ -1,5 +1,11 @@
 # Backup & Restore Klipper Configuration Files — K2 Plus
 
+## Current scope — v80 offline
+
+Option 19 remains an independent private full archive. Option 20 reviews local, GitHub or decrypted recovery files. Native application requires exact approval and verified safety state.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 19 remains independent of GitHub and Entware. Option 20 reviews selected files; native application requires exact approval and verified safety state.

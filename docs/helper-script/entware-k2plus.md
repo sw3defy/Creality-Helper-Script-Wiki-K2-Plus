@@ -1,5 +1,11 @@
 # Entware Package Manager — K2 Plus
 
+## Current scope — v80 offline
+
+Option 14 provides an optional private ARMv7 environment with Git and an optional pinned age executable. It does not replace system libraries or system package management. Target execution remains unverified.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 Option 14 provides an optional private pinned ARMv7 Entware environment and Git. It does not replace system /opt. Target execution remains unverified.

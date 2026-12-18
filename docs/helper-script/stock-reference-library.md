@@ -1,5 +1,11 @@
 # Stock Reference Library
 
+## Current scope — v80 offline
+
+The offline candidate preserves approved references and retained recovery bundles. No new physical audit occurred.
+
+Earlier instructions below are historical.
+
 ## Current scope — v79 offline
 
 The v79 offline candidate preserves approved references and retained recovery bundles. No new physical audit occurred.
