@@ -1,5 +1,11 @@
 # Backup & Restore Klipper Configuration Files — K2 Plus
 
+## Current scope — v79 offline
+
+Option 19 remains independent of GitHub and Entware. Option 20 reviews selected files; native application requires exact approval and verified safety state.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 19 preserves private backups. The offline v78 Option 20 adds private comparisons and a journaled restore path. Native application remains locked pending exact target approval and verified live safety state. Protected motion, CFS and calibration files cannot be restored by this path.

@@ -1,5 +1,11 @@
 # Moonraker Timelapse — K2 Plus
 
+## Current scope — v79 offline
+
+Option 12 retains both panels. Recording and export await a normal authorized print.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 12 defaults automatic capture and rendering on for new settings. Existing settings are preserved. Both panels passed v76 scoped checks. Real capture, export and playback await a normal authorized print.

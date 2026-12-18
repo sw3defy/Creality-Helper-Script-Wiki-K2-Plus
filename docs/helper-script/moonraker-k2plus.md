@@ -1,3 +1,9 @@
+## Current scope — v79 offline
+
+Native Moonraker remains authoritative on 7125. v79 does not replace it or change authentication.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Native Moonraker remains authoritative on 7125. The v78 candidate does not change native Moonraker or authentication.

@@ -1,5 +1,11 @@
 # Safe update audit — November 2026
 
+## Current scope — v79 offline
+
+Option 27 checks public release information without installing.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 27 checks public release information for supported installed add-ons without installing. Updates require separate authorization.

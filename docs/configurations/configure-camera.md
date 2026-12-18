@@ -1,3 +1,9 @@
+## Current scope — v79 offline
+
+Option 05 remains at the accepted v76 baseline. No v79 streaming test was performed.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 05 remains installed at the v76 baseline. Both frontend snapshot routes passed the v76 scoped check. No new streaming test was performed.

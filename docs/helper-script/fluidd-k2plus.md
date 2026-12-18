@@ -1,3 +1,9 @@
+## Current scope — v79 offline
+
+Full Fluidd uses 4408. Native Fluidd returns on 4408 when disabled. No v79 physical frontend test was performed.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Full Fluidd uses 4408. Its v76 scoped checks passed. Native Fluidd returns on 4408 when the add-on is disabled or removed. No v78 frontend test was performed.

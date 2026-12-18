@@ -1,5 +1,11 @@
 # Entware Package Manager — K2 Plus
 
+## Current scope — v79 offline
+
+Option 14 provides an optional private pinned ARMv7 Entware environment and Git. It does not replace system /opt. Target execution remains unverified.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 14 remains locked. No retained feature currently justifies a system package manager. Upstream generic installation creates /opt and startup integration; architecture and isolation need a specific case.

@@ -1,3 +1,9 @@
+## Current scope — v79 offline
+
+Full Mainsail uses 4409. No v79 physical frontend test was performed.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Full Mainsail uses 4409. Its v76 scoped checks passed. No v78 frontend test was performed.

@@ -1,3 +1,9 @@
+## Current scope — v79 offline
+
+Public installation remains disabled. v79 is an offline review candidate; v76 remains installed.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Public installation remains disabled. The v78 candidate is offline only; v76 remains the installed baseline.

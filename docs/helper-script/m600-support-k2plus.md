@@ -1,5 +1,11 @@
 # M600 Support — K2 Plus
 
+## Current scope — v79 offline
+
+Option 09 was retired with owner consent. Native pause and CFS functions remain unchanged. Earlier M600 instructions are historical.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 09 remains locked. Native pause and CFS workflows exist; a distinct safe manual M600 workflow has not been verified. No retirement was approved.

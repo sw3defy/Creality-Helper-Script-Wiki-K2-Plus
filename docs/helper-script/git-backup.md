@@ -1,5 +1,11 @@
 # Git Backup — K2 Plus
 
+## Current scope — v79 offline
+
+Option 17 uses Option 14 Git. Create your own private GitHub repository initialized with a README and a fine-grained token restricted to that repository with Contents read/write. Enter the URL and token in Setup, verify access, then confirm Backup. Automatic backup is separately opt-in. Only reconstructed allowlisted numeric settings enter new local and remote history. Credentials stay outside backup history. No force push occurs. Disconnect preserves history. Use Option 19 for independent full archives and Option 20 for selective review. Live target acceptance remains pending.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 17 retains private local Git bundles. A trusted target Git dependency remains unverified. No remote or upload is configured.

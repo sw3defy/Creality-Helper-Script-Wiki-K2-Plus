@@ -1,3 +1,9 @@
+## Current scope — v79 offline
+
+Option 15 has a pinned source and isolated launch plan. Service activation remains blocked pending a verified ARMv7 dependency set and authentication evidence. No account was created.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 Option 15 remains locked. K2 dependency, security, outbound account authorization, resource use and recovery need verification. No account or remote access was created.

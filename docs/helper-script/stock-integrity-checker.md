@@ -1,5 +1,11 @@
 # Stock Integrity Checker
 
+## Current scope — v79 offline
+
+Scoped checks do not establish a comprehensive stock audit. No v79 physical verification occurred.
+
+Earlier instructions below are historical.
+
 ## Current scope — 18 December 2026
 
 The v78 candidate preserves scoped and comprehensive checks. No new physical audit or v78 deployment was performed.
