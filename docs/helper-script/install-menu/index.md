@@ -1,3 +1,25 @@
+## Current development status - 18 December 2026
+
+!!! warning "Development only"
+    Public installation and executable releases remain disabled. Earlier dated
+    instructions below are historical and may use retired menu numbers or ports.
+
+Core 0.3.73-dev / recovery v76 passed scoped functional checks. Full Fluidd
+4408, Full Mainsail 4409 and native Moonraker 7125 remain the required ports.
+Native Fluidd returns on 4408 when Full Fluidd is disabled or removed.
+Camera Support is separate and native Creality functionality retains priority.
+
+The update took 88.707 s and standalone SSH launch 1.265 s, above the 30 s
+and 1 s limits. Both Timelapse panels and automatic settings passed scoped
+checks. Recording and export await a normal authorized print. The offline
+v77 candidate prepares private selective restore reviews; native application
+remains locked. [Development evidence](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v76-physical-acceptance.md)
+and [candidate details](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v77-selective-restore-review.md) describe the limits.
+
+### Earlier development history
+
+The dated material below is retained for historical context.
+
 ## Development update — 13 December 2026
 
 **Core performance acceptance and OrcaSlicer compatibility investigation.** On the project K2 Plus the installed development baseline is **core 0.3.54-dev / recovery v57**, with Full Fluidd 1.38.1 (4408), Full Mainsail 2.19.0 (4409), camera/go2rtc 1.9.15 and authoritative native Moonraker (7125). The accepted physical core update reached its ready interactive menu in **112.989 seconds** (PASS against 120-second maximum; 30-second preferred goal not yet met). Mandatory operation-scoped pre/post native stock checks consumed **53.906 seconds** combined and remain protected.

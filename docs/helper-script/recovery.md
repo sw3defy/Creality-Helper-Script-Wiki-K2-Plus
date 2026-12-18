@@ -1,5 +1,13 @@
 # Revert to Stock and Complete Uninstall
 
+## Current recovery scope
+
+Revert to Stock and Complete Uninstall preserve user configuration backups
+and review archives. Option 20's offline candidate prepares private reviews
+only; native application remains locked pending exact approval.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 Every feature must remain reversible and include a tested recovery path independent of optional frontends and Moonraker add-ons.
 
 - **Revert to Stock** disables Helper Script additions and restores native operation while preserving current calibration, CFS, network settings, databases, print history and user files.

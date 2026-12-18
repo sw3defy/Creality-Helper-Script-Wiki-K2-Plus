@@ -1,3 +1,12 @@
+## Current camera status
+
+Option 05 remains installed. Both frontend snapshot routes returned JPEG data
+after the v76 update. Earlier simultaneous live video and owner-confirmed
+Creality Print access are historical evidence. Timelapse recording and export
+await a normal authorized print.
+
+Earlier dated instructions below are historical. See the [current status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 ## Development update — 13 December 2026
 
 **Core performance acceptance and OrcaSlicer compatibility investigation.** On the project K2 Plus the installed development baseline is **core 0.3.54-dev / recovery v57**, with Full Fluidd 1.38.1 (4408), Full Mainsail 2.19.0 (4409), camera/go2rtc 1.9.15 and authoritative native Moonraker (7125). The accepted physical core update reached its ready interactive menu in **112.989 seconds** (PASS against 120-second maximum; 30-second preferred goal not yet met). Mandatory operation-scoped pre/post native stock checks consumed **53.906 seconds** combined and remain protected.
