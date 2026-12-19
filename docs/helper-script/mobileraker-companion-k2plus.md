@@ -1,3 +1,11 @@
+## Current scope — 19 December 2026
+
+Pinned ARMv7 dependencies materialized and passed emulated imports and JPEG checks. Managed lifecycle and native authentication remain unverified. No notifications were sent.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Option 16 has pinned source, isolated configuration and offline bundle materialization. Activation remains blocked pending a complete target-compatible wheel set and target authentication and recovery checks. No notifications are sent.

@@ -1,3 +1,11 @@
+## Current scope — 19 December 2026
+
+Full Fluidd on 4408 passed scoped route and JPEG checks. Native Fluidd restoration remains reversible.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Full Fluidd uses 4408. Native Fluidd returns on 4408 when disabled. Physical v80 acceptance is pending.

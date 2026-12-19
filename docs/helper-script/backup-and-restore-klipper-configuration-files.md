@@ -1,5 +1,13 @@
 # Backup & Restore Klipper Configuration Files — K2 Plus
 
+## Current scope — 19 December 2026
+
+Option 19 remains independent of GitHub and Entware. Option 20 verified synthetic selective review; native application remains separately gated.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Option 19 remains an independent private full archive. Option 20 reviews local, GitHub or decrypted recovery files. Native application requires exact approval and verified safety state.

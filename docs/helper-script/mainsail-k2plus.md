@@ -1,3 +1,11 @@
+## Current scope — 19 December 2026
+
+Full Mainsail on 4409 passed scoped route and JPEG checks.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Full Mainsail uses 4409. Physical v80 acceptance is pending.

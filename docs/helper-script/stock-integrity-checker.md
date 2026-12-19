@@ -1,5 +1,13 @@
 # Stock Integrity Checker
 
+## Current scope — 19 December 2026
+
+Scoped verification is not a comprehensive stock audit. See the physical report for the exact v80 checks.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Scoped verification is not a comprehensive stock audit. No v80 physical audit was performed.

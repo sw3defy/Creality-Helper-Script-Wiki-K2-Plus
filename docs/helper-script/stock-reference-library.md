@@ -1,5 +1,13 @@
 # Stock Reference Library
 
+## Current scope — 19 December 2026
+
+The approved reference and retained recovery bundles were preserved during the scoped v80 update. No new reference was created.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 The offline candidate preserves approved references and retained recovery bundles. No new physical audit occurred.

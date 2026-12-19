@@ -1,5 +1,13 @@
 # Backup & Restore Menu
 
+## Current scope — 19 December 2026
+
+Option 19 remains independent local backup. Option 17 live GitHub setup is pending. Option 20 reviews verified backups without applying native configuration.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Options 17, 19 and 20 provide private GitHub history and encrypted recovery, independent local archives, and guarded selective review respectively. Option 19 requires neither GitHub nor Entware.

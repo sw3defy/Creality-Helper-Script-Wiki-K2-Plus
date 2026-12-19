@@ -1,5 +1,13 @@
 # Moonraker Timelapse — K2 Plus
 
+## Current scope — 19 December 2026
+
+Both Timelapse panels and saved defaults passed. Recording and rendering await the next normal authorized print.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Option 12 retains automatic capture and rendering defaults while preserving saved preferences. Recording, playback and export await a normal authorized print.
