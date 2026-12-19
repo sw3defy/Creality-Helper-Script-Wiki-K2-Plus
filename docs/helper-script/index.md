@@ -1,5 +1,13 @@
 # Helper Script — current development status
 
+## Offline critical-path correction - 19 December 2026
+
+Core 0.3.84-dev / recovery v87 remains installed. The 84.084-second complete update exceeded the 30-second limit. Offline source now overlaps read-only preparation, reduces duplicate snapshot work and refreshes menu information. No replacement package or physical performance result is available. Public installation remains disabled.
+
+[Design and limits](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/12dab0afb3f78dd0d2d4fdff248fa795c17258ba/docs/v87-critical-path-correction.md) · [Source CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50538783459)
+
+Earlier instructions and measurements below are historical.
+
 ## v87 guarded installation - 19 December 2026
 
 Core 0.3.84-dev / recovery v87 is installed. Native readiness, component identity, registered feature states and reference preservation passed. The complete update took 84.084 seconds excluding transfer, above the 30-second limit. Public installation stays disabled.
