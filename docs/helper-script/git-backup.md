@@ -1,3 +1,11 @@
+## v81 correction carried into v82
+
+The private Git sandbox random-device correction is included in the offline candidate. Live synchronization still requires a user-owned private repository and separate authorization. Option 19 remains independent.
+
+[Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-functional-review.md)
+
+Earlier instructions below are historical.
+
 # Git Backup — K2 Plus
 
 ## Current scope — 19 December 2026
