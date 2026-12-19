@@ -1,10 +1,8 @@
-## v81 correction carried into v82
+## Current physical status - 19 December 2026
 
-The private Git sandbox random-device correction is included in the offline candidate. Live synchronization still requires a user-owned private repository and separate authorization. Option 19 remains independent.
+Core 0.3.79-dev / recovery v82 is installed. Scoped native integrity and readiness passed. Options 15 and 16 are installed locally and disabled; cloud activation, pairing and boot recovery remain pending. Synthetic Git history passed. Core and companion operations exceeded their time limits. Public installation remains disabled.
 
-[Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-functional-review.md)
-
-Earlier instructions below are historical.
+[Physical acceptance report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-physical-acceptance.md)
 
 # Git Backup — K2 Plus
 
