@@ -1,5 +1,13 @@
 # HelixScreen — K2 Plus
 
+## Current scope — 19 December 2026
+
+The pinned Linux x86_64 desktop archive passed isolated installation, check and removal. Graphical launch remains unverified. Native touchscreen integration remains locked.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Option 13 provides a separate Linux x86_64 desktop installer, checker, launcher and reversible detachment. The native screen and AI remain unchanged. On-printer integration stays locked. See the functional review for desktop prerequisites.

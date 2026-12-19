@@ -1,5 +1,13 @@
 # Improved Shapers Calibrations — K2 Plus
 
+## Current scope — 19 December 2026
+
+Option 11 found no supported existing PSD candidates on the development device. No resonance measurement was initiated.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Option 11 compares existing single-dataset PSD exports and reports peak, integrated power and power-weighted frequency shifts. ZV/ZVD results are modeled estimates, not native recommendations. No motion or configuration changes occur.

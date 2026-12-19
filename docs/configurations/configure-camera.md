@@ -1,3 +1,11 @@
+## Current scope — 19 December 2026
+
+Camera Support and JPEG snapshots on both frontend routes passed scoped v80 checks. No new camera lifecycle cycle was performed.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Camera Support remains at the previously scoped v76 physical baseline. No v80 streaming acceptance was performed.

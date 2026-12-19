@@ -1,3 +1,11 @@
+## Current scope — 19 December 2026
+
+Public installation remains disabled. v80 is installed on the development device. v81 is offline only.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Public installation remains disabled. v80 is an offline review candidate; v76 remains installed.

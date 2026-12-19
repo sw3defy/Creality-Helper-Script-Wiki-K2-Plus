@@ -1,3 +1,11 @@
+## Current scope — 19 December 2026
+
+Native Moonraker remains authoritative on port 7125. Its configuration and authentication were not changed.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Native Moonraker remains authoritative on port 7125. The candidate does not replace it or change authentication.

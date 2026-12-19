@@ -1,5 +1,13 @@
 # Revert to Stock and Complete Uninstall
 
+## Current scope — 19 December 2026
+
+Options 31 and 32 retain guarded recovery. The v81 offline candidate preserves retained recovery versions; no v81 installation was performed.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Options 31 and 32 retain guarded recovery. Option 20 imports verified backup files for review. Native application remains separately gated.

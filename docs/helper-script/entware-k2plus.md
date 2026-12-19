@@ -1,5 +1,13 @@
 # Entware Package Manager — K2 Plus
 
+## Current scope — 19 December 2026
+
+Option 14 installed pinned Git 2.50.1 and age 1.4.0 privately. Target execution passed; the operation exceeded its 15-second limit.
+
+[Physical report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v80-physical-acceptance.md) · [Offline correction](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v81-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — v80 offline
 
 Option 14 provides an optional private ARMv7 environment with Git and an optional pinned age executable. It does not replace system libraries or system package management. Target execution remains unverified.
