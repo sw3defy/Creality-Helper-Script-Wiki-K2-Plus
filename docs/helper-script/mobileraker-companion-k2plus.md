@@ -1,3 +1,11 @@
+## v82 managed lifecycle - offline
+
+Pinned ARMv7 inputs, private native authentication and shared procd recovery are integrated. Installation, cloud pairing, notifications and timing on the printer remain unverified. No account was provisioned.
+
+[Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-functional-review.md)
+
+Earlier instructions below are historical.
+
 ## Current scope — 19 December 2026
 
 Pinned ARMv7 dependencies materialized and passed emulated imports and JPEG checks. Managed lifecycle and native authentication remain unverified. No notifications were sent.
