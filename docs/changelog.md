@@ -1,3 +1,11 @@
+## Modular Git migration - 19 December 2026
+
+Core 0.3.85-dev / recovery v88 is a development candidate. Core 0.3.84-dev / recovery v87 remains installed. Option 27 manages separately versioned feature releases. Public installation remains disabled.
+
+[Architecture and migration](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/02351fdf6043a6887f4558a1e2f35d87d2194f8f/docs/modular-git-architecture.md) | [Development release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.85-dev) | [Source CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50543391821)
+
+Earlier instructions and measurements below are historical.
+
 ## Offline critical-path correction - 19 December 2026
 
 Core 0.3.84-dev / recovery v87 remains installed. The 84.084-second complete update exceeded the 30-second limit. Offline source now overlaps read-only preparation, reduces duplicate snapshot work and refreshes menu information. No replacement package or physical performance result is available. Public installation remains disabled.
