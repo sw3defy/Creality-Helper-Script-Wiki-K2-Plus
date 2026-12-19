@@ -1,3 +1,9 @@
+## Current physical status - 19 December 2026
+
+Core 0.3.79-dev / recovery v82 is installed. Scoped native integrity and readiness passed. Options 15 and 16 are installed locally and disabled; cloud activation, pairing and boot recovery remain pending. Synthetic Git history passed. Core and companion operations exceeded their time limits. Public installation remains disabled.
+
+[Physical acceptance report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-physical-acceptance.md)
+
 ## Current scope — 19 December 2026
 
 Public installation remains disabled. v80 is installed on the development device. v81 is offline only.

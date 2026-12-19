@@ -1,8 +1,8 @@
-## v82 managed lifecycle - offline
+## Current physical status - 19 December 2026
 
-Pinned ARMv7 inputs, private native authentication and shared procd recovery are integrated. Installation, cloud pairing, notifications and timing on the printer remain unverified. No account was provisioned.
+Core 0.3.79-dev / recovery v82 is installed. Scoped native integrity and readiness passed. Options 15 and 16 are installed locally and disabled; cloud activation, pairing and boot recovery remain pending. Synthetic Git history passed. Core and companion operations exceeded their time limits. Public installation remains disabled.
 
-[Functional review](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-functional-review.md)
+[Physical acceptance report](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v82-physical-acceptance.md)
 
 Earlier instructions below are historical.
 
