@@ -1,3 +1,11 @@
+## Git checkout updates — current development
+
+Core 0.3.90-dev / recovery v93 is installed on the project printer. The v94 development candidate is offline only. Option 27 uses pinned Git fetch and fast-forward in independent Helper Script-owned checkouts. Native files, user data and independent recovery stay outside Git. Feature code updates leave unrelated features untouched; apply runtime changes through the feature's own menu. No subsequent genuine Git update has been timed yet. Public installation remains disabled.
+
+[Current architecture](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/6347b63421d813e0e8be57b0d2013d56cee49179/docs/modular-git-architecture.md)
+
+Earlier status below is historical.
+
 # Modular Git releases
 
 ## Modular Git migration - 19 December 2026
