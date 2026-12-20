@@ -1,3 +1,13 @@
+## Guided setup — v94 development candidate
+
+Core 0.3.90-dev / recovery v93 remains installed. The offline v94 candidate adds numbered backup actions, guided first setup and clearer history selection. Public installation remains disabled.
+
+Create a private repository initialized with a README and a fine-grained token limited to that repository with Contents read/write. Install Option 14 with Git, and age if using encrypted recovery. In Option 17, enter the URL and token, select files separately for readable or encrypted backup, then confirm the initial upload. Automatic backups require separate consent. Review readable files for secrets before upload. Keep the age private identity off the printer and outside GitHub. Option 19 remains an independent full local backup; Option 20 imports a selected version for review without changing native files.
+
+[Current setup and limits](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/6347b63421d813e0e8be57b0d2013d56cee49179/docs/option17-github-backup.md) · [Development candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.91-dev)
+
+Earlier status below is historical.
+
 ## v87 guarded installation - 19 December 2026
 
 Core 0.3.84-dev / recovery v87 is installed. Native readiness, component identity, registered feature states and reference preservation passed. The complete update took 84.084 seconds excluding transfer, above the 30-second limit. Public installation stays disabled.
