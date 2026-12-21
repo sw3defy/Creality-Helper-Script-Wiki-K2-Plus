@@ -38,4 +38,21 @@ jobs:
         with:
           path: site/
           retention-days: 1
+      - name: Wait for the Pages artifact to become visible
+        uses: actions/github-script@v7
+        with:
+          script: |
+            for (let attempt = 0; attempt < 30; attempt++) {
+              const artifacts = await github.paginate(
+                github.rest.actions.listWorkflowRunArtifacts,
+                { owner: context.repo.owner, repo: context.repo.repo, run_id: context.runId }
+              );
+              if (artifacts.some(item => item.name === 'github-pages' && !item.expired)) {
+                core.info('Pages artifact is visible');
+                await new Promise(resolve => setTimeout(resolve, 3000));
+                return;
+              }
+              await new Promise(resolve => setTimeout(resolve, 2000));
+            }
+            core.setFailed('Pages artifact did not become visible');
       - uses: actions/deploy-pages@v4
