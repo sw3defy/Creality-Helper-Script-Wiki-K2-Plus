@@ -1,8 +1,8 @@
-# Direct Git checkout execution - Core 0.3.95-dev / Recovery v96
+# Direct Git checkout execution - Core 0.3.96-dev / Recovery v96
 
-## Core 0.3.96-dev — Git-only candidate
+## Core 0.3.96-dev - installed
 
-The development printer remains on Core 0.3.95-dev / Recovery v96. Its 51.075 s update exceeded the 30 s limit. The candidate reuses the verified firmware reference and reports update phase timings. Physical performance is unmeasured; public installation remains disabled. [Release proposal](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/final-release-proposal.md) · [Candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.96-dev).
+Core 0.3.96-dev / Recovery v96 is installed on the development printer. The guarded native boundary passed, Klipper and Moonraker were ready, and no transaction remained. The update took 35.107 s through the ready menu excluding confirmation waits, exceeding the 30 s limit. The v95 updater ran the transaction; v96 phase timings remain unmeasured. Public installation remains disabled. [Update record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v96-direct-git-update.md).
 
 ## Core 0.3.95-dev — installed
 
