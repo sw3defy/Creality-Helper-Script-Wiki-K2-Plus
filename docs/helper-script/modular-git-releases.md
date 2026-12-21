@@ -1,4 +1,8 @@
-# Direct Git checkout execution - Core 0.3.94-dev / Recovery v96
+# Direct Git checkout execution - Core 0.3.95-dev / Recovery v96
+
+## Core 0.3.95-dev — development candidate
+
+Core 0.3.95-dev / Recovery v96 is a Git-only development candidate. The development printer remains on v94. The candidate batches pinned Git metadata and avoids repeated bootstrap and selected-module reads. Native safeguards remain in place. Physical performance is unverified; the 30 s limit remains mandatory. Public installation is disabled. [Release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.95-dev)
 
 ## Direct Git update — 21 December 2026
 

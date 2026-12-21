@@ -1,5 +1,9 @@
 # Helper Script — current development status
 
+## Core 0.3.95-dev — development candidate
+
+Core 0.3.95-dev / Recovery v96 is a Git-only development candidate. The development printer remains on v94. The candidate batches pinned Git metadata and avoids repeated bootstrap and selected-module reads. Native safeguards remain in place. Physical performance is unverified; the 30 s limit remains mandatory. Public installation is disabled. [Release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.95-dev)
+
 ## Core 0.3.94-dev / Recovery v96 — 21 December 2026
 
 The authorized direct Git update completed on the development printer in 47.751 s through the ready menu, above the 30 s maximum. The guarded native boundary passed; Klipper and Moonraker were ready and no direct transaction remained. Public installation remains disabled. [Update record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v94-installation.md).
