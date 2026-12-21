@@ -1,3 +1,8 @@
+> **Current offline review:** Core 0.3.101-dev / Recovery v96. The printer
+> remains on 0.3.99-dev / v96. Public installation is disabled. Option 06
+> remains blocked for safe automatic saving and motion; Option 08 is
+> separate-desktop only. [Review](interface.md).
+
 > **Release preparation — 21 December 2026:** Public installation remains disabled. Core 0.3.99-dev / Recovery v96 remains installed; the 0.3.100-dev interface is offline. The earlier v1.0.0 draft is superseded. The owner has requested complete feature review, native Klipper input calibration, live printer/CFS information and final clean-install acceptance. Additional macros are research proposals only.
 
 [Current interface and acceptance plan](interface.md). Earlier versions and installation instructions below are historical.

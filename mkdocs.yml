@@ -93,6 +93,9 @@ nav:
   - Helper Script for Creality K2 Plus:
       - Overview: helper-script/index.md
       - Current interface: helper-script/interface.md
+      - Functional requirements review: helper-script/final-functional-review.md
+      - Physical acceptance register: helper-script/final-physical-acceptance.md
+      - Advanced macro assessment: helper-script/advanced-macro-assessment.md
       - Installation: helper-script/helper-script-installation.md
       - Modular Git updates: helper-script/modular-git-releases.md
       - Stock Reference Library: helper-script/stock-reference-library.md
@@ -103,7 +106,7 @@ nav:
           - Full Fluidd: helper-script/fluidd-k2plus.md
           - Full Mainsail: helper-script/mainsail-k2plus.md
           - Camera Support: configurations/configure-camera.md
-          - A Better Input Calibration (planned): helper-script/improved-shapers-calibrations-k2plus.md
+          - A Better Input Calibration (blocked): helper-script/improved-shapers-calibrations-k2plus.md
           - Timelapse: helper-script/moonraker-timelapse-k2plus.md
           - HelixScreen: helper-script/helixscreen-k2plus.md
           - Entware Package Manager: helper-script/entware-k2plus.md

@@ -1,3 +1,18 @@
+# HelixScreen - separate desktop
+
+Option 08 supports a separate Linux x86_64 desktop with glibc 2.31 or newer
+and libusb-1.0. Native touchscreen integration remains locked to preserve
+Creality screen, camera and AI behavior. Graphical and native behavioral
+parity remain unverified.
+
+Obtain tools/helixscreen_remote_plan.py from the development source and run
+it on the separate desktop with install --download, then check. Use
+launch PRINTER_HOST to connect to native Moonraker and remove to preserve the
+installation and settings under a new name. The download is pinned and
+SHA-256 verified. See the [source instructions](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/a9000c6aa4633d05e64ec044d00029fbfd4a6daa/docs/option13-helixscreen-preparation.md).
+
+## Historical notes
+
 > **Interface review** — [Current 22-option menu](interface.md). Current options 08 HelixScreen. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
 
 # HelixScreen — K2 Plus
