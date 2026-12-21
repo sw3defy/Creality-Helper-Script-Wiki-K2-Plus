@@ -1,3 +1,7 @@
+## Core 0.3.94-dev / Recovery v96 — 21 December 2026
+
+The authorized direct Git update completed in 47.751 s through the ready menu, exceeding the 30 s maximum. The guarded native boundary passed and Klipper and Moonraker were ready. Public installation remains disabled. [Update record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v94-installation.md).
+
 ## Previous v95 development update — 21 December 2026
 
 ## 21 December 2026 — Direct Git migration
