@@ -1,5 +1,11 @@
 # Revert to Stock and Complete Uninstall
 
+## Current development — 21 December 2026
+
+Core 0.3.91-dev / Recovery v94 is installed on the development printer. The first pinned Git update succeeded; scoped native guards and service readiness passed, and existing feature states and recovery were preserved. The 97.723 s update exceeded the 30 s maximum. Public installation remains disabled. Current work focuses on simplifying installation while protecting native Creality files and native Moonraker. [Latest project status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/) · [Installation outcome](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/5a7be204739f5f9b72085e12522db2639adc1ca3). Earlier status and measurements below are historical.
+
+Current menu labels: **31 Disable All Add-ons (Stock Mode)** and **32 Uninstall Helper Script and Restore Stock**. The first disables add-ons without deleting their installed payloads; the second removes managed software and restores stock. Both preserve user backups and independent recovery.
+
 ## Modular Git migration - 19 December 2026
 
 Core 0.3.85-dev / recovery v88 is a development candidate. Core 0.3.84-dev / recovery v87 remains installed. Option 27 manages separately versioned feature releases. Public installation remains disabled.

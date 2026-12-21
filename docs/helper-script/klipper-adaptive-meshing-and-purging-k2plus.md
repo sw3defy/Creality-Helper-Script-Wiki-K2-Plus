@@ -1,5 +1,9 @@
 # Klipper Adaptive Meshing & Purging — K2 Plus
 
+## Current status
+
+Option 10 — KAMP has been retired from the Helper Script. Native functionality remains available as provided by Creality. The material below is historical, not current installation instructions. [Current project status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 compatibility review"
     A diagnostic found `KAMP/KAMP_Settings.cfg` present but not included in the inspected active `printer.cfg` include graph. Installed files alone do not prove KAMP is active. Moonraker configuration must not be patched with a reverse stock include, and adaptive mesh/CFS compatibility needs verification before installation.
 

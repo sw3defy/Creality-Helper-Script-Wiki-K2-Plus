@@ -1,5 +1,9 @@
 # Fans Control Macros — K2 Plus
 
+## Current status
+
+Option 06 — Fan Control has been retired from the Helper Script. Native functionality remains available as provided by Creality. The material below is historical, not current installation instructions. [Current project status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 safety review — installer blocked"
     The development branch has disabled fan-macro installation and removal pending a stock-compatible migration. The inspected K2 Plus already defines `M106` and `M107` in Creality's `gcode_macro.cfg`; an older installed `fans_control.cfg` defined them again, losing stock P selection, minimum-speed and Q-mode handling. Do not install replacement `M106`/`M107` macros or directly drive pins as a workaround. Mainsail/Fluidd **macro buttons** can invoke stock commands, but their **native fan sliders** must be separately verified: some Klipper UI sliders can control fan objects directly. Stock-equivalent sliders are a design requirement, **not yet an implemented feature**. The examples below describe historical or existing configurations, not a currently approved installation path.
 

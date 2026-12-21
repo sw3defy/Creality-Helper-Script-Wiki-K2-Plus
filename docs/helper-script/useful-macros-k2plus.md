@@ -1,5 +1,9 @@
 # Useful Macros — K2 Plus
 
+## Current status
+
+Option 07 — Useful Macros has been retired from the Helper Script. Native functionality remains available as provided by Creality. The material below is historical, not current installation instructions. [Current project status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 compatibility review"
     Preserve Creality's stock `START_PRINT`, `END_PRINT`, `PAUSE`, `RESUME`, and CFS flows. Older Helper Script documentation may describe replacement macros or automatic stock-file patching; those approaches require firmware-specific validation and are not approved by the current safety review.
 

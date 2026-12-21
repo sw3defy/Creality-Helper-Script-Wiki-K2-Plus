@@ -1,5 +1,9 @@
 # Save Z-Offset Macros — K2 Plus
 
+## Current status
+
+Option 08 — Save Z-Offset has been retired from the Helper Script. Native functionality remains available as provided by Creality. The material below is historical, not current installation instructions. [Current project status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/).
+
 !!! warning "November 2026 safety review"
     Z-offset operations may home the printer and write `SAVE_CONFIG`, restarting Klipper. The maintenance installer remains blocked pending firmware-specific validation. Back up the current `printer.cfg` and calibrated values first.
 
