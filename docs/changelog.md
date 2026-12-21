@@ -1,4 +1,4 @@
-## Development update — 21 December 2026
+## Previous v95 development update — 21 December 2026
 
 ## 21 December 2026 — Direct Git migration
 
