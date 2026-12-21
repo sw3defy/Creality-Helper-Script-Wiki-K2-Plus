@@ -1,3 +1,9 @@
+# Direct Git checkout execution - Core 0.3.93-dev / Recovery v96
+
+The development candidate executes verified source directly from managed Git checkouts. Pinned fast-forward updates leave native files, private settings and unrelated features outside Git. The one-time migration and physical performance acceptance remain pending. Public installation remains disabled.
+
+[Architecture and migration](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/509beee3af14fa77b6fcedf256a949fe88234b2c/docs/direct-git-execution.md) | [Development candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.93-dev) | [Essential CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50761154234)
+
 ## Git checkout updates — current development
 
 Core 0.3.91-dev / Recovery v94 is installed on the project printer. The first genuine pinned Git fetch and fast-forward update completed in 97.723 s after the private zlib repair; scoped native guards passed. Option 27 uses independent Helper Script-owned checkouts. Native files, user data and independent recovery stay outside Git. Feature code updates leave unrelated features untouched; apply runtime changes through the feature's own menu. Performance remains above the 30 s maximum. Public installation remains disabled.
