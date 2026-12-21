@@ -1,5 +1,11 @@
 # Revert to Stock and Complete Uninstall
 
+## v1.0.0 — staged for release approval
+
+The owner accepted the measured v99 timing deviations. Core 0.3.99-dev / Recovery v96 remains the verified implementation, with scoped native protection passed. The v98-driven update took 34.465 s excluding confirmation waits; standalone startup took 3.306 s. Both exceeded the original limits. Public installation remains disabled pending final approval. [Release record, proposed command and limitations](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v1.0.0-release.md).
+
+Option 31 disables add-ons. Option 32 separately confirms removal of verified owned components. Preserve the stock reference and independent recovery.
+
 ## Current development — 21 December 2026
 
 Core 0.3.91-dev / Recovery v94 is installed on the development printer. The first pinned Git update succeeded; scoped native guards and service readiness passed, and existing feature states and recovery were preserved. The 97.723 s update exceeded the 30 s maximum. Public installation remains disabled. Current work focuses on simplifying installation while protecting native Creality files and native Moonraker. [Latest project status](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/helper-script/) · [Installation outcome](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/commit/5a7be204739f5f9b72085e12522db2639adc1ca3). Earlier status and measurements below are historical.
