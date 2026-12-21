@@ -1,3 +1,7 @@
+## Core 0.3.99-dev — offline candidate
+
+The [Git-only candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.99-dev) retains Recovery v96. Routine updates verify the selected component and protected native boundary; file hashes may be reused only within the locked transaction while live identities match. Independent features and native files remain separate. Core 0.3.98-dev remains installed. Candidate performance and physical acceptance are pending. Public installation remains disabled. [Design and limits](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/protection-by-design.md).
+
 ## Core 0.3.98-dev - installed
 
 Core 0.3.98-dev / Recovery v96 is installed on the development printer. Scoped native protection passed and Klipper and Moonraker were ready. The v96 updater took 36.205 s through the ready menu excluding confirmation waits, above the 30 s limit. Menu relaunch took 1.412 s, above 1 s. The v98 updater remains unmeasured. Public installation is disabled. [Update record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v98-direct-git-update.md).

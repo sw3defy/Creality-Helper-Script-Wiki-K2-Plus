@@ -1,4 +1,8 @@
-# Direct Git checkout execution - Core 0.3.98-dev / Recovery v96
+# Direct Git checkout execution - Core 0.3.99-dev candidate / Recovery v96
+
+## Core 0.3.99-dev — offline candidate
+
+The [Git-only candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.99-dev) retains Recovery v96. Routine updates verify the selected component and protected native boundary; file hashes may be reused only within the locked transaction while live identities match. Independent features and native files remain separate. Core 0.3.98-dev remains installed. Candidate performance and physical acceptance are pending. Public installation remains disabled. [Design and limits](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/protection-by-design.md).
 
 ## Core 0.3.98-dev - installed
 
