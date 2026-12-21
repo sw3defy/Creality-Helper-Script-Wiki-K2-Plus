@@ -8,6 +8,14 @@ Earlier status below is historical.
 
 # Modular Git releases
 
+## Core 0.3.92-dev / Recovery v95 - 21 December 2026
+
+The guarded v94-to-v95 Git update completed in 132.205 seconds through the ready menu. Scoped native protection passed and native services were ready. The 30-second limit failed. Updated verification applies to subsequent updates. Public installation remains disabled.
+
+[Development release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.92-dev)
+
+Earlier status below is historical.
+
 ## Modular Git migration - 19 December 2026
 
 Core 0.3.85-dev / recovery v88 is a development candidate. Core 0.3.84-dev / recovery v87 remains installed. Option 27 manages separately versioned feature releases. Public installation remains disabled.
