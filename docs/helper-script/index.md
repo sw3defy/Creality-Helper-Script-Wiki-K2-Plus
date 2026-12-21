@@ -1,5 +1,9 @@
 # Helper Script — current development status
 
+## Core 0.3.94-dev / Recovery v96 — 21 December 2026
+
+The authorized direct Git update completed on the development printer in 47.751 s through the ready menu, above the 30 s maximum. The guarded native boundary passed; Klipper and Moonraker were ready and no direct transaction remained. Public installation remains disabled. [Update record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v94-installation.md).
+
 ## Development update — 21 December 2026
 
 **Core 0.3.91-dev / Recovery v94 is installed on the development K2 Plus.** The first genuine Git-based update succeeded using Git 2.50.1 with the corrected private zlib 1.2.13. Scoped native integrity and service readiness passed. Existing feature states and retained recovery were preserved; no transaction remains pending.
