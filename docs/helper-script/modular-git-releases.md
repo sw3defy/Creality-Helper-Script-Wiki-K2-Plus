@@ -8,7 +8,7 @@ The Git-only 0.3.94-dev candidate retains recovery v96. Option 31 disables add-o
 
 [Candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.94-dev) · [Architecture](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/direct-git-execution.md). Public installation remains disabled.
 
-The development candidate executes verified source directly from managed Git checkouts. Pinned fast-forward updates leave native files, private settings and unrelated features outside Git. The one-time migration and physical performance acceptance remain pending. Public installation remains disabled.
+The v96 migration established direct execution from managed Git checkouts. Pinned fast-forward updates leave native files, private settings and unrelated features outside Git. Subsequent Git update performance remains unmeasured.
 
 [Architecture and migration](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/509beee3af14fa77b6fcedf256a949fe88234b2c/docs/direct-git-execution.md) | [Development candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.93-dev) | [Essential CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50761154234)
 
@@ -42,4 +42,4 @@ Earlier instructions and measurements below are historical.
 
 Use Option 27 to check core and individual feature releases. Installing feature release code preserves running services and settings. Apply it through the feature's Update or Repair action. Removing release code leaves installed services and private data intact.
 
-Core updates use an isolated Git fetch when available and a verified archive otherwise. Options 31 and 32 retain the separate stock-mode and complete-uninstall recovery paths. Physical migration and performance acceptance require separate authorization.
+Core updates use the verified direct Git checkout. Options 31 and 32 retain the separate stock-mode and complete-uninstall recovery paths. Physical migration and performance acceptance require separate authorization.
