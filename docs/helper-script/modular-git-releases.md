@@ -1,4 +1,4 @@
-# Direct Git checkout execution - Core 0.3.93-dev / Recovery v96
+# Direct Git checkout execution - Core 0.3.94-dev / Recovery v96
 
 ## Direct Git update — 21 December 2026
 
