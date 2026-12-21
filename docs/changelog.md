@@ -1,5 +1,9 @@
 ## Development update — 21 December 2026
 
+## 21 December 2026 — Direct Git migration
+
+Core 0.3.93-dev / recovery v96 completed one guarded migration in 205.331 s through the ready menu. Native scoped checks passed. The 30 s limit failed. The [0.3.94-dev Git-only candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.94-dev) corrects owned Git cleanup during Complete Uninstall and awaits authorization. Public installation remains disabled.
+
 **Core 0.3.92-dev / Recovery v95 is installed on the development K2 Plus.** The guarded Git update completed and returned to the menu. Scoped native protection passed, Klipper and Moonraker were ready, and no transaction remained pending. Installed feature data and retained recovery were preserved.
 
 Option 27 uses pinned Git fetch and fast-forward in independent Helper Script-owned checkouts. Native Creality files, user data and independent recovery stay outside Git. Option 17 provides guided private GitHub backup setup; live synchronization and external account pairing still require separate authorization.
