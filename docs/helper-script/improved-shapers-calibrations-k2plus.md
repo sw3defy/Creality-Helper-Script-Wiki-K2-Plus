@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 06 Input Shaper Analysis. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Improved Shapers Calibrations — K2 Plus
 
 ## Current scope — 19 December 2026

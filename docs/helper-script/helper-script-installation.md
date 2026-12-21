@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](helper-script/interface.md). The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 ## v1.0.0 — staged for release approval
 
 The owner accepted the measured v99 timing deviations. Core 0.3.99-dev / Recovery v96 remains the verified implementation, with scoped native protection passed. The v98-driven update took 34.465 s excluding confirmation waits; standalone startup took 3.306 s. Both exceeded the original limits. Public installation remains disabled pending final approval. [Release record, proposed command and limitations](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v1.0.0-release.md).

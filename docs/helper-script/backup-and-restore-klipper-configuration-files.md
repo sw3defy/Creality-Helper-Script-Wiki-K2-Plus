@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 13 Backup Klipper Configuration and 14 Prepare Selective Configuration Restore. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Backup & Restore Klipper Configuration Files — K2 Plus
 
 ## Current development — 21 December 2026

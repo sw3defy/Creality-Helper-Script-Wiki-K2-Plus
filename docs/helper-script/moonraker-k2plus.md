@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 02 Install / Restore Stock Moonraker and 19 Audit Moonraker configuration. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 ## Current scope — 19 December 2026
 
 Native Moonraker remains authoritative on port 7125. Its configuration and authentication were not changed.

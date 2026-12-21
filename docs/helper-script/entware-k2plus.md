@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 09 Entware Package Manager. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Entware Package Manager — K2 Plus
 
 ## Current development — 21 December 2026

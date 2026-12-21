@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 01 Stock Reference & Recovery Library. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Stock Reference Library
 
 ## v1.0.0 — staged for release approval

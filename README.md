@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](docs/helper-script/interface.md). The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Creality K2 Plus - Helper Script Wiki
 
 ## Development update — 21 December 2026

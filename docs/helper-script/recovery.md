@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 21 Disable All Add-ons (Stock Mode) and 22 Uninstall Helper Script and Restore Stock. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Revert to Stock and Complete Uninstall
 
 ## v1.0.0 — staged for release approval

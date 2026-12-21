@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Helper Script — current development status
 
 ## v1.0.0 — staged for release approval

@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 18 Check Add-on Updates. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 # Direct Git checkout execution - Core 0.3.99-dev / Recovery v96
 
 ## v1.0.0 — staged for release approval

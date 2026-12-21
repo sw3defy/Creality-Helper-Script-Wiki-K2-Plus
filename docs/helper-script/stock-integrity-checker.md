@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Stock reference inspection is under Option 01. Older instructions and screenshots below describe historical versions. Public installation remains disabled.
+
 # Stock Integrity Checker
 
 ## Current development — 21 December 2026

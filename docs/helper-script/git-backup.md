@@ -1,3 +1,5 @@
+> **Interface review** — [Current 22-option menu](interface.md). Current options 12 GitHub Configuration Backup. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+
 ## Guided setup — installed v94 development version
 
 Core 0.3.91-dev / Recovery v94 is installed on the development printer. Option 17 adds numbered backup actions, guided first setup and clearer history selection. Live GitHub synchronization remains unverified. Public installation remains disabled.

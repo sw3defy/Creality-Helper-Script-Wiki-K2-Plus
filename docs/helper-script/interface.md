@@ -1,0 +1,36 @@
+# Helper Script interface
+
+The source-only Core 0.3.100-dev / Recovery v96 interface is ready for owner review. The development printer remains on its previously accepted version. This interface has not received physical acceptance. Public installation remains disabled.
+
+[Colored terminal previews](interface-preview.html) · [Source dispatch and confirmation details](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/545a01a766368e7b6e52ed929d3e046293f9cab1/docs/interface-finalization.md)
+
+## Current menu
+
+| Option | Function | Guide |
+| --- | --- | --- |
+| 01 | Stock Reference & Recovery Library | [Guide](stock-reference-library.md) |
+| 02 | Install / Restore Stock Moonraker | [Guide](moonraker-k2plus.md) |
+| 03 | Install / Update Full Fluidd | [Guide](fluidd-k2plus.md) |
+| 04 | Install / Update Full Mainsail | [Guide](mainsail-k2plus.md) |
+| 05 | Camera Support | [Guide](../configurations/configure-camera.md) |
+| 06 | Input Shaper Analysis | [Guide](improved-shapers-calibrations-k2plus.md) |
+| 07 | Timelapse | [Guide](moonraker-timelapse-k2plus.md) |
+| 08 | HelixScreen | [Guide](helixscreen-k2plus.md) |
+| 09 | Entware Package Manager | [Guide](entware-k2plus.md) |
+| 10 | OctoEverywhere | [Guide](octoeverywhere.md) |
+| 11 | Mobileraker Companion | [Guide](mobileraker-companion-k2plus.md) |
+| 12 | GitHub Configuration Backup | [Guide](git-backup.md) |
+| 13 | Backup Klipper Configuration | [Guide](backup-and-restore-klipper-configuration-files.md) |
+| 14 | Prepare Selective Configuration Restore | [Guide](backup-and-restore-klipper-configuration-files.md) |
+| 15 | View Klipper log | [Guide](index.md) |
+| 16 | View Moonraker log | [Guide](index.md) |
+| 17 | Show Installed Features | [Guide](index.md) |
+| 18 | Check Add-on Updates | [Guide](modular-git-releases.md) |
+| 19 | Audit Moonraker configuration | [Guide](moonraker-k2plus.md) |
+| 20 | K2 Plus Firmware Inspector | [Guide](index.md) |
+| 21 | Disable All Add-ons (Stock Mode) | [Guide](recovery.md) |
+| 22 | Uninstall Helper Script and Restore Stock | [Guide](recovery.md) |
+
+Use 0 to exit or go back and R to refresh display observations. Installed status comes from the ownership record; it does not prove a service is healthy. Each state-changing action explains its scope and asks `Do you want to proceed? (y/n):`. Empty input, no, EOF and Ctrl+C cancel. Native restoration remains separately restricted.
+
+Options 21 and 22 preserve the stock reference and independent recovery. Option 22 requires its own confirmation. Cloud pairing, live private uploads, native configuration restoration and hardware operations require separate authorization.
