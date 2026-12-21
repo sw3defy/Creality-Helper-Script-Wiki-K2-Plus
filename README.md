@@ -1,4 +1,6 @@
-> **Interface review** — [Current 22-option menu](docs/helper-script/interface.md). The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+> **Release preparation — 21 December 2026:** Public installation remains disabled. Core 0.3.99-dev / Recovery v96 remains installed; the 0.3.100-dev interface is offline. The earlier v1.0.0 draft is superseded. The owner has requested complete feature review, native Klipper input calibration, live printer/CFS information and final clean-install acceptance. Additional macros are research proposals only.
+
+[Current interface and acceptance plan](docs/helper-script/interface.md). Earlier versions and installation instructions below are historical.
 
 # Creality K2 Plus - Helper Script Wiki
 
