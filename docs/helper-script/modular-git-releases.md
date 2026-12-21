@@ -1,24 +1,10 @@
 # Direct Git checkout execution - Core 0.3.93-dev / Recovery v96
 
-## Direct Git and uninstall correction — 21 December 2026
+## Direct Git update — 21 December 2026
 
-Core 0.3.93-dev / recovery v96 is installed with direct Git selected. The one-time migration took 205.331 s through the ready menu, above the 30 s limit. Scoped native protection and readiness passed. Subsequent Git update time is unmeasured.
+Core 0.3.94-dev / Recovery v96 is selected on the development printer. The single direct Git update took 47.751 s through the ready menu, above the 30 s maximum. The guarded native boundary passed; Klipper and Moonraker were ready and no transaction remained. Option 31 disables add-ons without removing installed components. Option 32 prepares resumable cleanup of verified owned Git state; unknown files block cleanup. Public installation remains disabled.
 
-The Git-only 0.3.94-dev candidate retains recovery v96. Option 31 disables add-ons without deleting their components. Option 32 adds resumable cleanup of verified owned Git state after the guarded stock uninstall, preserving user backups and independent recovery. Unknown files block cleanup. The candidate awaits separate authorization.
-
-[Candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.94-dev) · [Architecture](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/direct-git-execution.md). Public installation remains disabled.
-
-The v96 migration established direct execution from managed Git checkouts. Pinned fast-forward updates leave native files, private settings and unrelated features outside Git. Subsequent Git update performance remains unmeasured.
-
-[Architecture and migration](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/509beee3af14fa77b6fcedf256a949fe88234b2c/docs/direct-git-execution.md) | [Development candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.93-dev) | [Essential CI](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/actions/runs/50761154234)
-
-## Git checkout updates — current development
-
-Core 0.3.91-dev / Recovery v94 is installed on the project printer. The first genuine pinned Git fetch and fast-forward update completed in 97.723 s after the private zlib repair; scoped native guards passed. Option 27 uses independent Helper Script-owned checkouts. Native files, user data and independent recovery stay outside Git. Feature code updates leave unrelated features untouched; apply runtime changes through the feature's own menu. Performance remains above the 30 s maximum. Public installation remains disabled.
-
-[Current architecture](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/6347b63421d813e0e8be57b0d2013d56cee49179/docs/modular-git-architecture.md)
-
-Earlier status below is historical.
+[Release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.94-dev) · [Update record](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v94-installation.md)
 
 # Modular Git releases
 
