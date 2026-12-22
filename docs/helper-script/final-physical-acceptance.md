@@ -3,11 +3,17 @@
 Core 0.3.104-dev / Recovery v97 is the development candidate. The selected
 printer baseline remains 0.3.99-dev / v96. Public installation is disabled.
 
-The shared progress display passed focused offline checks. The read-only
-preflight found active integrations and no verified native CFS mechanical-idle
-signal. The installed recovery guard cannot authorize Complete Uninstall.
-No uninstall or fresh installation was performed. Native configuration and
-service changes require exact separate approval.
+The shared progress display passed focused offline checks. The owner reports
+successful prints without recurring homing errors. During final acceptance,
+Mainsail was disabled successfully in 43.222 s through the ready menu. The
+standalone Timelapse disable did not return within the observation limit;
+its prior active state was subsequently healthy, with no pending transaction.
+The underlying exception remains unknown. No native file was changed.
+
+Stock Mode still needs a verified native CFS mechanical-idle signal. Static
+Complete Uninstall has a separate guard after all add-ons are disabled.
+Registered camera route restoration and webcam removal require exact owner
+approval. Fresh installation and the 23-option acceptance remain pending.
 
 [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v104-physical-acceptance.md) |
 [Development release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.104-dev)
