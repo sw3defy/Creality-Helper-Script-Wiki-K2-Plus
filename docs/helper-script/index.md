@@ -1,3 +1,17 @@
+## Current offline candidate — 0.3.103-dev / v96
+
+The 23-option feature freeze adds independently managed advanced macros and
+scoped native restoration. The installed baseline remains 0.3.99-dev / v96.
+Public installation is disabled. No physical acceptance was performed.
+
+[Advanced macros](advanced-klipper-macros.md) · [Native restoration](native-restoration.md) ·
+[23-option preview](final-feature-interface-preview.html) ·
+[Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/94f5167572c3bfddeb41d2f88903c67e8b45192f/docs/final-physical-acceptance.md)
+
+The material below retains historical development evidence.
+
+---
+
 > **Current offline review:** Core 0.3.101-dev / Recovery v96. The printer
 > remains on 0.3.99-dev / v96. Public installation is disabled. Option 06
 > remains blocked for safe automatic saving and motion; Option 08 is

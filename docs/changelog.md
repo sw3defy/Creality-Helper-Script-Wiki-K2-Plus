@@ -1,3 +1,9 @@
+## 0.3.103-dev / v96 — offline feature freeze
+
+Advanced macro registrations, scoped native restoration and the 23-option interface are implemented in source. Physical acceptance remains pending. Public installation is disabled.
+
+---
+
 > **Current offline review:** Core 0.3.101-dev / Recovery v96. The printer
 > remains on 0.3.99-dev / v96. Public installation is disabled. Option 06
 > remains blocked for safe automatic saving and motion; Option 08 is

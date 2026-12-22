@@ -93,6 +93,8 @@ nav:
   - Helper Script for Creality K2 Plus:
       - Overview: helper-script/index.md
       - Current interface: helper-script/interface.md
+      - Advanced Klipper Macros: helper-script/advanced-klipper-macros.md
+      - Native Restoration: helper-script/native-restoration.md
       - Functional requirements review: helper-script/final-functional-review.md
       - Physical acceptance register: helper-script/final-physical-acceptance.md
       - Advanced macro assessment: helper-script/advanced-macro-assessment.md

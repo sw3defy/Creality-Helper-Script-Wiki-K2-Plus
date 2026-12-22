@@ -1,3 +1,9 @@
+## Current native restoration scope
+
+Visible Option 02 restores only verified native Moonraker Python source from the approved device reference and read-only ROM. Configuration and databases remain untouched. See [native restoration](native-restoration.md).
+
+---
+
 > **Interface review** — [Current 22-option menu](interface.md). Current options 02 Install / Restore Stock Moonraker and 19 Audit Moonraker configuration. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
 
 ## Current scope — 19 December 2026
