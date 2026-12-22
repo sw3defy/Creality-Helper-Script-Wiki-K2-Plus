@@ -1,4 +1,18 @@
-# Final physical acceptance register
+# Final physical acceptance
+
+Core 0.3.104-dev / Recovery v97 is the development candidate. The selected
+printer baseline remains 0.3.99-dev / v96. Public installation is disabled.
+
+The shared progress display passed focused offline checks. The read-only
+preflight found active integrations and no verified native CFS mechanical-idle
+signal. The installed recovery guard cannot authorize Complete Uninstall.
+No uninstall or fresh installation was performed. Native configuration and
+service changes require exact separate approval.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v104-physical-acceptance.md) |
+[Development release](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.104-dev)
+
+## Historical acceptance register
 
 This is the bounded plan for a future owner-authorized acceptance. The current
 printer baseline is 0.3.99-dev / v96. No printer contact, fresh installation,
