@@ -1,3 +1,13 @@
+## Current physical acceptance — 0.3.106-dev / v99
+
+The installed direct Git interface has 23 options. Fluidd and Mainsail are active. Camera, calibration, advanced macros, restore and recovery have outstanding gates. Public installation remains disabled.
+
+[23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/701ba1f6d5085127c246ec01612eec44ba327c9f/docs/v106-physical-acceptance.md)
+
+---
+
+## Earlier records
+
 ## Current offline candidate — 0.3.103-dev / v96
 
 The 23-option feature freeze adds independently managed advanced macros and

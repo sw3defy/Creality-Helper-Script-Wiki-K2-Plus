@@ -1,3 +1,13 @@
+## 0.3.106-dev / v99 — partial physical acceptance
+
+The prior installation was removed and a fresh guarded bootstrap established direct Git execution. Fluidd, Mainsail, private Entware and a private backup completed. Selective Restore stopped before native writes. Public installation remains disabled.
+
+[23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/701ba1f6d5085127c246ec01612eec44ba327c9f/docs/v106-physical-acceptance.md)
+
+---
+
+## Earlier records
+
 ## 0.3.103-dev / v96 — offline feature freeze
 
 Advanced macro registrations, scoped native restoration and the 23-option interface are implemented in source. Physical acceptance remains pending. Public installation is disabled.
