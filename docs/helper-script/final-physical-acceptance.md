@@ -1,5 +1,13 @@
 # Final physical acceptance
 
+## Current development installation
+
+Core 0.3.107-dev / Recovery v99 is installed. The guarded core update took 19.922 s through the ready menu, excluding an earlier failed release lookup. Native checks passed. Config Restore 1.1.1 completed a private comparison without native application. Camera, macro registration, external accounts and final recovery acceptance remain pending. Public installation stays disabled. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+
+---
+
+Earlier notes
+
 Core 0.3.104-dev / Recovery v97 is the development candidate. The selected
 printer baseline remains 0.3.99-dev / v96. Public installation is disabled.
 

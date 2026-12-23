@@ -1,5 +1,13 @@
 # A Better Input Calibration
 
+## Current status
+
+Input Shapers 2.2.0 is selected. Native registration, reload and physical calibration remain separately authorized. Home-Z stays held. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+
+---
+
+Earlier notes
+
 Option 06 in the [0.3.102-dev candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.102-dev) provides a separately owned calibration coordinator. It is an offline candidate and has not been installed or physically validated. The Home-Z safety hold remains active.
 
 ## Workflow

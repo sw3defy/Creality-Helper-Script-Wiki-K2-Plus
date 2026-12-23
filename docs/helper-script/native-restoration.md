@@ -1,5 +1,13 @@
 # Native restoration
 
+## Current status
+
+Config Restore 1.1.1 completed one private comparison on the development printer. An absent native respond section is preserved. No native restore was applied; exact approval and live safeguards remain required. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+
+---
+
+Earlier notes
+
 ## Stock Moonraker
 
 Visible Option 02 classifies the installed service first. A healthy stock
