@@ -11,6 +11,7 @@ with pairing pending. Private GitHub setup and normal-print Timelapse export
 remain owner actions. Public installation is disabled.
 
 [Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md)
+
 Earlier notes
 
 Core 0.3.104-dev / Recovery v97 is the development candidate. The selected

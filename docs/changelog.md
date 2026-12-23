@@ -1,3 +1,9 @@
+## 0.3.109-dev / v99 — guarded deployment
+
+One direct Git update reached the ready menu in 32.963 s, above the 30 s limit. Scoped native protection passed. Non-actuating Stock Mode and approved file-only restore use scoped gates; native reload remains gated. [Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md).
+
+---
+
 ## 0.3.106-dev / v99 — partial physical acceptance
 
 The prior installation was removed and a fresh guarded bootstrap established direct Git execution. Fluidd, Mainsail, private Entware and a private backup completed. Selective Restore stopped before native writes. Public installation remains disabled.
