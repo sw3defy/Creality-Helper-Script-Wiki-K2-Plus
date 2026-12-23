@@ -9,6 +9,8 @@ reload. CFS mechanical inactivity is unknown, so reload and Stock Mode remain
 gated. Selective Restore needs an exact approved change and safe state.
 The Home-Z hold remains active. Public installation is disabled.
 
+[CFS interlock evidence and support request](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/cfs-inactivity-evidence.md).
+
 [Current 23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md).
 
 Earlier notes
