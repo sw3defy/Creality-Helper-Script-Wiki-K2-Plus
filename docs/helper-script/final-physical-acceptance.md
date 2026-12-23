@@ -1,17 +1,15 @@
 # Final physical acceptance
 
-## Current development installation
+Core 0.3.108-dev / Recovery v99 is installed. OctoEverywhere and
+Mobileraker 1.0.0 are active after scoped native checks. Account linking
+and private GitHub backup setup remain owner actions. Camera and Timelapse
+have scoped acceptance; Timelapse recording and export await a normal print.
+Calibration and advanced macros are registered but await a safe native
+reload. CFS mechanical inactivity is unknown, so reload and Stock Mode remain
+gated. Selective Restore needs an exact approved change and safe state.
+The Home-Z hold remains active. Public installation is disabled.
 
-Core 0.3.108-dev / recovery v99 is installed. Camera streams and snapshots
-passed scoped checks in both frontends. Timelapse is enabled; recording and
-export await a normal authorized print. Independent HelixScreen desktop
-showed live status. Native macro registrations await a safe Klipper reload:
-CFS mechanical inactivity could not be established. No calibration or CFS
-operation was initiated. Camera and Timelapse installation exceeded the
-15-second limit. Accounts, exact native restoration, Stock Mode and final
-uninstall remain gated. Public installation remains disabled.
-
-[Current 23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v109-physical-acceptance.md).
+[Current 23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md).
 
 Earlier notes
 
