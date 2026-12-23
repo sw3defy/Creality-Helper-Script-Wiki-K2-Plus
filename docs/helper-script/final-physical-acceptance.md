@@ -2,9 +2,10 @@
 
 ## Current development installation
 
-Core 0.3.107-dev / Recovery v99 is installed. The guarded core update took 19.922 s through the ready menu, excluding an earlier failed release lookup. Native checks passed. Config Restore 1.1.1 completed a private comparison without native application. Camera, macro registration, external accounts and final recovery acceptance remain pending. Public installation stays disabled. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+Core 0.3.107-dev / recovery v99 remains installed. The 0.3.108-dev candidate corrects calibration cancellation. Native registration and reload remain pending because the live print-state gate did not pass. Public installation stays disabled. [Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v108-native-integration-acceptance.md).
 
 ---
+
 
 Earlier notes
 

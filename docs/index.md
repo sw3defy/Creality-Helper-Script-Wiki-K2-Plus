@@ -1,4 +1,4 @@
-> **Release preparation — 21 December 2026:** Public installation remains disabled. Core 0.3.99-dev / Recovery v96 remains installed; the 0.3.100-dev interface is offline. The earlier v1.0.0 draft is superseded. The owner has requested complete feature review, native Klipper input calibration, live printer/CFS information and final clean-install acceptance. Additional macros are research proposals only.
+> **Release preparation:** Public installation remains disabled. See the [current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v108-native-integration-acceptance.md).
 
 [Current interface and acceptance plan](helper-script/interface.md). Earlier versions and installation instructions below are historical.
 
