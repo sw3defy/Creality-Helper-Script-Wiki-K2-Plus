@@ -1,17 +1,16 @@
 # Final physical acceptance
 
-Core 0.3.108-dev / Recovery v99 remains installed. OctoEverywhere and
-Mobileraker are active; account pairing and private GitHub setup remain owner
-actions. Camera and Timelapse have scoped acceptance. Timelapse recording and
-export await a normal print.
+Core 0.3.109-dev / Recovery v99 is installed. One guarded direct Git update
+reached the ready menu in 32.963 s, above the 30 s limit. Scoped native
+protection passed and no known transaction remained. CFS mechanical activity
+is unknown. Native Klipper reload and physical calibration remain gated.
 
-The 0.3.109-dev / v99 development candidate separates non-actuating Stock
-Mode and approved file-only restore from the strict native Klipper reload.
-The reload still requires verified CFS inactivity. Home-Z remains held.
-The candidate has no physical acceptance. Public installation is disabled.
+Non-actuating Stock Mode and approved file-only restore now use scoped gates;
+physical acceptance remains pending. OctoEverywhere and Mobileraker are active
+with pairing pending. Private GitHub setup and normal-print Timelapse export
+remain owner actions. Public installation is disabled.
 
-[Development candidate](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/releases/tag/core-v0.3.109-dev) · [Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md)
-
+[Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md)
 Earlier notes
 
 Core 0.3.104-dev / Recovery v97 is the development candidate. The selected
