@@ -2,10 +2,16 @@
 
 ## Current development installation
 
-Core 0.3.107-dev / recovery v99 remains installed. The 0.3.108-dev candidate corrects calibration cancellation. Native registration and reload remain pending because the live print-state gate did not pass. Public installation stays disabled. [Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v108-native-integration-acceptance.md).
+Core 0.3.108-dev / recovery v99 is installed. Camera streams and snapshots
+passed scoped checks in both frontends. Timelapse is enabled; recording and
+export await a normal authorized print. Independent HelixScreen desktop
+showed live status. Native macro registrations await a safe Klipper reload:
+CFS mechanical inactivity could not be established. No calibration or CFS
+operation was initiated. Camera and Timelapse installation exceeded the
+15-second limit. Accounts, exact native restoration, Stock Mode and final
+uninstall remain gated. Public installation remains disabled.
 
----
-
+[Current 23-option acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v109-physical-acceptance.md).
 
 Earlier notes
 
