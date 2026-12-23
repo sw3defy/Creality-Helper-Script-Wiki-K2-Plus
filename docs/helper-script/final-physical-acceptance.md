@@ -1,5 +1,16 @@
 # Final physical acceptance
 
+## Native macro startup review
+
+A read-only native query found the three registered macros absent. Normal
+startup can load their configuration, but also initializes the native CFS
+wrapper. Its mechanical behavior is unverified. Do not restart solely to clear
+the gate. After an independently required, manufacturer-guided startup, verify
+discovery without invoking the macros. Cancel any request to reload unless
+the CFS-safe procedure and separate consent are established. Home-Z remains held.
+
+[Activation guidance](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/native-startup-activation.md)
+
 Core 0.3.109-dev / Recovery v99 is installed. One guarded direct Git update
 reached the ready menu in 32.963 s, above the 30 s limit. Scoped native
 protection passed and no known transaction remained. CFS mechanical activity
