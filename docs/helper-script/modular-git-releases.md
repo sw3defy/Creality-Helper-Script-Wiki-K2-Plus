@@ -1,4 +1,12 @@
-> **Interface review** — [Current 22-option menu](interface.md). Current options 18 Check Add-on Updates. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+## Current status — 24 December 2026
+
+**Option 19 — Check Add-on Updates.** Direct, pinned Git execution and independent feature checkouts are active. Core 0.3.109-dev reached the menu in 32.963 s. Keep native functionality, user data and independent recovery protected. Historical migration and old option numbers below are not current instructions.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
 
 # Direct Git checkout execution - Core 0.3.99-dev / Recovery v96
 

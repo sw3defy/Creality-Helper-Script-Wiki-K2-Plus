@@ -1,3 +1,11 @@
+## 24 December 2026 — native startup activation review
+
+Core 0.3.109-dev / Recovery v99 remains installed. Non-actuating Stock Mode and approved file-only restore use operation-specific gates. The three registered macros are not yet present in live Klipper; the native startup also initializes the CFS wrapper. Safe reload remains gated and Home-Z remains held. No restart, motion, calibration or repeated tests were performed. [Activation guidance](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/native-startup-activation.md).
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
+
 ## 0.3.109-dev / v99 — guarded deployment
 
 One direct Git update reached the ready menu in 32.963 s, above the 30 s limit. Scoped native protection passed. Non-actuating Stock Mode and approved file-only restore use scoped gates; native reload remains gated. [Acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md).

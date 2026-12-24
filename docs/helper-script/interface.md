@@ -1,3 +1,13 @@
+## Current status — 24 December 2026
+
+The installed Core 0.3.109-dev interface contains 23 consecutively numbered options. Installation/removal progress and phase percentages are retained. The physical acceptance register is the authoritative current status; do not rely on older menu numbering.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
+
 ## Current physical acceptance — 0.3.106-dev / v99
 
 The installed direct Git interface has 23 options. Fluidd and Mainsail are active. Camera, calibration, advanced macros, restore and recovery have outstanding gates. Public installation remains disabled.

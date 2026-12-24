@@ -1,4 +1,12 @@
-> **Interface review** — [Current 22-option menu](interface.md). Current options 09 Entware Package Manager. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+## Current status — 24 December 2026
+
+**Option 10 — Entware Package Manager.** Prior scoped private dependency acceptance is retained.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
 
 # Entware Package Manager — K2 Plus
 

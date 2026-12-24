@@ -1,9 +1,10 @@
 # Advanced Klipper Macros
 
-## Current status
+## Current status — 24 December 2026
 
-Advanced Macros 1.1.0 is selected. Native command discovery uses supported read-only interfaces. Native registration and reload still require exact approval. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+**Option 07.** Advanced Macros 1.1.1 is selected and both registrations are installed. `RESONANCE_GRAPHS` and `COMPARE_BED_MESH` remain absent from live Klipper. Safe discovery and use are pending. [Native startup guidance](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/native-startup-activation.md).
 
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
 ---
 
 Earlier notes

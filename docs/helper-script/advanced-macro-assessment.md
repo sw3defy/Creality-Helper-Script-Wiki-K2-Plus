@@ -1,3 +1,13 @@
+## Current status — 24 December 2026
+
+Resonance Graphs and Bed Mesh Comparison are approved and registered under Option 07; runtime activation remains pending. Earlier proposals below are historical. Other proposed macros were deferred.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
+
 # Advanced Klipper Macros
 
 Stock First preserves native functionality. Necessary, narrowly scoped native changes may be considered when compatible, documented, reversible and covered by ownership, backup and recovery. Exact physical changes require separate approval. Motion and other safety holds remain active.

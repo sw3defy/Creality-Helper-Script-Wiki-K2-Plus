@@ -1,4 +1,12 @@
-> **Interface review** — [Current 22-option menu](interface.md). Current options 21 Disable All Add-ons (Stock Mode) and 22 Uninstall Helper Script and Restore Stock. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+## Current status — 24 December 2026
+
+**Option 22 — Stock Mode** disables managed enhancements while preserving the helper and recovery information. **Option 23 — Complete Uninstall** removes helper-owned software and restores supported registered changes according to the approved policy. Non-actuating steps use scoped static safety checks; any native Klipper reload still requires verified CFS safety and appropriate authorization. Final-version Stock Mode and uninstall acceptance remain pending.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
 
 # Revert to Stock and Complete Uninstall
 

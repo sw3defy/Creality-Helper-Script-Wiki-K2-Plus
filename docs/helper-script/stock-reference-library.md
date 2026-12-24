@@ -1,4 +1,12 @@
-> **Interface review** — [Current 22-option menu](interface.md). Current options 01 Stock Reference & Recovery Library. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+## Current status — 24 December 2026
+
+**Option 01 — Stock Reference & Recovery Library.** Core 0.3.109-dev retains Recovery v99 and prior scoped reference and recovery acceptance.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
 
 # Stock Reference Library
 

@@ -1,3 +1,13 @@
+## Current status — 24 December 2026
+
+**Option 09 — HelixScreen.** Independent desktop 1.1.4 launched in an isolated environment and displayed live printer status. Native touchscreen and AI integration remain unverified and untouched.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
+
 # HelixScreen - separate desktop
 
 Option 08 supports a separate Linux x86_64 desktop with glibc 2.31 or newer

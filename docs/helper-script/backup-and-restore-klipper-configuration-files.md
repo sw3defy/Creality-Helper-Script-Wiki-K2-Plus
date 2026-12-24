@@ -1,3 +1,13 @@
+## Current status — 24 December 2026
+
+**Option 14 — Backup Klipper Configuration** passed private archive verification. **Option 15 — Selective Configuration Restore** passed private comparison; native application requires an owner-selected supported setting, exact approval and applicable safety checks. Approved file-only changes use operation-specific gates in Core 0.3.109-dev.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
+
 ## Current selective restore scope
 
 Visible Option 15 can restore the verified native `[respond] default_type` value from a local backup. Other native settings remain protected. See [native restoration](native-restoration.md).

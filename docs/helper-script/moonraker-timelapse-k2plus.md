@@ -1,4 +1,12 @@
-> **Interface review** — [Current 22-option menu](interface.md). Current options 07 Timelapse. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+## Current status — 24 December 2026
+
+**Option 08 — Timelapse.** Installed and active, automatic capture and rendering enabled. Both panels were reachable. Actual recording, rendering and export await a normal authorized print. Installation/activation took 56.326 s, above the 15 s feature limit. Native Moonraker remains authoritative.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
 
 # Moonraker Timelapse — K2 Plus
 

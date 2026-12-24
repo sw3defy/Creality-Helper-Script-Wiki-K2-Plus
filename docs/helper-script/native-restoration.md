@@ -1,9 +1,10 @@
 # Native restoration
 
-## Current status
+## Current status — 24 December 2026
 
-Config Restore 1.1.1 completed one private comparison on the development printer. An absent native respond section is preserved. No native restore was applied; exact approval and live safeguards remain required. [Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v107-remaining-acceptance.md)
+**Option 15.** Config Restore 1.1.1 passed private comparison. Core 0.3.109-dev uses scoped static checks for approved file-only changes, without asserting CFS inactivity. An owner-selected supported change, exact approval and the applicable safety conditions remain required. No native restore has been applied. Native reload remains separately gated.
 
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
 ---
 
 Earlier notes

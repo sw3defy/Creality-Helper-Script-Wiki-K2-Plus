@@ -1,4 +1,12 @@
-> **Interface review** — [Current 22-option menu](interface.md). Stock reference inspection is under Option 01. Older instructions and screenshots below describe historical versions. Public installation remains disabled.
+## Current status — 24 December 2026
+
+Core 0.3.109-dev passed scoped native protection; this is not a comprehensive integrity audit. Option 01 manages reference inspection. Option 20 audits Moonraker configuration.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
 
 # Stock Integrity Checker
 

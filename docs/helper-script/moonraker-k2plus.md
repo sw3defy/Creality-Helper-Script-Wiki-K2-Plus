@@ -1,3 +1,13 @@
+## Current status — 24 December 2026
+
+**Option 02 — Stock Moonraker** retains its prior scoped native assessment PASS. Option 20 audits Moonraker configuration. Native service remains authoritative; actual native restoration requires exact supported changes and applicable approval.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
+
 ## Current native restoration scope
 
 Visible Option 02 restores only verified native Moonraker Python source from the approved device reference and read-only ROM. Configuration and databases remain untouched. See [native restoration](native-restoration.md).

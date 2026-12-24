@@ -108,7 +108,7 @@ nav:
           - Full Fluidd: helper-script/fluidd-k2plus.md
           - Full Mainsail: helper-script/mainsail-k2plus.md
           - Camera Support: configurations/configure-camera.md
-          - A Better Input Calibration (blocked): helper-script/improved-shapers-calibrations-k2plus.md
+          - A Better Input Calibration (activation pending): helper-script/improved-shapers-calibrations-k2plus.md
           - Timelapse: helper-script/moonraker-timelapse-k2plus.md
           - HelixScreen: helper-script/helixscreen-k2plus.md
           - Entware Package Manager: helper-script/entware-k2plus.md

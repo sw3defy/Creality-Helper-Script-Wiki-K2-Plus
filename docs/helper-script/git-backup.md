@@ -1,4 +1,12 @@
-> **Interface review** — [Current 22-option menu](interface.md). Current options 12 GitHub Configuration Backup. The revised interface is an offline source candidate; public installation remains disabled. Older screenshots and instructions below describe historical versions.
+## Current status — 24 December 2026
+
+**Option 13 — GitHub Configuration Backup.** The guided workflow uses a user-created private repository, repository-scoped credentials entered privately, explicit upload authorization, readable history and encrypted recovery. The first genuine upload and scheduling remain pending. Never publish credentials or private backup contents.
+
+[Current acceptance register](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md). Public installation remains disabled.
+
+---
+
+**Historical development records below:** versions, option numbers, examples and installation instructions are retained as evidence, not current deployment instructions.
 
 ## Guided setup — installed v94 development version
 
