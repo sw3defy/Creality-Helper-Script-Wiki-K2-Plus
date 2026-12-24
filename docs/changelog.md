@@ -1,3 +1,21 @@
+## 🎄 Merry Christmas from Sw3Defy! — 24 December 2026
+
+To everyone following the K2 Plus Helper Script project: Merry Christmas, and thank you for your patience, feedback and support!
+
+We've made substantial progress toward our first public release. The development printer is running **Core 0.3.109-dev / Recovery v99**, with independent Git-based updates, a redesigned 23-option menu and installation/removal progress indicators. Fourteen options have passed their documented acceptance scope, including the full Fluidd and Mainsail frontends, live camera video and snapshots, Entware and configuration backup. Timelapse is active with automatic capture and rendering; OctoEverywhere and Mobileraker are installed and awaiting account pairing.
+
+Our remaining work is to complete the final feature integrations and physical acceptance, then significantly reduce installation times. A Better Input Calibration and Advanced Klipper Macros are registered but still await safe activation. We will not compromise native Creality functionality or recovery to rush the release.
+
+**v1.0.0 is not yet released, and public installation remains disabled.** We're excited to share the finished project when it is ready.
+
+Wishing you and your families a wonderful Christmas and happy printing!
+
+— Jimmy / Sw3Defy
+
+[Current acceptance status](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/v110-physical-acceptance.md) · [Live Wiki](https://sw3defy.github.io/Creality-Helper-Script-Wiki-K2-Plus/)
+
+---
+
 ## 24 December 2026 — native startup activation review
 
 Core 0.3.109-dev / Recovery v99 remains installed. Non-actuating Stock Mode and approved file-only restore use operation-specific gates. The three registered macros are not yet present in live Klipper; the native startup also initializes the CFS wrapper. Safe reload remains gated and Home-Z remains held. No restart, motion, calibration or repeated tests were performed. [Activation guidance](https://github.com/sw3defy/Creality-Helper-Script-K2-Plus/blob/development/stock-first/docs/native-startup-activation.md).
